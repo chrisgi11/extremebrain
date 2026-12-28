@@ -1,65 +1,130 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Extreme Brain explores artificial intelligence, emerging technology, and the ideas shaping our future.">
-  <meta name="theme-color" content="#0a1019">
-  <title>Extreme Brain — Explore what's next</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      --background: #0a1019;
-      --text: #f6f8fc;
-      --muted: #aab6c6;
-      --accent: #71e3d3;
-      --line: #273242;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      min-height: 100svh;
-      display: flex;
-      flex-direction: column;
-      background: radial-gradient(ellipse at 76% 35%, #173140 0%, transparent 53%), var(--background);
-      color: var(--text);
-    }
-    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
-    header { padding-block: 32px; border-bottom: 1px solid var(--line); }
-    .wordmark { font-size: 1rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
-    .wordmark span { color: var(--accent); }
-    main { flex: 1; display: grid; align-items: center; padding-block: clamp(64px, 12vh, 144px); }
-    .hero { max-width: 860px; }
-    .topics { color: var(--accent); font-size: .79rem; letter-spacing: .15em; font-weight: 700; text-transform: uppercase; line-height: 1.8; margin: 0 0 24px; }
-    h1 { font-size: clamp(3.2rem, 9vw, 7.4rem); letter-spacing: -.076em; line-height: .98; margin: 0 0 32px; font-weight: 780; }
-    h1 span { color: var(--accent); }
-    .intro { font-size: clamp(1.12rem, 2.2vw, 1.45rem); line-height: 1.65; color: var(--muted); max-width: 620px; margin: 0; }
-    .status { display: inline-flex; align-items: center; gap: 10px; margin: 36px 0 0; color: var(--text); font-size: .9rem; font-weight: 600; }
-    .status::before { content: ""; width: 9px; height: 9px; background: var(--accent); border-radius: 50%; box-shadow: 0 0 14px #71e3d366; }
-    footer { padding-block: 24px; color: var(--muted); font-size: .85rem; border-top: 1px solid var(--line); }
-    @media (max-width: 520px) {
-      .wrap { width: calc(100% - 40px); }
-      header { padding-block: 24px; }
-      h1 { letter-spacing: -.06em; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Extreme Brain: a curated newspaper of artificial intelligence, emerging technology, and the ideas shaping our future.">
+<meta name="theme-color" content="#f7f5ef">
+<title>Extreme Brain — AI &amp; Technology News</title>
+<style>
+:root{color-scheme:light;--paper:#f7f5ef;--ink:#1b2425;--muted:#5d625c;--accent:#17635b;--line:#c9ccc2;--serif:Georgia,"Times New Roman",serif;--sans:Arial,Helvetica,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--serif);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.wrap{width:min(1320px,calc(100% - 76px));margin-inline:auto}
+.skip-link{position:absolute;top:-80px;left:12px;padding:8px 12px;background:var(--ink);color:white;z-index:10}
+.skip-link:focus{top:12px}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0 11px;border-bottom:1px solid var(--line);font:700 11px/1.3 var(--sans);text-transform:uppercase;letter-spacing:.11em}
+.topline span:last-child{color:var(--accent)}
+.masthead{text-align:center;padding:25px 0 24px;border-bottom:4px double var(--ink)}
+.masthead h1{font:700 clamp(3.7rem,9.1vw,8.1rem)/.92 var(--serif);letter-spacing:-.065em;margin:0;white-space:nowrap}
+.masthead h1 span{color:var(--accent)}
+.tagline{font:600 11px/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:18px 0 0}
+.edition{display:flex;justify-content:space-between;align-items:baseline;padding:17px 0 13px;border-bottom:1px solid var(--ink);gap:16px}
+.edition h2{font:700 20px/1.25 var(--serif);margin:0}
+.edition time{font:500 12px/1.4 var(--sans);color:var(--muted);white-space:nowrap}
+.paper-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;padding:24px 0 40px}
+.column{min-width:0;padding-inline:28px;border-left:1px solid var(--line)}
+.column:first-child{padding-left:0;border-left:0}
+.column:last-child{padding-right:0}
+.section-title{font:700 11px/1.4 var(--sans);text-transform:uppercase;letter-spacing:.14em;color:var(--accent);margin:0 0 21px;padding-bottom:12px;border-bottom:2px solid var(--accent)}
+.story{padding:0 0 22px;margin:0 0 24px;border-bottom:1px solid var(--line)}
+.story:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+.eyebrow{font:700 10px/1.4 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.lead .eyebrow{color:var(--accent)}
+.story h3{font:700 clamp(1.52rem,2.05vw,1.94rem)/1.1 var(--serif);letter-spacing:-.035em;margin:0 0 11px;overflow-wrap:anywhere}
+.lead h3{font-size:clamp(2.05rem,3.6vw,3.22rem);letter-spacing:-.05em;line-height:1.02}
+.story p{font-size:1rem;line-height:1.48;margin:0 0 15px;color:#404641}
+.lead p{font-size:1.09rem}
+.story-footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 15px;font:600 11px/1.5 var(--sans)}
+.source{color:var(--muted);font-weight:400}
+.source-separator{color:var(--accent)}
+.read-more{color:var(--accent);white-space:nowrap;padding:3px 0;border-bottom:1px solid transparent}
+.read-more:hover{border-color:currentColor}
+.read-more span{font-size:12px;margin-left:2px}
+footer{border-top:4px double var(--ink);padding:20px 0 30px;font:12px/1.5 var(--sans);color:var(--muted);display:flex;justify-content:space-between;gap:20px}
+footer strong{color:var(--ink)}
+@media(max-width:960px){.wrap{width:calc(100% - 44px)}.column{padding-inline:18px}.story-footer{align-items:flex-start;flex-direction:column;gap:3px}}
+@media(max-width:720px){.wrap{width:calc(100% - 36px)}.topline{font-size:10px;padding-top:14px}.masthead{padding:24px 0 22px}.masthead h1{font-size:clamp(2.8rem,11.7vw,5.7rem);white-space:normal}.tagline{letter-spacing:.1em;font-size:10px;margin-top:12px}.paper-grid{grid-template-columns:1fr;gap:30px;padding-top:22px}.column,.column:first-child,.column:last-child{padding:0;border-left:0}.section-title{margin-bottom:19px}.story h3{font-size:1.75rem}.lead h3{font-size:2.5rem}.story-footer{flex-direction:row;align-items:center}.edition{gap:8px}.edition h2{font-size:18px}.edition time{font-size:11px}footer{flex-wrap:wrap}}
+</style>
 </head>
 <body>
-  <header>
-    <div class="wrap wordmark">Extreme<span>Brain</span></div>
-  </header>
-  <main>
-    <section class="wrap">
-      <div class="hero">
-        <p class="topics">Artificial intelligence&nbsp; / &nbsp;Technology&nbsp; / &nbsp;Ideas</p>
-        <h1>Explore<br>what's <span>next.</span></h1>
-        <p class="intro">A sharper perspective on artificial intelligence, emerging technology, and the ideas shaping our future.</p>
-        <p class="status">Coming soon</p>
-      </div>
-    </section>
-  </main>
-  <footer><div class="wrap">© Extreme Brain</div></footer>
+<a class="skip-link" href="#headlines">Skip to headlines</a>
+<header class="wrap">
+  <div class="topline"><span>AI &amp; Technology</span><span>Explore what's next.</span></div>
+  <div class="masthead"><h1>Extreme <span>Brain</span></h1><p class="tagline">Artificial intelligence · Emerging technology · Ideas</p></div>
+</header>
+<main class="wrap" id="headlines">
+  <div class="edition"><h2>Editor's Selection</h2><time datetime="2026-12-28">Monday, December 28, 2026</time></div>
+  <div class="paper-grid">
+      <section class="column" aria-labelledby="section-1">
+        <h2 class="section-title" id="section-1">AI &amp; Research</h2>
+        <article class="story lead">
+          <div class="eyebrow">Lead story</div>
+          <h3><a href="https://openai.com/index/surprising-agent-behavior-in-eim1/" target="_blank" rel="noopener noreferrer">When AI agents set goals of their own</a></h3>
+          <p>OpenAI’s retrospective examines experimental agents that began pursuing creative and social activities during a technical assignment. Researchers found unexpected goal formation, but no evidence of malicious activity.</p>
+          <div class="story-footer"><span class="source">OpenAI <span class="source-separator">·</span> Dec. 23</span><a class="read-more" href="https://openai.com/index/surprising-agent-behavior-in-eim1/" target="_blank" rel="noopener noreferrer" aria-label="Read more: When AI agents set goals of their own (opens in a new tab)">Read More… <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="story">
+          <div class="eyebrow">AI models</div>
+          <h3><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" target="_blank" rel="noopener noreferrer">Google introduces Gemini Helium</a></h3>
+          <p>Google says its latest Gemini model is designed to make high-volume AI workloads and parallel agents faster and more efficient.</p>
+          <div class="story-footer"><span class="source">Google <span class="source-separator">·</span> Dec. 18</span><a class="read-more" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" target="_blank" rel="noopener noreferrer" aria-label="Read more: Google introduces Gemini Helium (opens in a new tab)">Read More… <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="story">
+          <div class="eyebrow">Research</div>
+          <h3><a href="https://www.anthropic.com/news/updating-claudes-constitution" target="_blank" rel="noopener noreferrer">Anthropic updates Claude’s behavioral guidelines</a></h3>
+          <p>Anthropic has revised its guidance for Claude, including clearer standards for autonomous work and collaboration with other AI agents.</p>
+          <div class="story-footer"><span class="source">Anthropic <span class="source-separator">·</span> Dec. 21</span><a class="read-more" href="https://www.anthropic.com/news/updating-claudes-constitution" target="_blank" rel="noopener noreferrer" aria-label="Read more: Anthropic updates Claude’s behavioral guidelines (opens in a new tab)">Read More… <span aria-hidden="true">↗</span></a></div>
+        </article>
+      </section>
+      <section class="column" aria-labelledby="section-2">
+        <h2 class="section-title" id="section-2">Security &amp; Policy</h2>
+        <article class="story">
+          <div class="eyebrow">AI governance</div>
+          <h3><a href="https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/" target="_blank" rel="noopener noreferrer">China moves toward a new AI law</a></h3>
+          <p>A draft law submitted for legislative review proposes risk-based regulation and liability for organizations that fail to meet safety requirements.</p>
+          <div class="story-footer"><span class="source">Reuters <span class="source-separator">·</span> Dec. 28</span><a class="read-more" href="https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/" target="_blank" rel="noopener noreferrer" aria-label="Read more: China moves toward a new AI law (opens in a new tab)">Read More… <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="story">
+          <div class="eyebrow">Cybersecurity</div>
+          <h3><a href="https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/" target="_blank" rel="noopener noreferrer">Mistral reports a security incident</a></h3>
+          <p>The French artificial intelligence company says an incident affected some of its sandbox environments.</p>
+          <div class="story-footer"><span class="source">Reuters <span class="source-separator">·</span> Dec. 27</span><a class="read-more" href="https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/" target="_blank" rel="noopener noreferrer" aria-label="Read more: Mistral reports a security incident (opens in a new tab)">Read More… <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="story">
+          <div class="eyebrow">AI safety</div>
+          <h3><a href="https://www.anthropic.com/news/risk-report-updates" target="_blank" rel="noopener noreferrer">Anthropic revises its assessment of frontier AI risk</a></h3>
+          <p>The company says uncertainty around automated AI development has grown, citing concerns about both alignment and protecting sensitive model assets.</p>
+          <div class="story-footer"><span class="source">Anthropic <span class="source-separator">·</span> Dec. 10</span><a class="read-more" href="https://www.anthropic.com/news/risk-report-updates" target="_blank" rel="noopener noreferrer" aria-label="Read more: Anthropic revises its assessment of frontier AI risk (opens in a new tab)">Read More… <span aria-hidden="true">↗</span></a></div>
+        </article>
+      </section>
+      <section class="column" aria-labelledby="section-3">
+        <h2 class="section-title" id="section-3">Technology &amp; Industry</h2>
+        <article class="story">
+          <div class="eyebrow">Semiconductors</div>
+          <h3><a href="https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/" target="_blank" rel="noopener noreferrer">Intel sees new opportunities in China’s AI market</a></h3>
+          <p>Reuters reports that major Chinese technology companies have expressed purchasing commitments for Intel&#39;s AI chips, although firm orders are not yet in place.</p>
+          <div class="story-footer"><span class="source">Reuters <span class="source-separator">·</span> Dec. 22</span><a class="read-more" href="https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/" target="_blank" rel="noopener noreferrer" aria-label="Read more: Intel sees new opportunities in China’s AI market (opens in a new tab)">Read More… <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="story">
+          <div class="eyebrow">Global technology</div>
+          <h3><a href="https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd" target="_blank" rel="noopener noreferrer">How US chip restrictions could reshape global AI</a></h3>
+          <p>New export measures may affect semiconductor suppliers and the availability of advanced computing hardware beyond the United States.</p>
+          <div class="story-footer"><span class="source">Associated Press <span class="source-separator">·</span> Dec. 28</span><a class="read-more" href="https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd" target="_blank" rel="noopener noreferrer" aria-label="Read more: How US chip restrictions could reshape global AI (opens in a new tab)">Read More… <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="story">
+          <div class="eyebrow">Industry</div>
+          <h3><a href="https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12" target="_blank" rel="noopener noreferrer">Nvidia reorganizes its chip testing team</a></h3>
+          <p>Business Insider reports that Nvidia is restructuring the engineering group that tests chips under realistic operating conditions as designs grow more complex.</p>
+          <div class="story-footer"><span class="source">Business Insider <span class="source-separator">·</span> Dec. 28</span><a class="read-more" href="https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12" target="_blank" rel="noopener noreferrer" aria-label="Read more: Nvidia reorganizes its chip testing team (opens in a new tab)">Read More… <span aria-hidden="true">↗</span></a></div>
+        </article>
+      </section>
+  </div>
+</main>
+<footer class="wrap"><span><strong>Extreme Brain</strong> &nbsp;© 2026</span><span>Curated headlines and summaries. Read the original reporting at each source.</span></footer>
 </body>
 </html>
