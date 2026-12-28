@@ -1,0 +1,382 @@
+"""Extreme Brain's deterministic, rolling news desk. Python standard library only."""
+from __future__ import annotations
+import argparse
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from hashlib import sha256
+from html import escape, unescape
+from html.parser import HTMLParser
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+from urllib.request import Request, urlopen
+from xml.etree import ElementTree as ET
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parents[1]
+STATE = ROOT / "news" / "state.json"
+SITE = ROOT / "_site"
+SNAPSHOT = ROOT / "news" / "published.json"
+UTC = timezone.utc
+CENTRAL = ZoneInfo("America/Chicago")
+WINDOW = timedelta(hours=24)
+MAX_BYTES = 3_000_000
+PUBLIC_FEEDS = (
+    ("Ars Technica", "https://arstechnica.com/ai/feed/"),
+    ("The Verge", "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"),
+    ("TechCrunch", "https://techcrunch.com/category/artificial-intelligence/feed/"),
+    ("WIRED", "https://www.wired.com/feed/tag/ai/latest/rss"),
+    ("MIT Technology Review", "https://www.technologyreview.com/topic/artificial-intelligence/feed"),
+    ("MIT News", "https://news.mit.edu/rss/topic/artificial-intelligence2"),
+    ("OpenAI", "https://openai.com/news/rss.xml"),
+    ("Google DeepMind", "https://deepmind.google/blog/rss.xml"),
+)
+# Deliberate allowlist for Google Alerts. Direct feeds are also validated against these domains.
+TRUSTED = {
+    "arstechnica.com": "Ars Technica", "theverge.com": "The Verge",
+    "techcrunch.com": "TechCrunch", "wired.com": "WIRED",
+    "technologyreview.com": "MIT Technology Review", "mit.edu": "MIT News",
+    "openai.com": "OpenAI", "deepmind.google": "Google DeepMind",
+    "anthropic.com": "Anthropic", "blog.google": "Google", "reuters.com": "Reuters",
+    "apnews.com": "Associated Press", "bbc.com": "BBC", "bbc.co.uk": "BBC",
+    "ft.com": "Financial Times", "wsj.com": "The Wall Street Journal",
+    "bloomberg.com": "Bloomberg", "nytimes.com": "The New York Times",
+    "cnbc.com": "CNBC", "theguardian.com": "The Guardian", "spectrum.ieee.org": "IEEE Spectrum",
+    "theregister.com": "The Register", "bleepingcomputer.com": "BleepingComputer",
+    "nist.gov": "NIST", "cisa.gov": "CISA", "microsoft.com": "Microsoft",
+    "nvidia.com": "NVIDIA", "meta.com": "Meta", "huggingface.co": "Hugging Face",
+    "nature.com": "Nature", "science.org": "Science", "arxiv.org": "arXiv",
+    "venturebeat.com": "VentureBeat", "businessinsider.com": "Business Insider",
+    "axios.com": "Axios", "semianalysis.com": "SemiAnalysis", "tomshardware.com": "Tom's Hardware",
+}
+PRIMARY = {"OpenAI", "Google DeepMind", "Anthropic", "Google", "NIST", "CISA", "MIT News",
+           "Microsoft", "NVIDIA", "Meta", "Hugging Face", "Nature", "Science", "arXiv"}
+CATEGORIES = ("AI & Research", "Security & Policy", "Technology & Industry")
+RISK = re.compile(r"\b(security|cyber|breach|hack|vulnerability|regulat\w*|policy|law|legislation|safety|alignment|rogue|risk|guardrails?|lawsuit|privacy|fraud|export controls?)\b", re.I)
+INDUSTRY = re.compile(r"\b(chips?|semiconductors?|nvidia|intel|amd|data cent[er]+s?|infrastructure|investment|funding|acquisition|startup|enterprise|cloud|product|market|hardware|business|partnership)\b", re.I)
+TOPIC = re.compile(r"\b(ai|artificial intelligence|agentic|chatgpt|openai|anthropic|claude|gemini|deepmind|machine learning|llm|large language models?|robots?|robotics|nvidia|semiconductors?|gpus?|data cent[er]+s?|cybersecurity|quantum|copilot|mistral)\b", re.I)
+URGENT = re.compile(r"\b(critical vulnerability|security incident|data breach|cyberattack|emergency|major outage|suspends?|halted|recall|ban|exploited)\b", re.I)
+STOP = set("a an the is are was were be has have had with in of to and or for by on as at from after over new says said ai artificial intelligence".split())
+STAMP_KEYS = ("published", "pubDate", "date", "updated")
+
+class Cleaner(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.parts = []
+        self.skip = 0
+    def handle_starttag(self, tag, attrs):
+        if tag in ("script", "style"): self.skip += 1
+        if tag in ("p", "div", "br", "li"): self.parts.append(" ")
+    def handle_endtag(self, tag):
+        if tag in ("script", "style") and self.skip: self.skip -= 1
+        if tag in ("p", "div", "li"): self.parts.append(" ")
+    def handle_data(self, text):
+        if not self.skip: self.parts.append(text)
+
+def clean(s):
+    p = Cleaner()
+    p.feed(s or "")
+    return re.sub(r"\s+", " ", unescape(" ".join(p.parts))).strip()
+
+def teaser(text, title, source):
+    text = clean(text)
+    text = re.sub(r"^(?:Read more:|Read more|Continue reading)\s*", "", text, flags=re.I)
+    if text.lower().startswith(title.lower()):
+        text = text[len(title):].strip(" -–—:|")
+    if not text or text.casefold() in {title.casefold(), source.casefold()} or len(text.split()) < 5:
+        return ""
+    # Brief attributed source excerpt, never reproduce a complete article.
+    words = text.split()
+    return " ".join(words[:22]) + ("…" if len(words) > 22 else "")
+
+def local(tag):
+    return tag.split("}")[-1]
+
+def field(node, *names):
+    for name in names:
+        for child in node:
+            if local(child.tag) == name:
+                return "".join(child.itertext()).strip()
+    return ""
+
+def timestamp(value):
+    if not value:
+        return None
+    try:
+        dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        try: dt = parsedate_to_datetime(value)
+        except (ValueError, TypeError, OverflowError): return None
+    if dt.tzinfo is None:
+        # A date without a timezone is not reliable enough to enforce the 24-hour window.
+        return None
+    return dt.astimezone(UTC)
+
+def iso(dt):
+    return dt.astimezone(UTC).isoformat(timespec="seconds").replace("+00:00", "Z")
+
+def canonical(raw):
+    try:
+        p = urlsplit(unescape(raw).strip())
+        if p.hostname in {"www.google.com", "google.com"} and p.path == "/url":
+            raw = dict(parse_qsl(p.query)).get("url") or dict(parse_qsl(p.query)).get("q")
+            if not raw: return None
+            p = urlsplit(raw)
+        if p.scheme not in {"http", "https"} or not p.hostname or p.username or p.password:
+            return None
+        host = p.hostname.lower()
+        # No Google redirect links, internal addresses or unapproved domains reach the site.
+        if not any(host == d or host.endswith("." + d) for d in TRUSTED):
+            return None
+        params = [(k, v) for k, v in parse_qsl(p.query, keep_blank_values=True)
+                  if not k.lower().startswith("utm_") and k.lower() not in
+                  {"fbclid", "gclid", "mc_cid", "mc_eid", "ocid", "ref", "ref_src", "srsltid"}]
+        return urlunsplit(("https", host, p.path or "/", urlencode(params), ""))
+    except (TypeError, ValueError):
+        return None
+
+def publisher(url):
+    host = urlsplit(url).hostname or ""
+    for domain in sorted(TRUSTED, key=len, reverse=True):
+        if host == domain or host.endswith("." + domain):
+            return TRUSTED[domain]
+    return None
+
+def link(node):
+    links = [c for c in node if local(c.tag) == "link"]
+    for c in links:
+        if c.attrib.get("rel", "alternate") == "alternate":
+            value = c.attrib.get("href") or (c.text or "")
+            if value: return value
+    return field(node, "guid")
+
+def category(title, excerpt):
+    text = title + " " + excerpt
+    if RISK.search(text): return CATEGORIES[1]
+    if INDUSTRY.search(text): return CATEGORIES[2]
+    return CATEGORIES[0]
+
+def parse_feed(raw, name, now):
+    if b"<!DOCTYPE" in raw.upper() or b"<!ENTITY" in raw.upper():
+        raise ValueError("Unsafe feed XML")
+    root = ET.fromstring(raw)
+    if local(root.tag).lower() not in {"rss", "feed", "rdf"}:
+        raise ValueError("Not an RSS or Atom feed")
+    entries = [e for e in root.iter() if local(e.tag) in {"item", "entry"}]
+    items = []
+    date_count = 0
+    for entry in entries:
+        dt = timestamp(field(entry, *STAMP_KEYS))
+        if not dt: continue
+        date_count += 1
+        if not (now - WINDOW < dt <= now + timedelta(minutes=10)): continue
+        url = canonical(link(entry))
+        if not url: continue
+        source = publisher(url)
+        title = clean(field(entry, "title"))
+        if not title or len(title) > 300: continue
+        if name == "Google Alerts" and not TOPIC.search(title + " " + field(entry, "summary", "description")):
+            continue
+        excerpt = teaser(field(entry, "summary", "description", "content"), title, source)
+        items.append({
+            "id": sha256(url.encode()).hexdigest()[:20], "url": url,
+            "title": title, "excerpt": excerpt, "source": source,
+            "sources": [source], "published_at": iso(dt), "category": category(title, excerpt),
+        })
+    if entries and not date_count:
+        raise ValueError("Feed entries lack usable publication timestamps")
+    return items
+
+def fetch(spec, now):
+    name, url = spec
+    try:
+        req = Request(url, headers={"User-Agent": "ExtremeBrainNewsDesk/1.0 (RSS reader)",
+                                    "Accept": "application/atom+xml, application/rss+xml, application/xml, text/xml, */*"})
+        with urlopen(req, timeout=20) as response:
+            raw = response.read(MAX_BYTES + 1)
+        if len(raw) > MAX_BYTES: raise ValueError("Feed exceeds size limit")
+        items = parse_feed(raw, name, now)
+        return name, items, None
+    except Exception as exc:
+        # Never log private feed URLs, HTTP exception messages or response bodies.
+        return name, [], type(exc).__name__
+
+def words(title):
+    return set(re.findall(r"[a-z0-9]{3,}", title.casefold())) - STOP
+
+def duplicate(a, b):
+    if a["url"] == b["url"]: return True
+    x, y = words(a["title"]), words(b["title"])
+    if not x or not y: return False
+    return x == y or (len(x & y) >= 4 and len(x & y) / len(x | y) >= 0.68)
+
+def fresh(item, now):
+    dt = timestamp(item["published_at"])
+    return dt is not None and now - WINDOW < dt <= now + timedelta(minutes=10)
+
+def merge(previous, incoming, now):
+    result = [dict(a) for a in previous if fresh(a, now)]
+    for new in sorted(incoming, key=lambda a: (a["published_at"], a["url"])):
+        if not fresh(new, now): continue
+        old = next((a for a in result if duplicate(a, new)), None)
+        if old is None:
+            result.append(dict(new))
+        else:
+            # Keep the first article's identity, date and link; a later duplicate never
+            # renews its lifetime. Independent source names are useful corroboration.
+            old["sources"] = sorted(set(old["sources"]) | set(new["sources"]))
+            if not old["excerpt"] and old["url"] == new["url"]:
+                old["excerpt"] = new["excerpt"]
+    return sorted(result, key=lambda a: (a["published_at"], a["id"]), reverse=True)
+
+def score(item, now):
+    age = max(0, (now - timestamp(item["published_at"])).total_seconds() / 3600)
+    # Relevance and corroboration complement recency rather than replacing it.
+    return ((24 - age) * 0.8 + (5 if item["source"] in PRIMARY else 3)
+            + min(len(item["sources"]) - 1, 3) * 4
+            + (3 if TOPIC.search(item["title"]) else 0)
+            + (2 if item["excerpt"] else 0)
+            + (5 if RISK.search(item["title"]) else 0))
+
+def curate(items, now):
+    valid = [a for a in items if fresh(a, now)]
+    output = []
+    for cat in CATEGORIES:
+        group = sorted((a for a in valid if a["category"] == cat),
+                       key=lambda a: (score(a, now), a["published_at"], a["id"]), reverse=True)
+        # Retain the day's eligible coverage, with a generous safety ceiling.
+        output.extend(group[:40])
+    return output
+
+def urgent(item):
+    # Never call a keyword alone breaking news. Require two distinct trusted publishers.
+    return len(set(item["sources"])) >= 2 and bool(URGENT.search(item["title"]))
+
+def load_json(path, default):
+    return json.loads(path.read_text()) if path.exists() else default
+
+def save_json(path, data):
+    body = json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
+    if path.exists() and path.read_text() == body: return
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temp = path.with_suffix(".tmp")
+    temp.write_text(body)
+    temp.replace(path)
+
+def display_date(s):
+    return timestamp(s).astimezone(CENTRAL).strftime("%b. %d · %I:%M %p CT").replace(" 0", " ")
+
+def render_article(item, lead=False):
+    esc = lambda t: escape(t, quote=True)
+    tag = "Lead story" if lead else ("Developing" if urgent(item) else item["category"])
+    description = f'          <p>{esc(item["excerpt"])}</p>\n' if item["excerpt"] else ""
+    return (f'        <article class="story{" lead" if lead else ""}">\n'
+            f'          <div class="eyebrow">{esc(tag)}</div>\n'
+            f'          <h3><a href="{esc(item["url"])}" target="_blank" rel="noopener noreferrer">{esc(item["title"])}</a></h3>\n'
+            f'{description}'
+            f'          <div class="story-footer"><span class="source">{esc(item["source"])} <span class="source-separator">·</span> {esc(display_date(item["published_at"]))}</span>'
+            f'<a class="read-more" href="{esc(item["url"])}" target="_blank" rel="noopener noreferrer" aria-label="{esc("Read more: "+item["title"]+" (opens in a new tab)")}">Read More… <span aria-hidden="true">↗</span></a></div>\n'
+            '        </article>')
+
+def render(items, now):
+    template = (ROOT / "index.html").read_text()
+    start, end = "<!-- NEWS-START -->", "<!-- NEWS-END -->"
+    if template.count(start) != 1 or template.count(end) != 1:
+        raise ValueError("Newspaper template markers missing")
+    cols = ['  <div class="paper-grid">']
+    for i, cat in enumerate(CATEGORIES):
+        group = [a for a in items if a["category"] == cat]
+        cols.append(f'      <section class="column" aria-labelledby="section-{i+1}">\n        <h2 class="section-title" id="section-{i+1}">{escape(cat)}</h2>')
+        if not group:
+            cols.append('        <p class="source">No qualifying stories in the past 24 hours.</p>')
+        for j, item in enumerate(group): cols.append(render_article(item, i == 0 and j == 0))
+        cols.append('      </section>')
+    cols.append('  </div>')
+    html = template.split(start)[0] + start + "\n" + "\n".join(cols) + "\n  " + end + template.split(end)[1]
+    local_time = now.astimezone(CENTRAL)
+    html = re.sub(r'<div class="edition">.*?</div>',
+                  f'<div class="edition"><h2>Last 24 Hours</h2><time datetime="{iso(now)}">Updated {local_time.strftime("%b %d, %I:%M %p").replace(" 0", " ")} CT</time></div>',
+                  html, count=1, flags=re.S)
+    html = html.replace("Curated headlines and summaries. Read the original reporting at each source.",
+                        "Rolling 24-hour edition · Source feed excerpts · Read the original reporting.")
+    if html.count('<section class="column"') != 3 or html.count('class="read-more"') != len(items):
+        raise ValueError("Newspaper output verification failed")
+    if SITE.exists(): shutil.rmtree(SITE)
+    SITE.mkdir()
+    (SITE / "index.html").write_text(html)
+    for path in ("assets", "CNAME", "favicon.ico", "favicon.png", "apple-touch-icon.png", "commentary"):
+        src = ROOT / path
+        if src.is_dir(): shutil.copytree(src, SITE / path)
+        elif src.is_file(): shutil.copy2(src, SITE / path)
+    required = ("index.html", "CNAME", "favicon.ico", "favicon.png", "apple-touch-icon.png", "assets/brain-in-a-jar.webp")
+    if not all((SITE / p).is_file() for p in required):
+        raise ValueError("Required branding asset missing; refusing incomplete deployment")
+
+def outputs(publish, reason):
+    output = os.environ.get("GITHUB_OUTPUT")
+    if output:
+        with open(output, "a") as f: f.write(f"publish={str(publish).lower()}\nreason={reason}\n")
+    print(f"publish={publish} ({reason})")
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--mode", choices=("collect", "curate", "publish", "force"), default="publish")
+    args = ap.parse_args()
+    now = datetime.now(UTC)
+    feeds = list(PUBLIC_FEEDS)
+    alert = os.environ.get("GOOGLE_ALERTS_FEED", "").strip()
+    if alert:
+        parsed = urlsplit(alert)
+        if parsed.scheme != "https" or parsed.hostname not in {"google.com", "www.google.com"} or not parsed.path.startswith("/alerts/feeds/"):
+            raise SystemExit("GOOGLE_ALERTS_FEED is not a valid HTTPS Google Alerts feed")
+        feeds.insert(0, ("Google Alerts", alert))
+    else:
+        print("::warning::Google Alerts repository secret is not set; using supplementary publisher feeds only.")
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        results = list(pool.map(lambda spec: fetch(spec, now), feeds))
+    incoming = []
+    successes = 0
+    for name, items, err in results:
+        if err:
+            print(f"::warning::{name} feed unavailable ({err})")
+        else:
+            successes += 1
+            incoming.extend(items)
+            print(f"{name}: {len(items)} eligible articles")
+    if not successes:
+        raise SystemExit("All feeds unavailable: last successful edition retained; no state changes.")
+    prior = load_json(STATE, {"items": []})
+    former = load_json(SNAPSHOT, {"items": [], "deployed": False})
+    merged = merge(prior["items"], incoming, now)
+    save_json(STATE, {"items": merged})
+    ranked = curate(merged, now)
+    old_items = former.get("items", [])
+    old_ids = {a["id"] for a in old_items}
+    expired = any(not fresh(a, now) for a in old_items)
+    priority = any(urgent(a) and a["id"] not in old_ids for a in ranked)
+    different = ranked != old_items
+    initial = not former.get("deployed", False)
+    due = args.mode in {"publish", "force"} or expired or priority
+    if not alert:
+        outputs(False, "Google Alerts secret not configured; collection-only setup mode")
+        return
+    if not due:
+        outputs(False, "collection/curation complete; hourly publication not due")
+        return
+    if initial and not ranked:
+        outputs(False, "no fresh eligible stories; original edition retained until first live edition")
+        return
+    if not different and not initial and args.mode != "force":
+        outputs(False, "no editorial changes")
+        return
+    render(ranked, now)
+    # The workflow records this only after Pages actually deploys successfully.
+    save_json(ROOT / "news" / "next-published.json", {"items": ranked, "deployed": True})
+    outputs(True, "priority" if priority else "expired stories" if expired else "scheduled edition")
+
+if __name__ == "__main__":
+    main()

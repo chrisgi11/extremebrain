@@ -1,0 +1,26 @@
+# Extreme Brain News Desk
+
+A rolling, 24-hour, three-column newspaper. The workflow uses only Python's standard library and GitHub Actions; no paid AI API, third-party feed proxy, or model credentials.
+
+## Schedule (America/Chicago or any time zone)
+Collection at :07, :22, :37 and :52 each hour (GitHub schedules are UTC, but each minute offset is the same in Central Time). Evaluation at :07 and :37; scheduled publication at :07 when the edition has changed. A corroborated urgent story or an expired published story may prompt an earlier update on a collection run. GitHub's cron scheduler is best-effort and may run late.
+
+The rolling window is measured from the publication timestamp in a trusted source feed. Items at or beyond 24 hours are removed on the next successful run; identical or substantially overlapping headlines are merged and later duplicates do not reset their age. The site shows Central Time. Source excerpts are limited to 22 words and attributed; no article body is scraped. When a feed provides no useful excerpt, show its headline and source link only.
+
+## One-time setup
+
+1. In **Settings → Pages → Build and deployment → Source**, select **GitHub Actions**. The existing custom domain and HTTPS settings should remain unchanged.
+2. In **Settings → Secrets and variables → Actions → New repository secret**, create `GOOGLE_ALERTS_FEED` with Chris's Google Alerts Atom feed URL as its value. Never commit it to this public repository.
+3. In **Actions → Extreme Brain News Desk → Run workflow**, select `main` and run. Verify the deployment succeeded, the domain still works, and the source count in the collection log is reasonable.
+
+Public supplementary sources are direct AI/technology feeds from Ars Technica, The Verge, TechCrunch, WIRED, MIT Technology Review, MIT News, OpenAI and Google DeepMind. The Google Alerts feed is filtered to recognized publisher domains and AI/technology topics. Failures are logged by feed name and error type, never by private URL. If all feeds fail, the workflow retains the last successful edition. When one or more feeds succeed, the news desk continues with available feeds and recently cached articles.
+
+## Operating model
+
+- The static `index.html` remains the newspaper template and a last-known manual edition if Pages is still branch-published. Keep the `NEWS-START` and `NEWS-END` markers.
+- The workflow writes only the public, curated site files to its deployment artifact. The source repository stores state and last successful publication separately under `news/`.
+- The last successful publication snapshot is recorded after deployment. Source state is committed before deploying; a failed deployment is retried on a subsequent hourly run. GitHub Actions commits use the restricted repository token, not a personal access token. These commits do not recursively trigger the workflow.
+- The pipeline ranks eligible stories using recency, relevant terms, source trust, and corroboration; priority publishing requires more than one trusted publisher and an urgent-event term. These are deterministic editorial heuristics, not independent fact-checking or a guarantee that all important stories are captured.
+- Unit tests run first. A feed outage, failed validation, a missing logo/site asset, or a conflicting push does not replace the live site with an incomplete page. Review runs and warning counts in GitHub Actions.
+- The logo, favicon and existing editorial style are preserved. Original commentary can be added separately without writing it into a news feed; the deployment also copies a future `commentary/` directory if one is present.
+- If the repository has no activity for 60 days, GitHub may disable scheduled workflows. Periodically review the Actions status.
