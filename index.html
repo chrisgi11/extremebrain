@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Extreme Brain explores artificial intelligence, emerging technology, and the ideas shaping our future.">
+  <meta name="theme-color" content="#0a1019">
+  <title>Extreme Brain — Explore what's next</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #0a1019;
+      --text: #f6f8fc;
+      --muted: #aab6c6;
+      --accent: #71e3d3;
+      --line: #273242;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      background: radial-gradient(ellipse at 76% 35%, #173140 0%, transparent 53%), var(--background);
+      color: var(--text);
+    }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+    header { padding-block: 32px; border-bottom: 1px solid var(--line); }
+    .wordmark { font-size: 1rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    .wordmark span { color: var(--accent); }
+    main { flex: 1; display: grid; align-items: center; padding-block: clamp(64px, 12vh, 144px); }
+    .hero { max-width: 860px; }
+    .topics { color: var(--accent); font-size: .79rem; letter-spacing: .15em; font-weight: 700; text-transform: uppercase; line-height: 1.8; margin: 0 0 24px; }
+    h1 { font-size: clamp(3.2rem, 9vw, 7.4rem); letter-spacing: -.076em; line-height: .98; margin: 0 0 32px; font-weight: 780; }
+    h1 span { color: var(--accent); }
+    .intro { font-size: clamp(1.12rem, 2.2vw, 1.45rem); line-height: 1.65; color: var(--muted); max-width: 620px; margin: 0; }
+    .status { display: inline-flex; align-items: center; gap: 10px; margin: 36px 0 0; color: var(--text); font-size: .9rem; font-weight: 600; }
+    .status::before { content: ""; width: 9px; height: 9px; background: var(--accent); border-radius: 50%; box-shadow: 0 0 14px #71e3d366; }
+    footer { padding-block: 24px; color: var(--muted); font-size: .85rem; border-top: 1px solid var(--line); }
+    @media (max-width: 520px) {
+      .wrap { width: calc(100% - 40px); }
+      header { padding-block: 24px; }
+      h1 { letter-spacing: -.06em; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap wordmark">Extreme<span>Brain</span></div>
+  </header>
+  <main>
+    <section class="wrap">
+      <div class="hero">
+        <p class="topics">Artificial intelligence&nbsp; / &nbsp;Technology&nbsp; / &nbsp;Ideas</p>
+        <h1>Explore<br>what's <span>next.</span></h1>
+        <p class="intro">A sharper perspective on artificial intelligence, emerging technology, and the ideas shaping our future.</p>
+        <p class="status">Coming soon</p>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">© Extreme Brain</div></footer>
+</body>
+</html>
