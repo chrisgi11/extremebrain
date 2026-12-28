@@ -492,11 +492,13 @@ def render(items, now):
     if SITE.exists(): shutil.rmtree(SITE)
     SITE.mkdir()
     (SITE / "index.html").write_text(html)
+    # The browser checks this small publication marker, not an RSS feed.
+    save_json(SITE / "edition.json", {"edition": iso(now)})
     for path in ("assets", "CNAME", "favicon.ico", "favicon.png", "apple-touch-icon.png", "commentary"):
         src = ROOT / path
         if src.is_dir(): shutil.copytree(src, SITE / path)
         elif src.is_file(): shutil.copy2(src, SITE / path)
-    required = ("index.html", "CNAME", "favicon.ico", "favicon.png", "apple-touch-icon.png", "assets/brain-in-a-jar.webp")
+    required = ("index.html", "edition.json", "CNAME", "favicon.ico", "favicon.png", "apple-touch-icon.png", "assets/brain-in-a-jar.webp", "assets/auto-refresh.js")
     if not all((SITE / p).is_file() for p in required):
         raise ValueError("Required branding asset missing; refusing incomplete deployment")
 

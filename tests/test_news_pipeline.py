@@ -62,7 +62,7 @@ class NewsDeskTests(unittest.TestCase):
             root=Path(td)
             (root/"index.html").write_text((n.ROOT/"index.html").read_text())
             (root/"assets").mkdir()
-            for f in ["CNAME","favicon.ico","favicon.png","apple-touch-icon.png","assets/brain-in-a-jar.webp"]:
+            for f in ["CNAME","favicon.ico","favicon.png","apple-touch-icon.png","assets/brain-in-a-jar.webp", "assets/auto-refresh.js"]:
                 (root/f).write_text("test asset")
             with patch.object(n,"ROOT",root), patch.object(n,"SITE",root/"_site"):
                 n.render([story()],NOW)
@@ -73,6 +73,11 @@ class NewsDeskTests(unittest.TestCase):
                 self.assertEqual(html.count('<section class="column"'),3)
                 self.assertEqual(html.count('class="read-more"'),1)
                 self.assertTrue((root/"_site/assets/brain-in-a-jar.webp").exists())
+                self.assertTrue((root/"_site/assets/auto-refresh.js").exists())
+                self.assertIn('src="assets/auto-refresh.js"', html)
+                marker = n.load_json(root/"_site/edition.json", {})
+                self.assertEqual(marker["edition"], n.iso(NOW))
+                self.assertIn(f'datetime="{marker["edition"]}"', html)
 
 
 

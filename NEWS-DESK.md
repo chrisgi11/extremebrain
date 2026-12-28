@@ -5,7 +5,7 @@ A rolling, 24-hour, three-column newspaper. The workflow uses only Python's stan
 ## Schedule (America/Chicago or any time zone)
 Collection at :07, :22, :37 and :52 each hour (GitHub schedules are UTC, but each minute offset is the same in Central Time). Evaluation at :07 and :37; scheduled publication at :07 when the edition has changed. A corroborated urgent story or an expired published story may prompt an earlier update on a collection run. GitHub's cron scheduler is best-effort and may run late.
 
-The rolling window is measured from the publication timestamp in a trusted source feed. Items at or beyond 24 hours are removed on the next successful run; identical or substantially overlapping headlines are merged and later duplicates do not reset their age. The site shows Central Time. Source excerpts are limited to 22 words and attributed; no article body is scraped. When a feed provides no useful excerpt, show its headline and source link only.
+The rolling window is measured from the publication timestamp in a trusted source feed. Items at or beyond 24 hours are removed on the next successful run; identical or substantially overlapping headlines are merged and later duplicates do not reset their age. The site shows Central Time. An open browser checks a lightweight publication marker every 15 minutes and reloads only when a newer edition is live. Background tabs may be throttled by the browser; an overdue check runs when the tab becomes visible again. Failed checks never reload the page. Source excerpts are limited to 22 words and attributed; no article body is scraped. When a feed provides no useful excerpt, show its headline and source link only.
 
 ## One-time setup
 
