@@ -35,7 +35,11 @@ PUBLIC_FEEDS = (
     ("OpenAI", "https://openai.com/news/rss.xml"),
     ("Google DeepMind", "https://deepmind.google/blog/rss.xml"),
     ("Anthropic Newsroom", "https://www.anthropic.com/news"),
+    ("CIO", "https://www.cio.com/feed/"),
+    ("Computerworld", "https://www.computerworld.com/index.rss"),
+    ("InformationWeek", "https://www.informationweek.com/rss.xml"),
 )
+ENTERPRISE_FEEDS = {"CIO", "Computerworld", "InformationWeek"}
 # Deliberate allowlist for Google Alerts. Direct feeds are also validated against these domains.
 TRUSTED = {
     "arstechnica.com": "Ars Technica", "theverge.com": "The Verge",
@@ -52,6 +56,9 @@ TRUSTED = {
     "nvidia.com": "NVIDIA", "meta.com": "Meta", "huggingface.co": "Hugging Face",
     "nature.com": "Nature", "science.org": "Science", "arxiv.org": "arXiv",
     "venturebeat.com": "VentureBeat", "businessinsider.com": "Business Insider",
+    "cio.com": "CIO", "computerworld.com": "Computerworld",
+    "informationweek.com": "InformationWeek", "infoworld.com": "InfoWorld",
+    "networkworld.com": "Network World", "csoonline.com": "CSO",
     "axios.com": "Axios", "semianalysis.com": "SemiAnalysis", "tomshardware.com": "Tom's Hardware",
 }
 PRIMARY = {"OpenAI", "Google DeepMind", "Anthropic", "Google", "NIST", "CISA", "MIT News",
@@ -60,6 +67,10 @@ CATEGORIES = ("AI & Research", "Security & Policy", "Technology & Industry")
 RISK = re.compile(r"\b(security|cyber|breach|hack|vulnerability|regulat\w*|policy|law|legislation|safety|alignment|rogue|risk|guardrails?|lawsuit|privacy|fraud|export controls?)\b", re.I)
 INDUSTRY = re.compile(r"\b(chips?|semiconductors?|nvidia|intel|amd|data cent[er]+s?|infrastructure|investment|funding|acquisition|startup|enterprise|cloud|product|market|hardware|business|partnership)\b", re.I)
 TOPIC = re.compile(r"\b(ai|artificial intelligence|agentic|chatgpt|openai|anthropic|claude|gemini|deepmind|machine learning|llm|large language models?|robots?|robotics|nvidia|semiconductors?|gpus?|data cent[er]+s?|cybersecurity|quantum|copilot|mistral)\b", re.I)
+# A narrower AI filter prevents general enterprise-IT feeds from flooding the desk.
+AI_TERMS = re.compile(r"\b(ai|artificial intelligence|agentic|rogue agents?|chatgpt|openai|anthropic|claude|gemini|deepmind|machine learning|llms?|large language models?|copilot|generative models?)\b", re.I)
+BUSINESS_CONTEXT = re.compile(r"\b(enterprises?|corporat\w*|compan(?:y|ies)|business(?:es)?|workforces?|employees?|workplace|organizations?|firms?|employers?|operations?|customers?|CIOs?|CTOs?|CFOs?|CEOs?|banks?|insurers?|retailers?|manufactur\w*|airlines?|hospitals?|healthcare|refiner\w*|supply chains?|IT departments?|call cent(?:er|re)s?)\b", re.I)
+ADOPTION_ACTION = re.compile(r"\b(adopt\w*|deploy\w*|implement\w*|integrat\w*|roll[ -]?out\w*|roll(?:s|ed|ing)? out|pilots?|pilot(?:ing|ed)|scale[sd]?|scaling|us(?:e[sd]?|ing)|automat\w*|operationaliz\w*|introduc\w*|embed\w*|invest\w*|moderniz\w*|productivity|cost savings|return on investment|ROI)\b", re.I)
 URGENT = re.compile(r"\b(critical vulnerability|security incident|data breach|cyberattack|emergency|major outage|suspends?|halted|recall|ban|exploited)\b", re.I)
 STOP = set("a an the is are was were be has have had with in of to and or for by on as at from after over new says said ai artificial intelligence".split())
 STAMP_KEYS = ("published", "pubDate", "date", "updated")
@@ -155,10 +166,18 @@ def link(node):
             if value: return value
     return field(node, "guid")
 
-def category(title, excerpt):
+def enterprise_adoption(title, context=""):
+    """Editorial signal, not proof of a company's deployment or results."""
+    text = title + " " + context
+    return bool(AI_TERMS.search(text) and BUSINESS_CONTEXT.search(text) and ADOPTION_ACTION.search(text))
+
+def is_enterprise(item):
+    return item.get("enterprise_adoption", False) or enterprise_adoption(item["title"], item["excerpt"])
+
+def category(title, excerpt, adoption=False):
     text = title + " " + excerpt
     if RISK.search(text): return CATEGORIES[1]
-    if INDUSTRY.search(text): return CATEGORIES[2]
+    if adoption or enterprise_adoption(title, excerpt) or INDUSTRY.search(text): return CATEGORIES[2]
     return CATEGORIES[0]
 
 def parse_feed(raw, name, now):
@@ -180,13 +199,21 @@ def parse_feed(raw, name, now):
         source = publisher(url)
         title = clean(field(entry, "title"))
         if not title or len(title) > 300: continue
-        if name == "Google Alerts" and not TOPIC.search(title + " " + field(entry, "summary", "description")):
+        summary = field(entry, "summary", "description", "content")
+        # Use a bounded portion of the publisher's feed metadata for classification.
+        context = " ".join(clean(summary).split()[:70])
+        combined = title + " " + context
+        if name == "Google Alerts" and not (TOPIC.search(combined) or AI_TERMS.search(combined)):
             continue
-        excerpt = teaser(field(entry, "summary", "description", "content"), title, source)
+        if name in ENTERPRISE_FEEDS and not AI_TERMS.search(combined):
+            continue
+        excerpt = teaser(summary, title, source)
+        adoption = enterprise_adoption(title, context)
         items.append({
             "id": sha256(url.encode()).hexdigest()[:20], "url": url,
             "title": title, "excerpt": excerpt, "source": source,
-            "sources": [source], "published_at": iso(dt), "category": category(title, excerpt),
+            "sources": [source], "published_at": iso(dt), "category": category(title, excerpt, adoption),
+            "enterprise_adoption": adoption,
         })
     if entries and not date_count:
         raise ValueError("Feed entries lack usable publication timestamps")
@@ -411,8 +438,11 @@ def merge(previous, incoming, now):
             # Keep the first article's identity, date and link; a later duplicate never
             # renews its lifetime. Independent source names are useful corroboration.
             old["sources"] = sorted(set(old["sources"]) | set(new["sources"]))
-            if not old["excerpt"] and old["url"] == new["url"]:
-                old["excerpt"] = new["excerpt"]
+            if old["url"] == new["url"]:
+                if not old["excerpt"]:
+                    old["excerpt"] = new["excerpt"]
+                if is_enterprise(new):
+                    old["enterprise_adoption"] = True
     return sorted(result, key=lambda a: (a["published_at"], a["id"]), reverse=True)
 
 def score(item, now):
@@ -422,10 +452,19 @@ def score(item, now):
             + min(len(item["sources"]) - 1, 3) * 4
             + (3 if TOPIC.search(item["title"]) else 0)
             + (2 if item["excerpt"] else 0)
-            + (5 if RISK.search(item["title"]) else 0))
+            + (5 if RISK.search(item["title"]) else 0)
+            + (5 if is_enterprise(item) else 0))
 
 def curate(items, now):
-    valid = [a for a in items if fresh(a, now)]
+    valid = []
+    for article in items:
+        if not fresh(article, now):
+            continue
+        a = dict(article)
+        if is_enterprise(a):
+            a["enterprise_adoption"] = True
+            a["category"] = category(a["title"], a["excerpt"], True)
+        valid.append(a)
     output = []
     for cat in CATEGORIES:
         group = sorted((a for a in valid if a["category"] == cat),
@@ -456,7 +495,9 @@ def display_date(s, precision="time"):
 
 def render_article(item, lead=False):
     esc = lambda t: escape(t, quote=True)
-    tag = "Lead story" if lead else ("Developing" if urgent(item) else item["category"])
+    tag = ("Lead story" if lead else "Developing" if urgent(item)
+           else "Enterprise AI" if item["category"] == CATEGORIES[2] and is_enterprise(item)
+           else item["category"])
     description = f'          <p>{esc(item["excerpt"])}</p>\n' if item["excerpt"] else ""
     return (f'        <article class="story{" lead" if lead else ""}">\n'
             f'          <div class="eyebrow">{esc(tag)}</div>\n'

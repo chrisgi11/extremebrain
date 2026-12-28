@@ -26,6 +26,37 @@ class NewsDeskTests(unittest.TestCase):
         self.assertEqual(found[0]["url"],"https://www.reuters.com/tech/report")
         self.assertEqual(found[0]["source"],"Reuters")
 
+    def test_enterprise_feeds_filter_general_it_and_prioritize_adoption(self):
+        rss = b"""<rss><channel>
+          <item><title>Retailer deploys AI agents across stores</title><link>https://www.cio.com/article/retail-ai</link><pubDate>Mon, 28 Dec 2026 19:00:00 GMT</pubDate><description>Employees will use the tools to improve inventory management and customer service.</description></item>
+          <item><title>Windows storage update for IT departments</title><link>https://www.cio.com/article/storage</link><pubDate>Mon, 28 Dec 2026 19:00:00 GMT</pubDate><description>New storage settings for enterprise administrators.</description></item>
+          <item><title>AI benchmark announcement</title><link>https://www.cio.com/article/benchmark</link><pubDate>Mon, 28 Dec 2026 19:00:00 GMT</pubDate><description>Researchers compare models using a new benchmark for reasoning.</description></item>
+        </channel></rss>"""
+        items = n.parse_feed(rss, "CIO", NOW)
+        self.assertEqual(len(items), 2)
+        enterprise, generic = items
+        self.assertEqual(enterprise["source"], "CIO")
+        self.assertTrue(enterprise["enterprise_adoption"])
+        self.assertEqual(enterprise["category"], n.CATEGORIES[2])
+        self.assertIn("Enterprise AI", n.render_article(enterprise))
+        self.assertFalse(generic["enterprise_adoption"])
+        self.assertGreater(n.score(enterprise, NOW), n.score(generic, NOW))
+        self.assertEqual(n.category("Bank deploys AI agents despite security risks", ""), n.CATEGORIES[1])
+
+    def test_enterprise_alert_metadata_and_rolling_window(self):
+        atom = b"""<feed xmlns="http://www.w3.org/2005/Atom"><entry>
+        <title>Major retailer expands technology program</title><published>2026-12-28T19:00:00Z</published>
+        <link href="https://www.informationweek.com/retailer"/>
+        <content type="html">The company is implementing artificial intelligence in customer operations.</content>
+        </entry></feed>"""
+        items = n.parse_feed(atom, "Google Alerts", NOW)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["category"], n.CATEGORIES[2])
+        self.assertTrue(items[0]["enterprise_adoption"])
+        self.assertFalse(n.curate(items, NOW+timedelta(hours=24)))
+        old = story(title="Bank adopts AI for operations")
+        self.assertTrue(n.curate([old], NOW)[0]["enterprise_adoption"])
+
     def test_old_and_missing_dates_never_republish(self):
         rss=b'''<rss><channel><item><title>Old AI launch</title><link>https://www.reuters.com/old</link><pubDate>Sun, 27 Dec 2026 19:59:00 GMT</pubDate></item></channel></rss>'''
         self.assertEqual(n.parse_feed(rss,"Reuters",NOW),[])
