@@ -94,6 +94,24 @@ def clean(s):
     p.feed(s or "")
     return re.sub(r"\s+", " ", unescape(" ".join(p.parts))).strip()
 
+PREVIEW_WORD_LIMIT = 22
+
+def bounded_preview(text):
+    """Retain at most the original 22-word teaser; never save the full description."""
+    words = text.split()
+    if len(words) < 5:
+        return ""
+    return " ".join(words[:PREVIEW_WORD_LIMIT]) + ("…" if len(words) > PREVIEW_WORD_LIMIT else "")
+
+def teaser(text, title, source):
+    text = clean(text)
+    text = re.sub(r"^(?:Read more:|Read more|Continue reading)\s*", "", text, flags=re.I)
+    if text.lower().startswith(title.lower()):
+        text = text[len(title):].strip(" -–—:|")
+    if not text or text.casefold() in {title.casefold(), source.casefold()}:
+        return ""
+    return bounded_preview(text)
+
 def local(tag):
     return tag.split("}")[-1]
 
@@ -199,7 +217,7 @@ def parse_feed(raw, name, now):
         adoption = enterprise_adoption(title, context)
         items.append({
             "id": sha256(url.encode()).hexdigest()[:20], "url": url,
-            "title": title, "source": source,
+            "title": title, "source": source, "excerpt": teaser(summary, title, source),
             "sources": [source], "published_at": iso(dt), "category": category(title, context, adoption),
             "enterprise_adoption": adoption,
         })
@@ -352,6 +370,7 @@ def newsroom_item(row, article_html, now):
     return {
         "id": sha256(row["url"].encode()).hexdigest()[:20],
         "url": row["url"], "title": title, "source": "Anthropic",
+        "excerpt": teaser(row["excerpt"], title, "Anthropic"),
         "sources": ["Anthropic"], "published_at": iso(published),
         "category": category(title, context, adoption), "date_precision": "time" if precise else "date",
         "enterprise_adoption": adoption,
@@ -417,28 +436,31 @@ def fresh(item, now):
     dt = timestamp(item["published_at"])
     return dt is not None and now - WINDOW < dt <= now + timedelta(minutes=10)
 
-def metadata_only(item):
-    """Retain only headline/link metadata; never persist publisher-written prose."""
+def publication_item(item):
+    """Retain link metadata and only a bounded public-source preview, not the raw feed."""
     keys = ("id", "url", "title", "source", "sources", "published_at", "category", "date_precision")
     a = {k: item[k] for k in keys if k in item}
-    adoption = is_enterprise(item)  # legacy excerpt may inform migration, but is discarded
+    a["excerpt"] = bounded_preview(item.get("excerpt", ""))
+    adoption = is_enterprise(item)
     a["enterprise_adoption"] = adoption
     if adoption and a["category"] != CATEGORIES[1]:
         a["category"] = category(a["title"], item.get("excerpt", ""), True)
     return a
 
 def merge(previous, incoming, now):
-    result = [metadata_only(a) for a in previous if fresh(a, now)]
+    result = [publication_item(a) for a in previous if fresh(a, now)]
     for new in sorted(incoming, key=lambda a: (a["published_at"], a["url"])):
         if not fresh(new, now): continue
         old = next((a for a in result if duplicate(a, new)), None)
         if old is None:
-            result.append(metadata_only(new))
+            result.append(publication_item(new))
         else:
             # Keep the first article's identity, date and link; a later duplicate never
             # renews its lifetime. Independent source names are useful corroboration.
             old["sources"] = sorted(set(old["sources"]) | set(new["sources"]))
             if old["url"] == new["url"]:
+                if not old["excerpt"]:
+                    old["excerpt"] = bounded_preview(new.get("excerpt", ""))
                 if is_enterprise(new):
                     old["enterprise_adoption"] = True
                     if old["category"] != CATEGORIES[1]:
@@ -453,6 +475,7 @@ def score(item, now):
     return ((24 - age) * 0.8 + (5 if item["source"] in PRIMARY else 3)
             + min(len(item["sources"]) - 1, 3) * 4
             + (3 if TOPIC.search(item["title"]) else 0)
+            + (2 if item.get("excerpt") else 0)
             + (5 if RISK.search(item["title"]) else 0)
             + (5 if is_enterprise(item) else 0))
 
@@ -461,7 +484,7 @@ def curate(items, now):
     for article in items:
         if not fresh(article, now):
             continue
-        valid.append(metadata_only(article))
+        valid.append(publication_item(article))
     output = []
     for cat in CATEGORIES:
         group = sorted((a for a in valid if a["category"] == cat),
@@ -491,7 +514,7 @@ def display_date(s, precision="time"):
     return timestamp(s).astimezone(CENTRAL).strftime("%b. %d · %I:%M %p CT").replace(" 0", " ")
 
 def editorial_summaries():
-    """Explicitly supplied, reviewed editorial material; never use feed descriptions.
+    """Explicitly supplied, reviewed editorial material overrides the source preview.
     Authorized summaries must include display credit and a recorded permission reference.
     The repository editor is responsible for confirming permission and its conditions.
     """
@@ -520,7 +543,9 @@ def render_article(item, lead=False, editorial=None):
     description = ""
     if editorial:
         summary, credit = editorial
-        description = f'          <p>{esc(summary)} <span class="summary-credit">— {esc(credit)}</span></p>\n' 
+        description = f'          <p>{esc(summary)} <span class="summary-credit">— {esc(credit)}</span></p>\n'
+    elif preview := bounded_preview(item.get("excerpt", "")):
+        description = f'          <p>{esc(preview)}</p>\n'
     return (f'        <article class="story{" lead" if lead else ""}">\n'
             f'          <div class="eyebrow">{esc(tag)}</div>\n'
             f'          <h3><a href="{esc(item["url"])}" target="_blank" rel="noopener noreferrer">{esc(item["title"])}</a></h3>\n'

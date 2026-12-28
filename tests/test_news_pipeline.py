@@ -25,8 +25,8 @@ class NewsDeskTests(unittest.TestCase):
         self.assertEqual(len(found),1)
         self.assertEqual(found[0]["url"],"https://www.reuters.com/tech/report")
         self.assertEqual(found[0]["source"],"Reuters")
-        self.assertNotIn("excerpt", found[0])
-        self.assertNotIn("A report about safeguards", str(found[0]))
+        self.assertIn("A report about safeguards", found[0]["excerpt"])
+        self.assertLessEqual(len(found[0]["excerpt"].split()), 22)
 
     def test_enterprise_feeds_filter_general_it_and_prioritize_adoption(self):
         rss = b"""<rss><channel>
@@ -88,19 +88,39 @@ class NewsDeskTests(unittest.TestCase):
         with self.assertRaises(ValueError): n.parse_feed(b'<!DOCTYPE rss><rss/>',"A",NOW)
         self.assertNotIn("bad",n.clean("<script>bad</script><p>Good</p>"))
 
-    def test_legacy_publisher_prose_discarded_from_state_and_publication(self):
+    def test_public_source_previews_bounded_and_restored(self):
         legacy = story(title="Bank deploys AI for operations")
-        legacy["summary"] = "Do not publish this."
+        legacy["excerpt"] = " ".join(["word"] * 40)
+        legacy["summary"] = "Do not publish this raw field."
         legacy["description"] = "Also not for publication."
         merged = n.merge([legacy], [], NOW)
         ranked = n.curate(merged, NOW)
         for article in (merged[0], ranked[0]):
             self.assertTrue(article["enterprise_adoption"])
             self.assertEqual(article["category"], n.CATEGORIES[2])
-            for key in ("excerpt", "summary", "description", "content"):
+            self.assertEqual(len(article["excerpt"].split()), 22)
+            self.assertTrue(article["excerpt"].endswith("…"))
+            for key in ("summary", "description", "content"):
                 self.assertNotIn(key, article)
             self.assertEqual(article["published_at"], legacy["published_at"])
+        self.assertIn(ranked[0]["excerpt"], n.render_article(legacy))
         self.assertNotIn(legacy["excerpt"], n.render_article(legacy))
+        cached = story(title="Bank deploys AI for operations")
+        cached.pop("excerpt")
+        rehydrated = n.merge([cached], [legacy], NOW)
+        self.assertEqual(rehydrated[0]["excerpt"], ranked[0]["excerpt"])
+        self.assertNotIn("<p>", n.render_article(cached))
+
+    def test_teaser_safety_and_source_attribution(self):
+        self.assertEqual(n.teaser(" ".join(["word"] * 40), "Title", "Source").count("word"), 22)
+        self.assertEqual(n.teaser("Title Source", "Title", "Source"), "")
+        article = story()
+        article["excerpt"] = "A short source preview about <script> & careful extraction."
+        html = n.render_article(article)
+        self.assertIn("&lt;script&gt; &amp;", html)
+        self.assertNotIn("<script>", html)
+        self.assertIn("Reuters", html)
+        self.assertIn('target="_blank"', html)
 
     def test_editorial_summary_requires_explicit_origin_and_permission(self):
         with TemporaryDirectory() as td:
@@ -114,6 +134,7 @@ class NewsDeskTests(unittest.TestCase):
                 result = n.editorial_summaries()
                 self.assertIn("Extreme Brain summary", n.render_article(story(), editorial=result[url]))
                 self.assertIn("context &amp; perspective.", n.render_article(story(), editorial=result[url]))
+                self.assertNotIn(story()["excerpt"], n.render_article(story(), editorial=result[url]))
                 unauth = {**original, "kind": "authorized", "credit": "Source credit"}
                 n.save_json(path, {"items": [unauth]})
                 with self.assertRaises(ValueError):
@@ -138,8 +159,8 @@ class NewsDeskTests(unittest.TestCase):
                 self.assertIn("Copyright &amp; Attribution",html)
                 self.assertIn("without advertising or subscriptions",html)
                 self.assertNotIn("mailto:",html)
-                self.assertNotIn(story()["excerpt"], html)
-                self.assertNotIn("Source feed excerpts", html)
+                self.assertIn(story()["excerpt"], html)
+                self.assertIn("Brief previews may come from public source feeds", html)
                 self.assertIn("Last 24 Hours",html)
                 self.assertIn('target="_blank"',html)
                 self.assertEqual(html.count('<section class="column"'),3)
@@ -182,7 +203,7 @@ class AnthropicNewsroomTests(unittest.TestCase):
         self.assertEqual(item["published_at"], "2026-12-28T15:30:00Z")
         self.assertEqual(item["date_precision"], "time")
         self.assertEqual(item["source"], "Anthropic")
-        self.assertNotIn("excerpt", item)
+        self.assertIn("advanced business", item["excerpt"])
         self.assertFalse(n.fresh(item, NOW + timedelta(hours=24)))
         old = b"""<meta property="article:published_time" content="2026-12-27T10:00:00Z">
                    <meta property="article:modified_time" content="2026-12-28T19:55:00Z">"""
