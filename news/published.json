@@ -4,32 +4,6 @@
     {
       "category": "AI & Research",
       "enterprise_adoption": false,
-      "excerpt": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the…",
-      "id": "5a5a3ce35c17703f7934",
-      "published_at": "2026-12-28T13:00:00Z",
-      "source": "The Verge",
-      "sources": [
-        "The Verge"
-      ],
-      "title": "I’m ready to hand my inbox over to AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of,…",
-      "id": "9cddf240f6998b29f6b7",
-      "published_at": "2026-12-28T12:30:00Z",
-      "source": "The Verge",
-      "sources": [
-        "The Verge"
-      ],
-      "title": "The year AI broke our faith in the written world",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
       "excerpt": "One of AI’s most advanced abilities is coding but math is a strong contender, too. Math moves quickly because it’s easy to…",
       "id": "a8bb6cd7731e5681c370",
       "published_at": "2026-12-28T10:02:04Z",
@@ -82,15 +56,15 @@
     {
       "category": "Security & Policy",
       "enterprise_adoption": false,
-      "excerpt": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it…",
-      "id": "cff45173d5416087ebe5",
-      "published_at": "2026-12-28T15:13:10Z",
-      "source": "The Verge",
+      "excerpt": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people…",
+      "id": "107c36ddee9dc6cb5720",
+      "published_at": "2026-12-28T22:30:28Z",
+      "source": "TechCrunch",
       "sources": [
-        "The Verge"
+        "TechCrunch"
       ],
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
     },
     {
       "category": "Security & Policy",
@@ -118,32 +92,6 @@
       ],
       "title": "12 times attackers exploited critical AI-discovered bugs in 2026",
       "url": "https://www.computerworld.com/article/4265403/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026-2.html"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much…",
-      "id": "7998aa4757501d6d13b4",
-      "published_at": "2026-12-28T12:00:00Z",
-      "source": "The Verge",
-      "sources": [
-        "The Verge"
-      ],
-      "title": "The AI race to where?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally,…",
-      "id": "30bce7bad3c21c42ea7d",
-      "published_at": "2026-12-27T22:15:00Z",
-      "source": "TechCrunch",
-      "sources": [
-        "TechCrunch"
-      ],
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
     },
     {
       "category": "Technology & Industry",
