@@ -7,6 +7,7 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import news_pipeline as n
+import summarize
 
 NOW = datetime(2026, 12, 28, 20, tzinfo=timezone.utc)
 
@@ -25,8 +26,8 @@ class NewsDeskTests(unittest.TestCase):
         self.assertEqual(len(found),1)
         self.assertEqual(found[0]["url"],"https://www.reuters.com/tech/report")
         self.assertEqual(found[0]["source"],"Reuters")
-        self.assertIn("A report about safeguards", found[0]["excerpt"])
-        self.assertLessEqual(len(found[0]["excerpt"].split()), 22)
+        self.assertIn("A report about safeguards", found[0]["_evidence"])
+        self.assertNotIn("_evidence", n.merge([], found, NOW)[0])
 
     def test_enterprise_feeds_filter_general_it_and_prioritize_adoption(self):
         rss = b"""<rss><channel>
@@ -88,39 +89,62 @@ class NewsDeskTests(unittest.TestCase):
         with self.assertRaises(ValueError): n.parse_feed(b'<!DOCTYPE rss><rss/>',"A",NOW)
         self.assertNotIn("bad",n.clean("<script>bad</script><p>Good</p>"))
 
-    def test_public_source_previews_bounded_and_restored(self):
+    def test_publisher_prose_never_persisted_or_rendered(self):
         legacy = story(title="Bank deploys AI for operations")
         legacy["excerpt"] = " ".join(["word"] * 40)
-        legacy["summary"] = "Do not publish this raw field."
-        legacy["description"] = "Also not for publication."
+        legacy["summary"] = "Do not publish raw fields."
+        legacy["_evidence"] = "Transient evidence."
         merged = n.merge([legacy], [], NOW)
         ranked = n.curate(merged, NOW)
         for article in (merged[0], ranked[0]):
             self.assertTrue(article["enterprise_adoption"])
             self.assertEqual(article["category"], n.CATEGORIES[2])
-            self.assertEqual(len(article["excerpt"].split()), 22)
-            self.assertTrue(article["excerpt"].endswith("…"))
-            for key in ("summary", "description", "content"):
+            for key in ("excerpt", "summary", "description", "content", "_evidence"):
                 self.assertNotIn(key, article)
-            self.assertEqual(article["published_at"], legacy["published_at"])
-        self.assertIn(ranked[0]["excerpt"], n.render_article(legacy))
-        self.assertNotIn(legacy["excerpt"], n.render_article(legacy))
-        cached = story(title="Bank deploys AI for operations")
-        cached.pop("excerpt")
-        rehydrated = n.merge([cached], [legacy], NOW)
-        self.assertEqual(rehydrated[0]["excerpt"], ranked[0]["excerpt"])
-        self.assertNotIn("<p>", n.render_article(cached))
+        self.assertNotIn("<p>", n.render_article(legacy))
+        self.assertEqual(merged[0]["published_at"], legacy["published_at"])
 
-    def test_teaser_safety_and_source_attribution(self):
-        self.assertEqual(n.teaser(" ".join(["word"] * 40), "Title", "Source").count("word"), 22)
-        self.assertEqual(n.teaser("Title Source", "Title", "Source"), "")
-        article = story()
-        article["excerpt"] = "A short source preview about <script> & careful extraction."
+    def test_source_homepage_and_safe_links(self):
+        self.assertEqual(set(n.TRUSTED.values()), set(n.SOURCE_HOME))
+        article = story(source="The Verge", url="https://www.theverge.com/story")
         html = n.render_article(article)
-        self.assertIn("&lt;script&gt; &amp;", html)
-        self.assertNotIn("<script>", html)
-        self.assertIn("Reuters", html)
-        self.assertIn('target="_blank"', html)
+        self.assertIn('class="source-link" href="https://www.theverge.com/" target="_blank" rel="noopener noreferrer"', html)
+        self.assertEqual(html.count('href="https://www.theverge.com/story"'), 2)
+        self.assertEqual(html.count('target="_blank"'), 3)
+        self.assertNotIn("source-link", n.render_article(story(source="Unknown")))
+        self.assertNotIn(article["excerpt"], html)
+
+    def test_ai_summary_caching_and_fail_open(self):
+        article = story()
+        evidence = " ".join(f"fact{i}" for i in range(80))
+        incoming = [{**article, "_evidence": evidence}]
+        text = "The research team announced a new tool that helps administrators identify security problems across deployed systems. According to the report, the software will initially be available to a limited group of customers before a wider release, with the rollout subject to further testing and feedback."
+        self.assertTrue(summarize.valid_summary(text, evidence))
+        self.assertFalse(summarize.valid_summary("Too short.", evidence))
+        self.assertFalse(summarize.valid_summary(" ".join(evidence.split()[:45]), evidence))
+        with patch.object(summarize, "request_summaries", return_value={article["id"]: text}) as api:
+            self.assertEqual(summarize.enrich([article], incoming, {}, ""), 0)
+            api.assert_not_called()
+            self.assertEqual(summarize.enrich([article], incoming, {}, "test-key"), 1)
+            self.assertEqual(summarize.enrich([article], incoming, {}, "test-key"), 0)
+            api.assert_called_once()
+        persisted = n.curate(n.merge([article], incoming, NOW), NOW)[0]
+        self.assertEqual(persisted["ai_summary"], text)
+        self.assertNotIn("_evidence", persisted)
+        self.assertIn("Extreme Brain AI summary", n.render_article(persisted))
+        self.assertNotIn("Why It Matters", n.render_article(persisted))
+        failure = story()
+        with patch.object(summarize, "request_summaries", side_effect=TimeoutError):
+            self.assertEqual(summarize.enrich([failure], incoming, {}, "test-key"), 0)
+        self.assertNotIn("ai_summary", failure)
+        self.assertIn("Read More", n.render_article(failure))
+
+    def test_weak_evidence_and_manual_summary_skip_api(self):
+        article = story()
+        with patch.object(summarize, "request_summaries") as api:
+            self.assertEqual(summarize.enrich([article], [{**article, "_evidence":"Too short"}], {}, "test-key"), 0)
+            self.assertEqual(summarize.enrich([article], [{**article, "_evidence":"word "*90}], {article["url"]:("manual","credit")}, "test-key"), 0)
+            api.assert_not_called()
 
     def test_editorial_summary_requires_explicit_origin_and_permission(self):
         with TemporaryDirectory() as td:
@@ -159,8 +183,8 @@ class NewsDeskTests(unittest.TestCase):
                 self.assertIn("Copyright &amp; Attribution",html)
                 self.assertIn("without advertising or subscriptions",html)
                 self.assertNotIn("mailto:",html)
-                self.assertIn(story()["excerpt"], html)
-                self.assertIn("Brief previews may come from public source feeds", html)
+                self.assertNotIn(story()["excerpt"], html)
+                self.assertIn("automated summaries are labeled as AI-generated", html)
                 self.assertIn("Last 24 Hours",html)
                 self.assertIn('target="_blank"',html)
                 self.assertEqual(html.count('<section class="column"'),3)
@@ -203,7 +227,7 @@ class AnthropicNewsroomTests(unittest.TestCase):
         self.assertEqual(item["published_at"], "2026-12-28T15:30:00Z")
         self.assertEqual(item["date_precision"], "time")
         self.assertEqual(item["source"], "Anthropic")
-        self.assertIn("advanced business", item["excerpt"])
+        self.assertIn("advanced business", item["_evidence"])
         self.assertFalse(n.fresh(item, NOW + timedelta(hours=24)))
         old = b"""<meta property="article:published_time" content="2026-12-27T10:00:00Z">
                    <meta property="article:modified_time" content="2026-12-28T19:55:00Z">"""
@@ -233,3 +257,4 @@ class AnthropicNewsroomTests(unittest.TestCase):
         self.assertEqual(requests,[n.ANTHROPIC_NEWSROOM,"https://www.anthropic.com/news/example-release"])
 
 if __name__=="__main__": unittest.main()
+

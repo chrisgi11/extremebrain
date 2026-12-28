@@ -16,6 +16,7 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit, urljoin
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 from zoneinfo import ZoneInfo
+import summarize
 
 ROOT = Path(__file__).resolve().parents[1]
 STATE = ROOT / "news" / "state.json"
@@ -61,6 +62,31 @@ TRUSTED = {
     "networkworld.com": "Network World", "csoonline.com": "CSO",
     "axios.com": "Axios", "semianalysis.com": "SemiAnalysis", "tomshardware.com": "Tom's Hardware",
 }
+# Publisher homepages are explicit, trusted HTTPS destinations, not arbitrary article origins.
+SOURCE_HOME = {
+    "Ars Technica": "https://arstechnica.com/", "The Verge": "https://www.theverge.com/",
+    "TechCrunch": "https://techcrunch.com/", "WIRED": "https://www.wired.com/",
+    "MIT Technology Review": "https://www.technologyreview.com/", "MIT News": "https://news.mit.edu/",
+    "OpenAI": "https://openai.com/", "Google DeepMind": "https://deepmind.google/",
+    "Anthropic": "https://www.anthropic.com/", "Google": "https://blog.google/",
+    "Reuters": "https://www.reuters.com/", "Associated Press": "https://apnews.com/",
+    "BBC": "https://www.bbc.com/", "Financial Times": "https://www.ft.com/",
+    "The Wall Street Journal": "https://www.wsj.com/", "Bloomberg": "https://www.bloomberg.com/",
+    "The New York Times": "https://www.nytimes.com/", "CNBC": "https://www.cnbc.com/",
+    "The Guardian": "https://www.theguardian.com/", "IEEE Spectrum": "https://spectrum.ieee.org/",
+    "The Register": "https://www.theregister.com/", "BleepingComputer": "https://www.bleepingcomputer.com/",
+    "NIST": "https://www.nist.gov/", "CISA": "https://www.cisa.gov/",
+    "Microsoft": "https://www.microsoft.com/", "NVIDIA": "https://www.nvidia.com/",
+    "Meta": "https://www.meta.com/", "Hugging Face": "https://huggingface.co/",
+    "Nature": "https://www.nature.com/", "Science": "https://www.science.org/",
+    "arXiv": "https://arxiv.org/", "VentureBeat": "https://venturebeat.com/",
+    "Business Insider": "https://www.businessinsider.com/", "CIO": "https://www.cio.com/",
+    "Computerworld": "https://www.computerworld.com/", "InformationWeek": "https://www.informationweek.com/",
+    "InfoWorld": "https://www.infoworld.com/", "Network World": "https://www.networkworld.com/",
+    "CSO": "https://www.csoonline.com/", "Axios": "https://www.axios.com/",
+    "SemiAnalysis": "https://semianalysis.com/", "Tom's Hardware": "https://www.tomshardware.com/",
+}
+
 PRIMARY = {"OpenAI", "Google DeepMind", "Anthropic", "Google", "NIST", "CISA", "MIT News",
            "Microsoft", "NVIDIA", "Meta", "Hugging Face", "Nature", "Science", "arXiv"}
 CATEGORIES = ("AI & Research", "Security & Policy", "Technology & Industry")
@@ -94,23 +120,15 @@ def clean(s):
     p.feed(s or "")
     return re.sub(r"\s+", " ", unescape(" ".join(p.parts))).strip()
 
-PREVIEW_WORD_LIMIT = 22
-
-def bounded_preview(text):
-    """Retain at most the original 22-word teaser; never save the full description."""
-    words = text.split()
-    if len(words) < 5:
-        return ""
-    return " ".join(words[:PREVIEW_WORD_LIMIT]) + ("…" if len(words) > PREVIEW_WORD_LIMIT else "")
-
-def teaser(text, title, source):
+def source_evidence(text, title, source):
+    """Use bounded public feed/listing text transiently; never persist publisher prose."""
     text = clean(text)
     text = re.sub(r"^(?:Read more:|Read more|Continue reading)\s*", "", text, flags=re.I)
     if text.lower().startswith(title.lower()):
         text = text[len(title):].strip(" -–—:|")
     if not text or text.casefold() in {title.casefold(), source.casefold()}:
         return ""
-    return bounded_preview(text)
+    return " ".join(text.split()[:300])[:2400]
 
 def local(tag):
     return tag.split("}")[-1]
@@ -207,6 +225,11 @@ def parse_feed(raw, name, now):
         title = clean(field(entry, "title"))
         if not title or len(title) > 300: continue
         summary = field(entry, "summary", "description", "content")
+        # Some publishers provide a longer text field in RSS or Atom. Use it only
+        # transiently, as evidence; never fetch a paywalled article or store the feed body.
+        available = [source_evidence(field(entry, name), title, source)
+                     for name in ("summary", "description", "content", "encoded")]
+        evidence = max(available, key=len, default="")
         # Use a bounded portion of the publisher's feed metadata for classification.
         context = " ".join(clean(summary).split()[:70])
         combined = title + " " + context
@@ -217,7 +240,7 @@ def parse_feed(raw, name, now):
         adoption = enterprise_adoption(title, context)
         items.append({
             "id": sha256(url.encode()).hexdigest()[:20], "url": url,
-            "title": title, "source": source, "excerpt": teaser(summary, title, source),
+            "title": title, "source": source, "_evidence": evidence,
             "sources": [source], "published_at": iso(dt), "category": category(title, context, adoption),
             "enterprise_adoption": adoption,
         })
@@ -370,7 +393,7 @@ def newsroom_item(row, article_html, now):
     return {
         "id": sha256(row["url"].encode()).hexdigest()[:20],
         "url": row["url"], "title": title, "source": "Anthropic",
-        "excerpt": teaser(row["excerpt"], title, "Anthropic"),
+        "_evidence": source_evidence(row["excerpt"], title, "Anthropic"),
         "sources": ["Anthropic"], "published_at": iso(published),
         "category": category(title, context, adoption), "date_precision": "time" if precise else "date",
         "enterprise_adoption": adoption,
@@ -437,10 +460,14 @@ def fresh(item, now):
     return dt is not None and now - WINDOW < dt <= now + timedelta(minutes=10)
 
 def publication_item(item):
-    """Retain link metadata and only a bounded public-source preview, not the raw feed."""
+    """Retain link metadata and validated original summaries, never publisher prose."""
     keys = ("id", "url", "title", "source", "sources", "published_at", "category", "date_precision")
     a = {k: item[k] for k in keys if k in item}
-    a["excerpt"] = bounded_preview(item.get("excerpt", ""))
+    if summarize.valid_summary(item.get("ai_summary")):
+        a["ai_summary"] = item["ai_summary"]
+    attempt = item.get("summary_attempt", "")
+    if isinstance(attempt, str) and re.fullmatch(r"[0-9a-f]{64}", attempt):
+        a["summary_attempt"] = attempt
     adoption = is_enterprise(item)
     a["enterprise_adoption"] = adoption
     if adoption and a["category"] != CATEGORIES[1]:
@@ -459,8 +486,6 @@ def merge(previous, incoming, now):
             # renews its lifetime. Independent source names are useful corroboration.
             old["sources"] = sorted(set(old["sources"]) | set(new["sources"]))
             if old["url"] == new["url"]:
-                if not old["excerpt"]:
-                    old["excerpt"] = bounded_preview(new.get("excerpt", ""))
                 if is_enterprise(new):
                     old["enterprise_adoption"] = True
                     if old["category"] != CATEGORIES[1]:
@@ -475,7 +500,6 @@ def score(item, now):
     return ((24 - age) * 0.8 + (5 if item["source"] in PRIMARY else 3)
             + min(len(item["sources"]) - 1, 3) * 4
             + (3 if TOPIC.search(item["title"]) else 0)
-            + (2 if item.get("excerpt") else 0)
             + (5 if RISK.search(item["title"]) else 0)
             + (5 if is_enterprise(item) else 0))
 
@@ -514,7 +538,7 @@ def display_date(s, precision="time"):
     return timestamp(s).astimezone(CENTRAL).strftime("%b. %d · %I:%M %p CT").replace(" 0", " ")
 
 def editorial_summaries():
-    """Explicitly supplied, reviewed editorial material overrides the source preview.
+    """Explicitly supplied, reviewed editorial material overrides AI summaries.
     Authorized summaries must include display credit and a recorded permission reference.
     The repository editor is responsible for confirming permission and its conditions.
     """
@@ -540,17 +564,21 @@ def render_article(item, lead=False, editorial=None):
     tag = ("Lead story" if lead else "Developing" if urgent(item)
            else "Enterprise AI" if item["category"] == CATEGORIES[2] and is_enterprise(item)
            else item["category"])
+    source = esc(item["source"])
+    home = SOURCE_HOME.get(item["source"])
+    source_label = (f'<a class="source-link" href="{esc(home)}" target="_blank" rel="noopener noreferrer" '
+                    f'aria-label="{source} homepage (opens in a new tab)">{source}</a>' if home else source)
     description = ""
     if editorial:
         summary, credit = editorial
         description = f'          <p>{esc(summary)} <span class="summary-credit">— {esc(credit)}</span></p>\n'
-    elif preview := bounded_preview(item.get("excerpt", "")):
-        description = f'          <p>{esc(preview)}</p>\n'
+    elif summarize.valid_summary(item.get("ai_summary")):
+        description = f'          <p>{esc(item["ai_summary"])} <span class="summary-credit">— Extreme Brain AI summary</span></p>\n'
     return (f'        <article class="story{" lead" if lead else ""}">\n'
             f'          <div class="eyebrow">{esc(tag)}</div>\n'
             f'          <h3><a href="{esc(item["url"])}" target="_blank" rel="noopener noreferrer">{esc(item["title"])}</a></h3>\n'
             f'{description}'
-            f'          <div class="story-footer"><span class="source">{esc(item["source"])} <span class="source-separator">·</span> {esc(display_date(item["published_at"], item.get("date_precision", "time")))}</span>'
+            f'          <div class="story-footer"><span class="source">{source_label} <span class="source-separator">·</span> {esc(display_date(item["published_at"], item.get("date_precision", "time")))}</span>'
             f'<a class="read-more" href="{esc(item["url"])}" target="_blank" rel="noopener noreferrer" aria-label="{esc("Read more: "+item["title"]+" (opens in a new tab)")}">Read More… <span aria-hidden="true">↗</span></a></div>\n'
             '        </article>')
 
@@ -625,15 +653,29 @@ def main():
     prior = load_json(STATE, {"items": []})
     former = load_json(SNAPSHOT, {"items": [], "deployed": False})
     merged = merge(prior["items"], incoming, now)
-    save_json(STATE, {"items": merged})
     ranked = curate(merged, now)
     old_items = former.get("items", [])
     old_ids = {a["id"] for a in old_items}
     expired = any(not fresh(a, now) for a in old_items)
     priority = any(urgent(a) and a["id"] not in old_ids for a in ranked)
-    different = ranked != old_items
     initial = not former.get("deployed", False)
     due = args.mode in {"publish", "force"} or expired or priority
+    # Generative work only on publication runs; one capped batch, no retries within a run.
+    key = os.environ.get("EXTREME_BRAIN_OPENAI_API_KEY", "").strip()
+    if alert and due and key:
+        # Enrich only stories selected for publication, in rank order.
+        manual = editorial_summaries()
+        selected = {item["id"] for item in ranked}
+        state_by_id = {item["id"]: item for item in merged if item["id"] in selected}
+        targets = [state_by_id[item["id"]] for item in ranked]
+        count = summarize.enrich(targets, incoming, manual, key)
+        print(f"Editorial summaries generated: {count}")
+        ranked = curate(merged, now)
+    save_json(STATE, {"items": merged})
+    # Internal attempt hashes must not alone trigger an edition update.
+    def public_view(items):
+        return [{k: v for k, v in item.items() if k != "summary_attempt"} for item in items]
+    different = public_view(ranked) != public_view(old_items)
     if not alert:
         outputs(False, "Google Alerts secret not configured; collection-only setup mode")
         return
@@ -648,8 +690,9 @@ def main():
         return
     render(ranked, now)
     # The workflow records this only after Pages actually deploys successfully.
-    save_json(ROOT / "news" / "next-published.json", {"items": ranked, "deployed": True})
+    save_json(ROOT / "news" / "next-published.json", {"items": public_view(ranked), "deployed": True})
     outputs(True, "priority" if priority else "expired stories" if expired else "scheduled edition")
 
 if __name__ == "__main__":
     main()
+
