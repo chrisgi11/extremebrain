@@ -3,6 +3,7 @@
     {
       "category": "Technology & Industry",
       "enterprise_adoption": false,
+      "excerpt": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders…",
       "id": "54e26f838491972df541",
       "published_at": "2026-12-28T20:33:01Z",
       "source": "TechCrunch",
@@ -15,6 +16,7 @@
     {
       "category": "Security & Policy",
       "enterprise_adoption": false,
+      "excerpt": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it…",
       "id": "cff45173d5416087ebe5",
       "published_at": "2026-12-28T15:13:10Z",
       "source": "The Verge",
@@ -27,6 +29,7 @@
     {
       "category": "Security & Policy",
       "enterprise_adoption": false,
+      "excerpt": "AI is helping security researchers uncover vulnerabilities that might otherwise have remained hidden for years. But finding flaws faster doesn’t necessarily mean…",
       "id": "d88056218317786988cf",
       "published_at": "2026-12-28T14:08:41Z",
       "source": "Computerworld",
@@ -40,6 +43,7 @@
     {
       "category": "Security & Policy",
       "enterprise_adoption": false,
+      "excerpt": "The good, the bad, and the hype of AI's role in today's security regimens.",
       "id": "0dedfcf6a7e464994fe2",
       "published_at": "2026-12-28T13:00:38Z",
       "source": "Ars Technica",
@@ -52,6 +56,7 @@
     {
       "category": "AI & Research",
       "enterprise_adoption": false,
+      "excerpt": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the…",
       "id": "5a5a3ce35c17703f7934",
       "published_at": "2026-12-28T13:00:00Z",
       "source": "The Verge",
@@ -64,6 +69,7 @@
     {
       "category": "AI & Research",
       "enterprise_adoption": false,
+      "excerpt": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of,…",
       "id": "9cddf240f6998b29f6b7",
       "published_at": "2026-12-28T12:30:00Z",
       "source": "The Verge",
@@ -76,6 +82,7 @@
     {
       "category": "Security & Policy",
       "enterprise_adoption": false,
+      "excerpt": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much…",
       "id": "7998aa4757501d6d13b4",
       "published_at": "2026-12-28T12:00:00Z",
       "source": "The Verge",
@@ -88,6 +95,7 @@
     {
       "category": "AI & Research",
       "enterprise_adoption": false,
+      "excerpt": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
       "id": "e7d421696fcee979edc9",
       "published_at": "2026-12-28T11:00:00Z",
       "source": "WIRED",
@@ -100,6 +108,7 @@
     {
       "category": "AI & Research",
       "enterprise_adoption": false,
+      "excerpt": "One of AI’s most advanced abilities is coding but math is a strong contender, too. Math moves quickly because it’s easy to…",
       "id": "a8bb6cd7731e5681c370",
       "published_at": "2026-12-28T10:02:04Z",
       "source": "CIO",
@@ -112,6 +121,7 @@
     {
       "category": "AI & Research",
       "enterprise_adoption": false,
+      "excerpt": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
       "id": "4b3155334f6d066625c4",
       "published_at": "2026-12-28T10:00:00Z",
       "source": "WIRED",
@@ -124,6 +134,7 @@
     {
       "category": "AI & Research",
       "enterprise_adoption": false,
+      "excerpt": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
       "id": "018aafb49a16e42e3851",
       "published_at": "2026-12-28T08:55:00Z",
       "source": "TechCrunch",
@@ -136,6 +147,7 @@
     {
       "category": "Technology & Industry",
       "enterprise_adoption": true,
+      "excerpt": "Microsoft’s new Copilot “super-app,” which unifies AI chat, code, and agents , may have grabbed the most headlines this year, but the…",
       "id": "dbff01dce636e2febe48",
       "published_at": "2026-12-28T08:02:33Z",
       "source": "Computerworld",
@@ -148,6 +160,7 @@
     {
       "category": "Security & Policy",
       "enterprise_adoption": false,
+      "excerpt": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally,…",
       "id": "30bce7bad3c21c42ea7d",
       "published_at": "2026-12-27T22:15:00Z",
       "source": "TechCrunch",
