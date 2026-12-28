@@ -12,7 +12,7 @@ import os
 from pathlib import Path
 import re
 import shutil
-from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit, urljoin
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 from zoneinfo import ZoneInfo
@@ -34,6 +34,7 @@ PUBLIC_FEEDS = (
     ("MIT News", "https://news.mit.edu/rss/topic/artificial-intelligence2"),
     ("OpenAI", "https://openai.com/news/rss.xml"),
     ("Google DeepMind", "https://deepmind.google/blog/rss.xml"),
+    ("Anthropic Newsroom", "https://www.anthropic.com/news"),
 )
 # Deliberate allowlist for Google Alerts. Direct feeds are also validated against these domains.
 TRUSTED = {
@@ -191,9 +192,190 @@ def parse_feed(raw, name, now):
         raise ValueError("Feed entries lack usable publication timestamps")
     return items
 
+# Anthropic does not expose a native newsroom RSS feed. Read its public, dated
+# listing and, for potentially fresh entries only, the publisher's article metadata.
+ANTHROPIC_NEWSROOM = "https://www.anthropic.com/news"
+MAX_HTML_BYTES = 6_000_000
+ANTHROPIC_HOSTS = {"anthropic.com", "www.anthropic.com"}
+
+class NewsroomListing(HTMLParser):
+    """Extract semantic listing rows, not volatile CSS class names or global dates."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.rows = []
+        self.row = None
+        self.li_depth = 0
+        self.anchor = None
+        self.capture = None
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "li":
+            if self.row is None and "data-listing-row" in attrs:
+                self.row = {"title": "", "url": "", "excerpt": "", "date": ""}
+                self.li_depth = 1
+            elif self.row is not None:
+                self.li_depth += 1
+        if self.row is None:
+            return
+        if tag == "a":
+            self.anchor = attrs.get("href", "")
+        if self.capture is None and tag in {"h3", "p", "time"}:
+            self.capture = {"tag": tag, "href": self.anchor, "parts": []}
+
+    def handle_data(self, data):
+        if self.capture is not None:
+            self.capture["parts"].append(data)
+
+    def handle_endtag(self, tag):
+        if self.row is None:
+            return
+        if self.capture is not None and self.capture["tag"] == tag:
+            value = re.sub(r"\s+", " ", "".join(self.capture["parts"])).strip()
+            href = self.capture["href"]
+            if tag == "h3" and href and value and not self.row["title"]:
+                self.row["title"], self.row["url"] = value, href
+            elif tag == "p" and href == self.row["url"] and not self.row["excerpt"]:
+                self.row["excerpt"] = value
+            elif tag == "time" and not self.row["date"]:
+                self.row["date"] = value
+            self.capture = None
+        if tag == "a":
+            self.anchor = None
+        if tag == "li":
+            self.li_depth -= 1
+            if self.li_depth == 0:
+                if self.row["title"] and self.row["url"] and self.row["date"]:
+                    self.rows.append(self.row)
+                self.row = None
+                self.anchor = None
+                self.capture = None
+
+class ArticleMetadata(HTMLParser):
+    """Read only publication metadata; modified dates do not renew headlines."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.published = []
+        self.ld = None
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "meta" and (attrs.get("property") or attrs.get("name") or attrs.get("itemprop")) in {
+            "article:published_time", "datePublished",
+        }:
+            if attrs.get("content"):
+                self.published.append(attrs["content"])
+        if tag == "script" and attrs.get("type") == "application/ld+json":
+            self.ld = []
+
+    def handle_data(self, data):
+        if self.ld is not None:
+            self.ld.append(data)
+
+    def handle_endtag(self, tag):
+        if tag != "script" or self.ld is None:
+            return
+        try:
+            obj = json.loads("".join(self.ld))
+            def visit(value):
+                if isinstance(value, list):
+                    for i in value: visit(i)
+                elif isinstance(value, dict):
+                    types = value.get("@type", [])
+                    if isinstance(types, str): types = [types]
+                    if any(t in {"Article", "NewsArticle", "BlogPosting"} for t in types):
+                        date = value.get("datePublished")
+                        if isinstance(date, str): self.published.append(date)
+                    if "@graph" in value: visit(value["@graph"])
+            visit(obj)
+        except (ValueError, TypeError):
+            pass
+        self.ld = None
+
+def newsroom_day(text):
+    for fmt in ("%b %d, %Y", "%B %d, %Y", "%Y-%m-%d"):
+        try: return datetime.strptime(text.strip(), fmt).date()
+        except ValueError: pass
+    return None
+
+def parse_newsroom_listing(raw):
+    p = NewsroomListing()
+    p.feed(raw.decode("utf-8", errors="replace"))
+    rows, seen = [], set()
+    for row in p.rows:
+        day = newsroom_day(row["date"])
+        url = canonical(urljoin(ANTHROPIC_NEWSROOM, row["url"]))
+        if not day or not url or urlsplit(url).hostname not in ANTHROPIC_HOSTS:
+            continue
+        if url in seen: continue
+        seen.add(url)
+        rows.append({**row, "url": url, "day": day})
+    if not rows:
+        raise ValueError("No dated Anthropic newsroom rows; listing may have changed")
+    return rows
+
+def newsroom_item(row, article_html, now):
+    day = row["day"]
+    parser = ArticleMetadata()
+    if article_html:
+        parser.feed(article_html.decode("utf-8", errors="replace"))
+    # Prefer exact publisher metadata. Midnight UTC matching the listed date is
+    # treated as date-only rather than claiming a local publication time.
+    published = next((t for value in parser.published if (t := timestamp(value)) is not None), None)
+    precise = published is not None and not (
+        published.date() == day and published.hour == published.minute == published.second == 0
+    )
+    if published is None:
+        # The visible publisher date is trusted; using UTC midnight is a
+        # conservative cutoff and never promotes a stale article based on crawl time.
+        published = datetime.combine(day, datetime.min.time(), UTC)
+    if not (now - WINDOW < published <= now + timedelta(minutes=10)):
+        return None
+    title = clean(row["title"])
+    excerpt = teaser(row["excerpt"], title, "Anthropic")
+    return {
+        "id": sha256(row["url"].encode()).hexdigest()[:20],
+        "url": row["url"], "title": title, "excerpt": excerpt, "source": "Anthropic",
+        "sources": ["Anthropic"], "published_at": iso(published),
+        "category": category(title, excerpt), "date_precision": "time" if precise else "date",
+    }
+
+def read_anthropic_page(url):
+    # Never follow an untrusted destination from newsroom markup.
+    if urlsplit(url).hostname not in ANTHROPIC_HOSTS:
+        raise ValueError("Unexpected newsroom domain")
+    req = Request(url, headers={"User-Agent": "ExtremeBrainNewsDesk/1.0 (news reader)",
+                                "Accept": "text/html,application/xhtml+xml"})
+    with urlopen(req, timeout=20) as response:
+        if urlsplit(response.geturl()).hostname not in ANTHROPIC_HOSTS:
+            raise ValueError("Unexpected newsroom redirect")
+        raw = response.read(MAX_HTML_BYTES + 1)
+    if len(raw) > MAX_HTML_BYTES:
+        raise ValueError("Newsroom page exceeds size limit")
+    return raw
+
+def fetch_anthropic_newsroom(now):
+    rows = parse_newsroom_listing(read_anthropic_page(ANTHROPIC_NEWSROOM))
+    # Only request articles whose official date could be in the rolling window.
+    candidates = [r for r in rows if (now - WINDOW).date() <= r["day"] <= now.date()][:20]
+    def detail(row):
+        try:
+            page = read_anthropic_page(row["url"])
+        except Exception as exc:
+            # A visible publisher date is still usable; no guessed timestamp and no retry loop.
+            print(f"::warning::Anthropic article metadata unavailable ({type(exc).__name__}); using date-only cutoff")
+            page = None
+        return newsroom_item(row, page, now)
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        items = [i for i in pool.map(detail, candidates) if i is not None]
+    print(f"Anthropic Newsroom: {len(rows)} dated listing rows verified, {len(candidates)} recent candidates inspected")
+    return items
+
 def fetch(spec, now):
     name, url = spec
     try:
+        if name == "Anthropic Newsroom":
+            return name, fetch_anthropic_newsroom(now), None
         req = Request(url, headers={"User-Agent": "ExtremeBrainNewsDesk/1.0 (RSS reader)",
                                     "Accept": "application/atom+xml, application/rss+xml, application/xml, text/xml, */*"})
         with urlopen(req, timeout=20) as response:
@@ -267,7 +449,9 @@ def save_json(path, data):
     temp.write_text(body)
     temp.replace(path)
 
-def display_date(s):
+def display_date(s, precision="time"):
+    if precision == "date":
+        return timestamp(s).strftime("%b. %d, %Y").replace(" 0", " ")
     return timestamp(s).astimezone(CENTRAL).strftime("%b. %d · %I:%M %p CT").replace(" 0", " ")
 
 def render_article(item, lead=False):
@@ -278,7 +462,7 @@ def render_article(item, lead=False):
             f'          <div class="eyebrow">{esc(tag)}</div>\n'
             f'          <h3><a href="{esc(item["url"])}" target="_blank" rel="noopener noreferrer">{esc(item["title"])}</a></h3>\n'
             f'{description}'
-            f'          <div class="story-footer"><span class="source">{esc(item["source"])} <span class="source-separator">·</span> {esc(display_date(item["published_at"]))}</span>'
+            f'          <div class="story-footer"><span class="source">{esc(item["source"])} <span class="source-separator">·</span> {esc(display_date(item["published_at"], item.get("date_precision", "time")))}</span>'
             f'<a class="read-more" href="{esc(item["url"])}" target="_blank" rel="noopener noreferrer" aria-label="{esc("Read more: "+item["title"]+" (opens in a new tab)")}">Read More… <span aria-hidden="true">↗</span></a></div>\n'
             '        </article>')
 

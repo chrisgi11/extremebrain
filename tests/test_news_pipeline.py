@@ -74,4 +74,63 @@ class NewsDeskTests(unittest.TestCase):
                 self.assertEqual(html.count('class="read-more"'),1)
                 self.assertTrue((root/"_site/assets/brain-in-a-jar.webp").exists())
 
+
+
+class AnthropicNewsroomTests(unittest.TestCase):
+    def listing(self):
+        return b"""<html><main><p>December 28, 2026</p><ul>
+          <li data-listing-row="one"><div><a href="/news/example-release"><h3>New <span>model</span> release</h3></a></div>
+          <div><a href="/news/example-release"><p>Anthropic introduces a new model for advanced business and coding tasks.</p></a></div>
+          <a href="/news/announcements">Announcements</a><div><time>Dec 28, 2026</time></div>
+          <a href="/news/example-release"><h3>New model release</h3></a></li>
+          <li data-listing-row="two"><a href="/news/old"><h3>Old release</h3></a><time>Dec 21, 2026</time></li>
+          <li data-listing-row="unsafe"><a href="https://example.com/article"><h3>Untrusted</h3></a><time>Dec 28, 2026</time></li>
+          <li><a href="/news/navigation"><h3>Not a dated listing row</h3></a><time>Dec 28, 2026</time></li>
+          </ul></main></html>"""
+
+    def test_newsroom_listing_extracts_only_official_dated_rows(self):
+        rows = n.parse_newsroom_listing(self.listing())
+        self.assertEqual(len(rows), 2)
+        self.assertEqual(rows[0]["title"], "New model release")
+        self.assertEqual(rows[0]["url"], "https://www.anthropic.com/news/example-release")
+        self.assertIn("advanced business", rows[0]["excerpt"])
+        with self.assertRaises(ValueError):
+            n.parse_newsroom_listing(b"<html><title>Not the newsroom</title></html>")
+
+    def test_official_article_metadata_preferred_and_modified_ignored(self):
+        row = n.parse_newsroom_listing(self.listing())[0]
+        meta = b"""<meta property="article:published_time" content="2026-12-28T15:30:00Z">
+                    <meta property="article:modified_time" content="2026-12-28T19:30:00Z">"""
+        item = n.newsroom_item(row, meta, NOW)
+        self.assertEqual(item["published_at"], "2026-12-28T15:30:00Z")
+        self.assertEqual(item["date_precision"], "time")
+        self.assertEqual(item["source"], "Anthropic")
+        self.assertFalse(n.fresh(item, NOW + timedelta(hours=24)))
+        old = b"""<meta property="article:published_time" content="2026-12-27T10:00:00Z">
+                   <meta property="article:modified_time" content="2026-12-28T19:55:00Z">"""
+        self.assertIsNone(n.newsroom_item(row, old, NOW))
+
+    def test_date_only_is_conservative_not_false_timestamp(self):
+        rows = n.parse_newsroom_listing(self.listing())
+        item = n.newsroom_item(rows[0], None, NOW)
+        self.assertEqual(item["date_precision"], "date")
+        self.assertEqual(item["published_at"], "2026-12-28T00:00:00Z")
+        self.assertEqual(n.display_date(item["published_at"], "date"), "Dec. 28, 2026")
+        self.assertIsNone(n.newsroom_item(rows[1], None, NOW))
+        self.assertIsNone(n.newsroom_item(rows[0], None, NOW + timedelta(days=1)))
+
+    def test_fetch_only_requests_fresh_candidates(self):
+        requests = []
+        def fake(url):
+            requests.append(url)
+            if url == n.ANTHROPIC_NEWSROOM:
+                return self.listing()
+            return b'<script type="application/ld+json">{"@type":"NewsArticle","datePublished":"2026-12-28T15:30:00Z"}</script>'
+        with patch.object(n,"read_anthropic_page",fake):
+            name, items, error = n.fetch(("Anthropic Newsroom", n.ANTHROPIC_NEWSROOM), NOW)
+        self.assertEqual(name,"Anthropic Newsroom")
+        self.assertIsNone(error)
+        self.assertEqual(len(items),1)
+        self.assertEqual(requests,[n.ANTHROPIC_NEWSROOM,"https://www.anthropic.com/news/example-release"])
+
 if __name__=="__main__": unittest.main()
