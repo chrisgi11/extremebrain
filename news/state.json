@@ -14,6 +14,20 @@
     },
     {
       "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "AI is helping security researchers uncover vulnerabilities that might otherwise have remained hidden for years. But finding flaws faster doesn’t necessarily mean…",
+      "id": "d88056218317786988cf",
+      "published_at": "2026-12-28T14:08:41Z",
+      "source": "Computerworld",
+      "sources": [
+        "CIO",
+        "Computerworld"
+      ],
+      "title": "12 times attackers exploited critical AI-discovered bugs in 2026",
+      "url": "https://www.computerworld.com/article/4265403/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026-2.html"
+    },
+    {
+      "category": "Security & Policy",
       "excerpt": "The good, the bad, and the hype of AI's role in today's security regimens.",
       "id": "0dedfcf6a7e464994fe2",
       "published_at": "2026-12-28T13:00:38Z",
@@ -74,6 +88,19 @@
     },
     {
       "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "One of AI’s most advanced abilities is coding but math is a strong contender, too. Math moves quickly because it’s easy to…",
+      "id": "a8bb6cd7731e5681c370",
+      "published_at": "2026-12-28T10:02:04Z",
+      "source": "CIO",
+      "sources": [
+        "CIO"
+      ],
+      "title": "If AI speeds up coding, why don’t companies see real benefits?",
+      "url": "https://www.cio.com/article/4261682/if-ai-speeds-up-coding-why-dont-companies-see-real-benefits.html"
+    },
+    {
+      "category": "AI & Research",
       "excerpt": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
       "id": "4b3155334f6d066625c4",
       "published_at": "2026-12-28T10:00:00Z",
@@ -83,6 +110,19 @@
       ],
       "title": "The Most Dangerous People on the Internet in 2026",
       "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/"
+    },
+    {
+      "category": "Technology & Industry",
+      "enterprise_adoption": true,
+      "excerpt": "Microsoft’s new Copilot “super-app,” which unifies AI chat, code, and agents , may have grabbed the most headlines this year, but the…",
+      "id": "dbff01dce636e2febe48",
+      "published_at": "2026-12-28T08:02:33Z",
+      "source": "Computerworld",
+      "sources": [
+        "Computerworld"
+      ],
+      "title": "20 don’t-miss Microsoft 365 features introduced in 2026",
+      "url": "https://www.computerworld.com/article/4265020/dont-miss-microsoft-365-features-introduced-in-2026.html"
     },
     {
       "category": "Security & Policy",
