@@ -27,7 +27,6 @@ WINDOW = timedelta(hours=24)
 MAX_BYTES = 3_000_000
 PUBLIC_FEEDS = (
     ("Ars Technica", "https://arstechnica.com/ai/feed/"),
-    ("The Verge", "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"),
     ("TechCrunch", "https://techcrunch.com/category/artificial-intelligence/feed/"),
     ("WIRED", "https://www.wired.com/feed/tag/ai/latest/rss"),
     ("MIT Technology Review", "https://www.technologyreview.com/topic/artificial-intelligence/feed"),
@@ -42,7 +41,7 @@ PUBLIC_FEEDS = (
 ENTERPRISE_FEEDS = {"CIO", "Computerworld", "InformationWeek"}
 # Deliberate allowlist for Google Alerts. Direct feeds are also validated against these domains.
 TRUSTED = {
-    "arstechnica.com": "Ars Technica", "theverge.com": "The Verge",
+    "arstechnica.com": "Ars Technica",
     "techcrunch.com": "TechCrunch", "wired.com": "WIRED",
     "technologyreview.com": "MIT Technology Review", "mit.edu": "MIT News",
     "openai.com": "OpenAI", "deepmind.google": "Google DeepMind",
@@ -63,7 +62,7 @@ TRUSTED = {
 }
 # Publisher homepages are explicit, trusted HTTPS destinations, not arbitrary article origins.
 SOURCE_HOME = {
-    "Ars Technica": "https://arstechnica.com/", "The Verge": "https://www.theverge.com/",
+    "Ars Technica": "https://arstechnica.com/",
     "TechCrunch": "https://techcrunch.com/", "WIRED": "https://www.wired.com/",
     "MIT Technology Review": "https://www.technologyreview.com/", "MIT News": "https://news.mit.edu/",
     "OpenAI": "https://openai.com/", "Google DeepMind": "https://deepmind.google/",
@@ -458,6 +457,11 @@ def duplicate(a, b):
     return x == y or (len(x & y) >= 4 and len(x & y) / len(x | y) >= 0.68)
 
 def fresh(item, now):
+    # Recheck the current source allowlist even for persisted stories: an excluded
+    # publisher must disappear immediately rather than aging out over 24 hours.
+    url = canonical(item["url"])
+    if not url or publisher(url) != item["source"]:
+        return False
     dt = timestamp(item["published_at"])
     return dt is not None and now - WINDOW < dt <= now + timedelta(minutes=10)
 
@@ -465,6 +469,7 @@ def publication_item(item):
     """Retain link metadata and only a bounded public-source preview, not the raw feed."""
     keys = ("id", "url", "title", "source", "sources", "published_at", "category", "date_precision")
     a = {k: item[k] for k in keys if k in item}
+    a["sources"] = sorted((set(a["sources"]) & set(SOURCE_HOME)) | {a["source"]})
     a["excerpt"] = bounded_preview(item.get("excerpt", ""))
     adoption = is_enterprise(item)
     a["enterprise_adoption"] = adoption
@@ -482,7 +487,7 @@ def merge(previous, incoming, now):
         else:
             # Keep the first article's identity, date and link; a later duplicate never
             # renews its lifetime. Independent source names are useful corroboration.
-            old["sources"] = sorted(set(old["sources"]) | set(new["sources"]))
+            old["sources"] = sorted(set(old["sources"]) | (set(new["sources"]) & set(SOURCE_HOME)) | {new["source"]})
             if old["url"] == new["url"]:
                 if not old["excerpt"]:
                     old["excerpt"] = bounded_preview(new.get("excerpt", ""))

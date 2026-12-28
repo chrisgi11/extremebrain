@@ -124,13 +124,36 @@ class NewsDeskTests(unittest.TestCase):
 
     def test_source_homepage_and_safe_links(self):
         self.assertEqual(set(n.TRUSTED.values()), set(n.SOURCE_HOME))
-        article = story(source="The Verge", url="https://www.theverge.com/story")
+        article = story(source="TechCrunch", url="https://techcrunch.com/story")
         html = n.render_article(article)
-        self.assertIn('class="source-link" href="https://www.theverge.com/" target="_blank" rel="noopener noreferrer"', html)
-        self.assertEqual(html.count('href="https://www.theverge.com/story"'), 2)
+        self.assertIn('class="source-link" href="https://techcrunch.com/" target="_blank" rel="noopener noreferrer"', html)
+        self.assertEqual(html.count('href="https://techcrunch.com/story"'), 2)
         self.assertEqual(html.count('target="_blank"'), 3)
         self.assertNotIn("source-link", n.render_article(story(source="Unknown")))
         self.assertIn(article["excerpt"], html)
+
+    def test_excluded_paywalled_source_cannot_reappear(self):
+        self.assertNotIn("The Verge", dict(n.PUBLIC_FEEDS))
+        self.assertNotIn("The Verge", n.TRUSTED.values())
+        self.assertNotIn("The Verge", n.SOURCE_HOME)
+        blocked = story(source="The Verge", url="https://www.theverge.com/story")
+        allowed = story(url="https://www.reuters.com/tech/story")
+        allowed["sources"].append("The Verge")
+        self.assertIsNone(n.canonical(blocked["url"]))
+        self.assertIsNone(n.canonical("https://www.google.com/url?url=https%3A%2F%2Fwww.theverge.com%2Fstory"))
+        self.assertFalse(n.fresh(blocked, NOW))
+        self.assertEqual(n.curate([blocked], NOW), [])
+        self.assertEqual(n.merge([blocked], [], NOW), [])
+        self.assertEqual(n.merge([], [blocked], NOW), [])
+        result = n.merge([blocked, allowed], [], NOW)
+        self.assertEqual(len(result), 1)
+        self.assertEqual(result[0]["sources"], ["Reuters"])
+        self.assertFalse(n.urgent(result[0]))
+        atom = b"""<feed xmlns="http://www.w3.org/2005/Atom"><entry>
+          <title>AI report</title><published>2026-12-28T19:00:00Z</published>
+          <link href="https://www.google.com/url?url=https%3A%2F%2Fwww.theverge.com%2Fstory"/>
+          <content>Artificial intelligence news.</content></entry></feed>"""
+        self.assertEqual(n.parse_feed(atom, "Google Alerts", NOW), [])
 
     def test_editorial_summary_requires_explicit_origin_and_permission(self):
         with TemporaryDirectory() as td:
