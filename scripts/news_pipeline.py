@@ -94,17 +94,6 @@ def clean(s):
     p.feed(s or "")
     return re.sub(r"\s+", " ", unescape(" ".join(p.parts))).strip()
 
-def teaser(text, title, source):
-    text = clean(text)
-    text = re.sub(r"^(?:Read more:|Read more|Continue reading)\s*", "", text, flags=re.I)
-    if text.lower().startswith(title.lower()):
-        text = text[len(title):].strip(" -–—:|")
-    if not text or text.casefold() in {title.casefold(), source.casefold()} or len(text.split()) < 5:
-        return ""
-    # Brief attributed source excerpt, never reproduce a complete article.
-    words = text.split()
-    return " ".join(words[:22]) + ("…" if len(words) > 22 else "")
-
 def local(tag):
     return tag.split("}")[-1]
 
@@ -172,7 +161,7 @@ def enterprise_adoption(title, context=""):
     return bool(AI_TERMS.search(text) and BUSINESS_CONTEXT.search(text) and ADOPTION_ACTION.search(text))
 
 def is_enterprise(item):
-    return item.get("enterprise_adoption", False) or enterprise_adoption(item["title"], item["excerpt"])
+    return bool(item.get("enterprise_adoption", False) or enterprise_adoption(item["title"], item.get("excerpt", "")))
 
 def category(title, excerpt, adoption=False):
     text = title + " " + excerpt
@@ -207,12 +196,11 @@ def parse_feed(raw, name, now):
             continue
         if name in ENTERPRISE_FEEDS and not AI_TERMS.search(combined):
             continue
-        excerpt = teaser(summary, title, source)
         adoption = enterprise_adoption(title, context)
         items.append({
             "id": sha256(url.encode()).hexdigest()[:20], "url": url,
-            "title": title, "excerpt": excerpt, "source": source,
-            "sources": [source], "published_at": iso(dt), "category": category(title, excerpt, adoption),
+            "title": title, "source": source,
+            "sources": [source], "published_at": iso(dt), "category": category(title, context, adoption),
             "enterprise_adoption": adoption,
         })
     if entries and not date_count:
@@ -359,12 +347,14 @@ def newsroom_item(row, article_html, now):
     if not (now - WINDOW < published <= now + timedelta(minutes=10)):
         return None
     title = clean(row["title"])
-    excerpt = teaser(row["excerpt"], title, "Anthropic")
+    context = " ".join(clean(row["excerpt"]).split()[:70])
+    adoption = enterprise_adoption(title, context)
     return {
         "id": sha256(row["url"].encode()).hexdigest()[:20],
-        "url": row["url"], "title": title, "excerpt": excerpt, "source": "Anthropic",
+        "url": row["url"], "title": title, "source": "Anthropic",
         "sources": ["Anthropic"], "published_at": iso(published),
-        "category": category(title, excerpt), "date_precision": "time" if precise else "date",
+        "category": category(title, context, adoption), "date_precision": "time" if precise else "date",
+        "enterprise_adoption": adoption,
     }
 
 def read_anthropic_page(url):
@@ -427,22 +417,34 @@ def fresh(item, now):
     dt = timestamp(item["published_at"])
     return dt is not None and now - WINDOW < dt <= now + timedelta(minutes=10)
 
+def metadata_only(item):
+    """Retain only headline/link metadata; never persist publisher-written prose."""
+    keys = ("id", "url", "title", "source", "sources", "published_at", "category", "date_precision")
+    a = {k: item[k] for k in keys if k in item}
+    adoption = is_enterprise(item)  # legacy excerpt may inform migration, but is discarded
+    a["enterprise_adoption"] = adoption
+    if adoption and a["category"] != CATEGORIES[1]:
+        a["category"] = category(a["title"], item.get("excerpt", ""), True)
+    return a
+
 def merge(previous, incoming, now):
-    result = [dict(a) for a in previous if fresh(a, now)]
+    result = [metadata_only(a) for a in previous if fresh(a, now)]
     for new in sorted(incoming, key=lambda a: (a["published_at"], a["url"])):
         if not fresh(new, now): continue
         old = next((a for a in result if duplicate(a, new)), None)
         if old is None:
-            result.append(dict(new))
+            result.append(metadata_only(new))
         else:
             # Keep the first article's identity, date and link; a later duplicate never
             # renews its lifetime. Independent source names are useful corroboration.
             old["sources"] = sorted(set(old["sources"]) | set(new["sources"]))
             if old["url"] == new["url"]:
-                if not old["excerpt"]:
-                    old["excerpt"] = new["excerpt"]
                 if is_enterprise(new):
                     old["enterprise_adoption"] = True
+                    if old["category"] != CATEGORIES[1]:
+                        old["category"] = category(old["title"], "", True)
+                if new["category"] == CATEGORIES[1]:
+                    old["category"] = CATEGORIES[1]
     return sorted(result, key=lambda a: (a["published_at"], a["id"]), reverse=True)
 
 def score(item, now):
@@ -451,7 +453,6 @@ def score(item, now):
     return ((24 - age) * 0.8 + (5 if item["source"] in PRIMARY else 3)
             + min(len(item["sources"]) - 1, 3) * 4
             + (3 if TOPIC.search(item["title"]) else 0)
-            + (2 if item["excerpt"] else 0)
             + (5 if RISK.search(item["title"]) else 0)
             + (5 if is_enterprise(item) else 0))
 
@@ -460,11 +461,7 @@ def curate(items, now):
     for article in items:
         if not fresh(article, now):
             continue
-        a = dict(article)
-        if is_enterprise(a):
-            a["enterprise_adoption"] = True
-            a["category"] = category(a["title"], a["excerpt"], True)
-        valid.append(a)
+        valid.append(metadata_only(article))
     output = []
     for cat in CATEGORIES:
         group = sorted((a for a in valid if a["category"] == cat),
@@ -493,12 +490,37 @@ def display_date(s, precision="time"):
         return timestamp(s).strftime("%b. %d, %Y").replace(" 0", " ")
     return timestamp(s).astimezone(CENTRAL).strftime("%b. %d · %I:%M %p CT").replace(" 0", " ")
 
-def render_article(item, lead=False):
+def editorial_summaries():
+    """Explicitly supplied, reviewed editorial material; never use feed descriptions.
+    Authorized summaries must include display credit and a recorded permission reference.
+    The repository editor is responsible for confirming permission and its conditions.
+    """
+    records = load_json(ROOT / "scripts" / "editorial-summaries.json", {"items": []})
+    result = {}
+    for record in records["items"]:
+        url = record["url"]
+        text = record["summary"].strip()
+        kind = record["kind"]
+        if canonical(url) != url or url in result or not text or len(text) > 500:
+            raise ValueError("Invalid editorial summary URL or text")
+        if kind == "original":
+            credit = "Extreme Brain summary"
+        elif kind == "authorized" and record.get("credit", "").strip() and record.get("permission", "").strip():
+            credit = record["credit"].strip()
+        else:
+            raise ValueError("Editorial summary requires original authorship or documented permission and credit")
+        result[url] = (text, credit)
+    return result
+
+def render_article(item, lead=False, editorial=None):
     esc = lambda t: escape(t, quote=True)
     tag = ("Lead story" if lead else "Developing" if urgent(item)
            else "Enterprise AI" if item["category"] == CATEGORIES[2] and is_enterprise(item)
            else item["category"])
-    description = f'          <p>{esc(item["excerpt"])}</p>\n' if item["excerpt"] else ""
+    description = ""
+    if editorial:
+        summary, credit = editorial
+        description = f'          <p>{esc(summary)} <span class="summary-credit">— {esc(credit)}</span></p>\n' 
     return (f'        <article class="story{" lead" if lead else ""}">\n'
             f'          <div class="eyebrow">{esc(tag)}</div>\n'
             f'          <h3><a href="{esc(item["url"])}" target="_blank" rel="noopener noreferrer">{esc(item["title"])}</a></h3>\n'
@@ -512,13 +534,14 @@ def render(items, now):
     start, end = "<!-- NEWS-START -->", "<!-- NEWS-END -->"
     if template.count(start) != 1 or template.count(end) != 1:
         raise ValueError("Newspaper template markers missing")
+    summaries = editorial_summaries()
     cols = ['  <div class="paper-grid">']
     for i, cat in enumerate(CATEGORIES):
         group = [a for a in items if a["category"] == cat]
         cols.append(f'      <section class="column" aria-labelledby="section-{i+1}">\n        <h2 class="section-title" id="section-{i+1}">{escape(cat)}</h2>')
         if not group:
             cols.append('        <p class="source">No qualifying stories in the past 24 hours.</p>')
-        for j, item in enumerate(group): cols.append(render_article(item, i == 0 and j == 0))
+        for j, item in enumerate(group): cols.append(render_article(item, i == 0 and j == 0, summaries.get(item["url"])))
         cols.append('      </section>')
     cols.append('  </div>')
     html = template.split(start)[0] + start + "\n" + "\n".join(cols) + "\n  " + end + template.split(end)[1]
@@ -526,8 +549,6 @@ def render(items, now):
     html = re.sub(r'<div class="edition">.*?</div>',
                   f'<div class="edition"><h2>Last 24 Hours</h2><time datetime="{iso(now)}">Updated {local_time.strftime("%b %d, %I:%M %p").replace(" 0", " ")} CT</time></div>',
                   html, count=1, flags=re.S)
-    html = html.replace("Curated headlines and summaries. Read the original reporting at each source.",
-                        "Rolling 24-hour edition · Source feed excerpts · Read the original reporting.")
     if html.count('<section class="column"') != 3 or html.count('class="read-more"') != len(items):
         raise ValueError("Newspaper output verification failed")
     if SITE.exists(): shutil.rmtree(SITE)

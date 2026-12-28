@@ -25,6 +25,8 @@ class NewsDeskTests(unittest.TestCase):
         self.assertEqual(len(found),1)
         self.assertEqual(found[0]["url"],"https://www.reuters.com/tech/report")
         self.assertEqual(found[0]["source"],"Reuters")
+        self.assertNotIn("excerpt", found[0])
+        self.assertNotIn("A report about safeguards", str(found[0]))
 
     def test_enterprise_feeds_filter_general_it_and_prioritize_adoption(self):
         rss = b"""<rss><channel>
@@ -82,11 +84,44 @@ class NewsDeskTests(unittest.TestCase):
         self.assertIn("&amp;",n.render_article(story(title="AI <script> & testing")))
         self.assertNotIn("<script>",n.render_article(story(title="AI <script> & testing")))
 
-    def test_xml_and_excerpt_safety(self):
+    def test_xml_and_metadata_safety(self):
         with self.assertRaises(ValueError): n.parse_feed(b'<!DOCTYPE rss><rss/>',"A",NOW)
-        self.assertEqual(n.teaser(" ".join(["word"]*40),"Title","Source").count("word"),22)
-        self.assertEqual(n.teaser("Title Source","Title","Source"),"")
         self.assertNotIn("bad",n.clean("<script>bad</script><p>Good</p>"))
+
+    def test_legacy_publisher_prose_discarded_from_state_and_publication(self):
+        legacy = story(title="Bank deploys AI for operations")
+        legacy["summary"] = "Do not publish this."
+        legacy["description"] = "Also not for publication."
+        merged = n.merge([legacy], [], NOW)
+        ranked = n.curate(merged, NOW)
+        for article in (merged[0], ranked[0]):
+            self.assertTrue(article["enterprise_adoption"])
+            self.assertEqual(article["category"], n.CATEGORIES[2])
+            for key in ("excerpt", "summary", "description", "content"):
+                self.assertNotIn(key, article)
+            self.assertEqual(article["published_at"], legacy["published_at"])
+        self.assertNotIn(legacy["excerpt"], n.render_article(legacy))
+
+    def test_editorial_summary_requires_explicit_origin_and_permission(self):
+        with TemporaryDirectory() as td:
+            root = Path(td)
+            path = root/"scripts/editorial-summaries.json"
+            url = "https://www.reuters.com/a"
+            original = {"url": url, "summary": "Our factual context & perspective.", "kind": "original"}
+            with patch.object(n, "ROOT", root):
+                self.assertEqual(n.editorial_summaries(), {})
+                n.save_json(path, {"items": [original]})
+                result = n.editorial_summaries()
+                self.assertIn("Extreme Brain summary", n.render_article(story(), editorial=result[url]))
+                self.assertIn("context &amp; perspective.", n.render_article(story(), editorial=result[url]))
+                unauth = {**original, "kind": "authorized", "credit": "Source credit"}
+                n.save_json(path, {"items": [unauth]})
+                with self.assertRaises(ValueError):
+                    n.editorial_summaries()
+                auth = {**unauth, "permission": "Written permission reference"}
+                n.save_json(path, {"items": [auth]})
+                self.assertIn("Source credit", n.render_article(story(), editorial=n.editorial_summaries()[url]))
+                self.assertNotIn("Written permission reference", n.render_article(story(), editorial=n.editorial_summaries()[url]))
 
     def test_render_keeps_branding_and_three_columns(self):
         with TemporaryDirectory() as td:
@@ -99,6 +134,12 @@ class NewsDeskTests(unittest.TestCase):
                 n.render([story()],NOW)
                 html=(root/"_site/index.html").read_text()
                 self.assertIn("Commentary",html)
+                self.assertIn("About Us",html)
+                self.assertIn("Copyright &amp; Attribution",html)
+                self.assertIn("without advertising or subscriptions",html)
+                self.assertNotIn("mailto:",html)
+                self.assertNotIn(story()["excerpt"], html)
+                self.assertNotIn("Source feed excerpts", html)
                 self.assertIn("Last 24 Hours",html)
                 self.assertIn('target="_blank"',html)
                 self.assertEqual(html.count('<section class="column"'),3)
@@ -141,6 +182,7 @@ class AnthropicNewsroomTests(unittest.TestCase):
         self.assertEqual(item["published_at"], "2026-12-28T15:30:00Z")
         self.assertEqual(item["date_precision"], "time")
         self.assertEqual(item["source"], "Anthropic")
+        self.assertNotIn("excerpt", item)
         self.assertFalse(n.fresh(item, NOW + timedelta(hours=24)))
         old = b"""<meta property="article:published_time" content="2026-12-27T10:00:00Z">
                    <meta property="article:modified_time" content="2026-12-28T19:55:00Z">"""
