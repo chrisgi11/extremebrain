@@ -47,8 +47,8 @@ PUBLIC_FEEDS = (
     ("InformationWeek", "https://www.informationweek.com/rss.xml"),
 )
 ENTERPRISE_FEEDS = {"CIO", "Computerworld", "InformationWeek"}
-# Chris's editorial policy: all public publisher domains are eligible except these two.
-EXCLUDED_DOMAINS = {"theverge.com", "wired.com"}
+# Chris's editorial policy: explicitly excluded publisher domains (including subdomains).
+EXCLUDED_DOMAINS = {"theverge.com", "wired.com", "jacobin.com"}
 # Known publisher names/homepages and corroboration signals, NOT an intake allowlist.
 TRUSTED = {
     "arstechnica.com": "Ars Technica",
