@@ -1,0 +1,24 @@
+name: Read-only Google News preview experiment
+on:
+  push:
+    branches: ["test/google-news-previews"]
+    paths:
+      - scripts/probe_google_news_previews.py
+      - tests/test_google_news_preview_probe.py
+      - .github/workflows/preview-probe.yml
+
+permissions:
+  contents: read
+
+jobs:
+  preview-probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate preview matching and safety
+        run: python3 -m unittest discover -s tests -v
+      - name: Test publicly available publisher previews
+        run: python3 scripts/probe_google_news_previews.py
