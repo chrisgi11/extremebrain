@@ -35,27 +35,13 @@ The optional worker observes robots rules, restricts requests and redirects to t
 - If the repository has no activity for 60 days, GitHub may disable scheduled workflows. Periodically review the Actions status.
 
 
-## Copyright and editorial policy (reviewed December 28, 2026)
+## Attribution and source policy
 
-- Extreme Brain is an independent, free-to-read link digest. No advertising or subscriptions; revisit rights and any applicable source-specific terms before changing that model. The footer includes a link to the [Extreme Brain LinkedIn company page](https://www.linkedin.com/company/extremebrain/) for feedback and content removal requests, without publishing a contact email or a removal form. The notice identifies third-party rights; it is not a license or legal safe harbor.
-- Publisher eligibility is an editorial decision, not a permission grant. Google Alerts is a discovery service, not a syndication license; see [Google Terms](https://policies.google.com/terms). Do not assume fair use based on word count, attribution, nonprofit status or feed availability. See the [U.S. Copyright Office Fair Use Index](https://www.copyright.gov/fair-use/).
-- Editorial decision: restore brief public-feed and official-listing previews (up to 22 words) at the site owner's request, accepting the residual copyright and terms-of-use risk previously discussed. The recommended lower-risk alternative remains link-only or independently written/expressly authorized summaries. Source-specific RSS permissions do not automatically cover all materials or public usage. Never assume this word limit is a legal safe harbor; do not republish full articles, photographs, or publisher logos. Verify original editorial facts before publication.
-
-| Feed/source | Rights review and limitations |
-| --- | --- |
-| Ars Technica | [Reprints policy](https://arstechnica.com/reprints/) restricts online republication; no blanket excerpt permission confirmed. |
-| The Verge | Excluded from all collection and publication because readers encountered a subscription paywall (December 28, 2026). |
-| TechCrunch | [RSS terms](https://techcrunch.com/rss-terms-of-use/) permit limited feed display subject to attribution, direct links and additional conditions; not a broad republication permission. |
-| WIRED | Excluded from all collection and publication because readers encountered a subscription paywall (December 28, 2026). |
-| MIT Technology Review | [Republication/licensing](https://www.technologyreview.com/republishing/) provides licensing options; no blanket excerpt permission confirmed. |
-| MIT News | [Republication terms](https://news.mit.edu/terms-of-use) specify required credit and conditions for syndicated stories; no blanket excerpt permission confirmed. |
-| OpenAI | [Terms of use](https://openai.com/policies/terms-of-use/) govern services; no specific news-feed republication permission verified. Public-preview permission not confirmed. |
-| Google DeepMind | [Google Terms](https://policies.google.com/terms) distinguish third-party content rights; no specific news-feed republication permission verified. Public-preview permission not confirmed. |
-| Anthropic | [Legal center](https://www.anthropic.com/legal) provides applicable service policies; no newsroom republication permission verified. Official public listing and article publication metadata used for discovery. |
-| CIO | [Foundry terms](https://www.cio.com/terms-of-service/) restrict republication and commercial linking; public-preview permission not confirmed even for a noncommercial digest. |
-| Computerworld | [Republication permissions](https://www.computerworld.com/contact-us/) and [Foundry reuse licensing](https://foundryco.com/about-us/licensing/) identify licensing requirements; no blanket excerpt permission confirmed. |
-| InformationWeek | [TechTarget RSS terms](https://rss.techtarget.com/) describe personal/noncommercial use and attribution; applicability to the particular InformationWeek endpoint isn't established. Public-preview permission not confirmed. |
-| Other Google Alerts publishers | No blanket republication permission assumed. Review source terms before wider use or monetization. |
+- Extreme Brain is an independent, free-to-read link digest without advertising or subscriptions.
+- Every story shows its publisher's name and links to the original article. Previews are limited to 22 words from public feeds or publisher listings.
+- Third-party reporting belongs to its respective rights holders. The site footer links to the [Extreme Brain LinkedIn company page](https://www.linkedin.com/company/extremebrain/) for feedback and content removal requests.
+- The Verge and WIRED are excluded from collection and publication because their articles require a subscription.
+- Full articles, publisher photographs and publisher logos are not republished.
 
 ### Independently written or authorized summaries
 
