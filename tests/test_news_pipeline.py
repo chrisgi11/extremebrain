@@ -155,6 +155,29 @@ class NewsDeskTests(unittest.TestCase):
           <content>Artificial intelligence news.</content></entry></feed>"""
         self.assertEqual(n.parse_feed(atom, "Google Alerts", NOW), [])
 
+    def test_excluded_wired_cannot_reappear(self):
+        self.assertNotIn("WIRED", dict(n.PUBLIC_FEEDS))
+        self.assertNotIn("WIRED", n.TRUSTED.values())
+        self.assertNotIn("WIRED", n.SOURCE_HOME)
+        blocked = story(source="WIRED", url="https://www.wired.com/story")
+        allowed = story(url="https://www.reuters.com/tech/story")
+        allowed["sources"].append("WIRED")
+        self.assertIsNone(n.canonical(blocked["url"]))
+        self.assertIsNone(n.canonical("https://www.google.com/url?url=https%3A%2F%2Fwww.wired.com%2Fstory"))
+        self.assertFalse(n.fresh(blocked, NOW))
+        self.assertEqual(n.curate([blocked], NOW), [])
+        self.assertEqual(n.merge([blocked], [], NOW), [])
+        self.assertEqual(n.merge([], [blocked], NOW), [])
+        result = n.merge([blocked, allowed], [], NOW)
+        self.assertEqual(len(result), 1)
+        self.assertEqual(result[0]["sources"], ["Reuters"])
+        self.assertFalse(n.urgent(result[0]))
+        atom = b"""<feed xmlns="http://www.w3.org/2005/Atom"><entry>
+          <title>AI report</title><published>2026-12-28T19:00:00Z</published>
+          <link href="https://www.google.com/url?url=https%3A%2F%2Fwww.wired.com%2Fstory"/>
+          <content>Artificial intelligence news.</content></entry></feed>"""
+        self.assertEqual(n.parse_feed(atom, "Google Alerts", NOW), [])
+
     def test_editorial_summary_requires_explicit_origin_and_permission(self):
         with TemporaryDirectory() as td:
             root = Path(td)

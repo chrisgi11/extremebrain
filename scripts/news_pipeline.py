@@ -28,7 +28,6 @@ MAX_BYTES = 3_000_000
 PUBLIC_FEEDS = (
     ("Ars Technica", "https://arstechnica.com/ai/feed/"),
     ("TechCrunch", "https://techcrunch.com/category/artificial-intelligence/feed/"),
-    ("WIRED", "https://www.wired.com/feed/tag/ai/latest/rss"),
     ("MIT Technology Review", "https://www.technologyreview.com/topic/artificial-intelligence/feed"),
     ("MIT News", "https://news.mit.edu/rss/topic/artificial-intelligence2"),
     ("OpenAI", "https://openai.com/news/rss.xml"),
@@ -42,7 +41,7 @@ ENTERPRISE_FEEDS = {"CIO", "Computerworld", "InformationWeek"}
 # Deliberate allowlist for Google Alerts. Direct feeds are also validated against these domains.
 TRUSTED = {
     "arstechnica.com": "Ars Technica",
-    "techcrunch.com": "TechCrunch", "wired.com": "WIRED",
+    "techcrunch.com": "TechCrunch",
     "technologyreview.com": "MIT Technology Review", "mit.edu": "MIT News",
     "openai.com": "OpenAI", "deepmind.google": "Google DeepMind",
     "anthropic.com": "Anthropic", "blog.google": "Google", "reuters.com": "Reuters",
@@ -63,7 +62,7 @@ TRUSTED = {
 # Publisher homepages are explicit, trusted HTTPS destinations, not arbitrary article origins.
 SOURCE_HOME = {
     "Ars Technica": "https://arstechnica.com/",
-    "TechCrunch": "https://techcrunch.com/", "WIRED": "https://www.wired.com/",
+    "TechCrunch": "https://techcrunch.com/",
     "MIT Technology Review": "https://www.technologyreview.com/", "MIT News": "https://news.mit.edu/",
     "OpenAI": "https://openai.com/", "Google DeepMind": "https://deepmind.google/",
     "Anthropic": "https://www.anthropic.com/", "Google": "https://blog.google/",
