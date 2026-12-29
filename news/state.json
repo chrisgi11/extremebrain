@@ -1,8 +1,36 @@
 {
   "items": [
     {
-      "category": "AI & Research",
+      "category": "Technology & Industry",
+      "enterprise_adoption": true,
+      "excerpt": "",
+      "id": "9cf130943d813664f387",
+      "published_at": "2026-12-29T15:53:48Z",
+      "publisher_url": "https://biztechmagazine.com/",
+      "source": "biztechmagazine.com",
+      "sources": [
+        "biztechmagazine.com"
+      ],
+      "title": "Why Financial Services Firms Need Modern Infrastructure to Scale AI",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbWFBUmtNY2NYckZQMUFsbUR6TXFMQy1EYUJ5R0Jnb2FzZl9GdkJQbEdKRFNOUWptT1B0azhaZElmYkVUempVNURaVUQ1YThqQkFMbDNVS2RuWEs2NzBPU0NDTmxONndaekdJNWlldi1CVlFJQkZiV0l2V0o2VnRTVk50MzNmRHhSY2hVbGozc3l1a3ZLaUZhZ0pFVmpzTEIyV2xRQ1A0SThXLUpC"
+    },
+    {
+      "category": "Technology & Industry",
       "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "ea17e28beccef5c0c94b",
+      "published_at": "2026-12-29T15:52:03Z",
+      "publisher_url": "https://www.wsj.com/",
+      "source": "The Wall Street Journal",
+      "sources": [
+        "The Wall Street Journal"
+      ],
+      "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRkJWU1h2S21zSXVwMjdHakptSTU5Rnk2VEN6Vzhab0o2Z05pb21Ya0lpZkEzdy03dzk1NjFHQVlULUxzXzQ2WGVSYmxuTFA1S3VwNnN1bnFlYmc5aHRwSXlNUllxV21YaUlmRTh3eHprOXRuaEJaUVk3SG5DZkhSbW8yNXo4Mmo3TDlFckM1YWE4SHhXT0ktSjVXMGU2Z3NmM19WS1FnRzc0dUhIU01xYXlQTmk"
+    },
+    {
+      "category": "Technology & Industry",
+      "enterprise_adoption": true,
       "excerpt": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies…",
       "id": "1d7896c4998309313af7",
       "published_at": "2026-12-29T15:45:00Z",
@@ -393,8 +421,8 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSUl3U0RhdGJmU1FzNzNkT1pKZ1l3NEU0YVFmUGpWZnJXUnc1Zmk0ZThqbExSZk0xVXF2VklzaUR0Q01oeVVIX2RzcklNOTdsN2VGOFBXd2UyX2k0dzQtT1NpVmhlcUpoVHVHM3ZEcS1tcUV6ZjdtMjZSSEg2ZURCZ19vZGxwWE5aWmc"
     },
     {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
+      "category": "Technology & Industry",
+      "enterprise_adoption": true,
       "excerpt": "“AI will remain the dominant driver of business investment growth in 2027,” according to David Mericle at Goldman Sachs.",
       "id": "b07c0af7861080883142",
       "published_at": "2026-12-29T14:47:00Z",
@@ -536,6 +564,20 @@
     {
       "category": "AI & Research",
       "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "5221d1257e0f75eee5a3",
+      "published_at": "2026-12-29T14:03:47Z",
+      "publisher_url": "https://www.kyivpost.com/",
+      "source": "kyivpost.com",
+      "sources": [
+        "kyivpost.com"
+      ],
+      "title": "Madyar Warns Artificial Intelligence Could Make Lethal Decisions Beyond Human Control",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Tdmk3UWVXbUUtMEVZTnlXZ1FZaVM3bGpFeld6QngxY2RYckZzcEg5SWhaQ2RTWFZnUFEzY0l2M1VMTzF0d0JLWG9SOA"
+    },
+    {
+      "category": "Technology & Industry",
+      "enterprise_adoption": true,
       "excerpt": "Washington must learn to govern the technology ecosystem it wants the world to adopt—without undermining the innovation and enterprise that made it…",
       "id": "2277f4de0792ab768292",
       "published_at": "2026-12-29T14:03:06Z",
@@ -2988,6 +3030,7 @@
     "1b8f544b3cc67dc527d5": "2026-12-29T10:06:18Z",
     "1dcdab98cd3ac4daf8d5": "2026-12-29T15:53:50Z",
     "21f888dab8e15f86c4b2": "2026-12-29T15:53:50Z",
+    "227297eb09c8edebc2a1": "2026-12-29T15:56:28Z",
     "2575d41fa04a54645513": "2026-12-29T15:53:50Z",
     "26121238142172481f07": "2026-12-29T15:53:50Z",
     "2641a117333ac9cf7931": "2026-12-29T10:06:18Z",
@@ -3009,6 +3052,7 @@
     "4cb1f18d5922bdd95b5f": "2026-12-29T15:53:50Z",
     "4f6a075231cbd5274cc0": "2026-12-29T15:53:50Z",
     "51609880b189ea7a9e99": "2026-12-29T15:53:50Z",
+    "5221d1257e0f75eee5a3": "2026-12-29T15:56:28Z",
     "5937a8f0898172522697": "2026-12-29T15:53:50Z",
     "599cfb420e665576317e": "2026-12-29T05:43:54Z",
     "5a0fa4af6fb5eba4e984": "2026-12-29T15:53:50Z",
@@ -3028,12 +3072,14 @@
     "90972df43703328ed248": "2026-12-29T05:43:54Z",
     "98174050deeaba1f7dbe": "2026-12-29T15:53:50Z",
     "9c0b6fde836cf7b44b7b": "2026-12-29T10:46:16Z",
+    "9cf130943d813664f387": "2026-12-29T15:56:28Z",
     "a10e634ff4ce494094e5": "2026-12-29T15:53:50Z",
     "a2977d712e1ba6d6a5e1": "2026-12-29T10:06:18Z",
     "a2e7a58c2789ca753440": "2026-12-29T10:06:18Z",
     "a49cc52f6cf1f00ad3a6": "2026-12-29T10:06:18Z",
     "a62aa753dcc3d64c6376": "2026-12-29T15:53:50Z",
     "a8990605ac3ac6c12648": "2026-12-29T15:53:50Z",
+    "a934143d85e8837a0f18": "2026-12-29T15:56:28Z",
     "a9f091048b747e504985": "2026-12-29T05:43:54Z",
     "aa6469fa2a1dc4635050": "2026-12-29T15:53:50Z",
     "abdc3dd1627cc3dde9b5": "2026-12-29T10:06:18Z",
@@ -3058,19 +3104,20 @@
     "d48bbe9f27923e28bfd1": "2026-12-29T15:53:50Z",
     "d9cf8c91f47ed51649ce": "2026-12-29T15:53:50Z",
     "da8a175ecc17145141f1": "2026-12-29T15:53:50Z",
-    "dc4433c8005eff6572bc": "2026-12-29T10:06:18Z",
+    "dc4433c8005eff6572bc": "2026-12-29T15:56:28Z",
     "dc4d7b33aacb306c8d2c": "2026-12-29T15:53:50Z",
     "dfdfd264a0e2c425f1e0": "2026-12-29T15:53:50Z",
     "e75e2536ae8853074d31": "2026-12-29T10:06:18Z",
     "e8bed7766b3e5427b9bd": "2026-12-29T05:43:54Z",
+    "ea17e28beccef5c0c94b": "2026-12-29T15:56:28Z",
     "ecb8d8848d0841050839": "2026-12-29T15:53:50Z",
     "ed2efeb30364f8b72075": "2026-12-29T15:53:50Z",
     "ee6e22b8187d70267778": "2026-12-29T05:43:54Z",
     "f0141bf97b2ae3132f46": "2026-12-29T15:53:50Z",
     "f09def3e18fef575498d": "2026-12-29T15:53:50Z",
-    "f1f0ade0e8fd22091670": "2026-12-29T10:06:18Z",
+    "f1f0ade0e8fd22091670": "2026-12-29T15:56:28Z",
     "f2abe4f3c0e1c4d4c18c": "2026-12-29T05:43:54Z",
-    "f5c28b47ebd09158bc39": "2026-12-29T10:06:18Z",
+    "f5c28b47ebd09158bc39": "2026-12-29T15:56:28Z",
     "f7521a8d80fedfab780a": "2026-12-29T15:53:50Z",
     "f7d3bb9573379425aa49": "2026-12-29T10:06:18Z",
     "fa12859dba34ed86e73a": "2026-12-29T05:43:54Z",
