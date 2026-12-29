@@ -219,23 +219,38 @@ def parse_feed(raw, name, now):
     entries = [e for e in root.iter() if local(e.tag) in {"item", "entry"}]
     items = []
     date_count = 0
+    rejected = dict(missing_or_invalid_date=0, too_old=0, future_date=0,
+                    invalid_or_unapproved_url=0, invalid_title=0, off_topic=0)
     for entry in entries:
         dt = timestamp(field(entry, *STAMP_KEYS))
-        if not dt: continue
+        if not dt:
+            rejected["missing_or_invalid_date"] += 1
+            continue
         date_count += 1
-        if not (now - WINDOW < dt <= now + timedelta(minutes=10)): continue
+        if dt <= now - WINDOW:
+            rejected["too_old"] += 1
+            continue
+        if dt > now + timedelta(minutes=10):
+            rejected["future_date"] += 1
+            continue
         url = canonical(link(entry))
-        if not url: continue
+        if not url:
+            rejected["invalid_or_unapproved_url"] += 1
+            continue
         source = publisher(url)
         title = clean(field(entry, "title"))
-        if not title or len(title) > 300: continue
+        if not title or len(title) > 300:
+            rejected["invalid_title"] += 1
+            continue
         summary = field(entry, "summary", "description", "content")
         # Use a bounded portion of the publisher's feed metadata for classification.
         context = " ".join(clean(summary).split()[:70])
         combined = title + " " + context
         if name == "Google Alerts" and not (TOPIC.search(combined) or AI_TERMS.search(combined)):
+            rejected["off_topic"] += 1
             continue
         if name in ENTERPRISE_FEEDS and not AI_TERMS.search(combined):
+            rejected["off_topic"] += 1
             continue
         adoption = enterprise_adoption(title, context)
         items.append({
@@ -244,6 +259,9 @@ def parse_feed(raw, name, now):
             "sources": [source], "published_at": iso(dt), "category": category(title, context, adoption),
             "enterprise_adoption": adoption,
         })
+    # Counts only: no private feed URL, article titles, links, or response content.
+    counts = ", ".join(f"{reason}={count}" for reason, count in rejected.items())
+    print(f"{name} feed diagnostics: total={len(entries)}, accepted={len(items)}, {counts}")
     if entries and not date_count:
         raise ValueError("Feed entries lack usable publication timestamps")
     return items

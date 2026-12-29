@@ -1,4 +1,6 @@
 import sys
+from contextlib import redirect_stdout
+from io import StringIO
 import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -27,6 +29,31 @@ class NewsDeskTests(unittest.TestCase):
         self.assertEqual(found[0]["source"],"Reuters")
         self.assertIn("A report about safeguards", found[0]["excerpt"])
         self.assertLessEqual(len(found[0]["excerpt"].split()), 22)
+
+    def test_alert_diagnostics_account_for_rejections_without_disclosing_content(self):
+        atom = b"""<feed xmlns="http://www.w3.org/2005/Atom">
+          <entry><title>AI update</title><published>2026-12-28T19:00:00Z</published><link href="https://www.reuters.com/accepted"/></entry>
+          <entry><title>Old AI update</title><published>2026-12-27T19:00:00Z</published><link href="https://www.reuters.com/old"/></entry>
+          <entry><title>Future AI update</title><published>2026-12-28T21:00:00Z</published><link href="https://www.reuters.com/future"/></entry>
+          <entry><title>Missing date AI update</title><link href="https://www.reuters.com/missing"/></entry>
+          <entry><title>AI rejected source</title><published>2026-12-28T19:00:00Z</published><link href="https://www.wired.com/story"/></entry>
+          <entry><title></title><published>2026-12-28T19:00:00Z</published><link href="https://www.reuters.com/empty"/></entry>
+          <entry><title>Sports game result</title><published>2026-12-28T19:00:00Z</published><link href="https://www.reuters.com/off-topic"/></entry>
+        </feed>"""
+        out = StringIO()
+        with redirect_stdout(out):
+            items = n.parse_feed(atom, "Google Alerts", NOW)
+        self.assertEqual(len(items), 1)
+        log = out.getvalue()
+        for count in ("total=7", "accepted=1", "missing_or_invalid_date=1",
+                      "too_old=1", "future_date=1", "invalid_or_unapproved_url=1",
+                      "invalid_title=1", "off_topic=1"):
+            self.assertIn(count, log)
+        self.assertNotIn("https://", log)
+        self.assertNotIn("AI update", log)
+        with redirect_stdout(out):
+            self.assertEqual(n.parse_feed(b'<feed xmlns="http://www.w3.org/2005/Atom"/>', "Google Alerts", NOW), [])
+        self.assertIn("total=0, accepted=0", out.getvalue())
 
     def test_enterprise_feeds_filter_general_it_and_prioritize_adoption(self):
         rss = b"""<rss><channel>
