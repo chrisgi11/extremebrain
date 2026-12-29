@@ -402,6 +402,55 @@ class NewsDeskTests(unittest.TestCase):
         with self.assertRaises(ValueError): n.parse_feed(b'<!DOCTYPE rss><rss/>',"A",NOW)
         self.assertNotIn("bad",n.clean("<script>bad</script><p>Good</p>"))
 
+    def test_feed_encoding_diagnostics_and_clean_utf8(self):
+        rss = ("<rss><channel><item><title>AI café expansion</title>"
+               "<link>https://example.com/story</link>"
+               "<pubDate>Mon, 28 Dec 2026 19:00:00 GMT</pubDate>"
+               "</item></channel></rss>")
+        for prefix, expected in (
+            (b"", "UTF-8 (XML default)"),
+            (b"\xef\xbb\xbf", "UTF-8 (BOM)"),
+            (b'<?xml version="1.0" encoding="UTF-8"?>', "UTF-8 (XML declaration)"),
+        ):
+            with self.subTest(expected=expected), redirect_stdout(StringIO()) as output:
+                result = n.parse_feed(prefix + rss.encode("utf-8"), "Test feed", NOW)
+                self.assertEqual(result[0]["title"], "AI café expansion")
+                self.assertIn(f"Test feed feed encoding: {expected}, nul_bytes=0", output.getvalue())
+                self.assertNotIn("example.com", output.getvalue())
+        raw = b'<?xml version="1.0" encoding="ISO-8859-1"?>' + rss.encode("latin-1")
+        with redirect_stdout(StringIO()) as output:
+            self.assertEqual(n.parse_feed(raw, "Test feed", NOW)[0]["title"], "AI café expansion")
+            self.assertIn("ISO8859-1 (XML declaration), nul_bytes=0", output.getvalue())
+
+    def test_feed_rejects_every_nul_before_xml_parser(self):
+        xml = '<?xml version="1.0"?><rss/>'
+        for raw, signal in (
+            (b"\xff\xfe" + xml.encode("utf-16-le"), "UTF-16LE (BOM)"),
+            (b"\xfe\xff" + xml.encode("utf-16-be"), "UTF-16BE (BOM)"),
+            (xml.encode("utf-16-le"), "UTF-16LE (byte pattern)"),
+            (xml.encode("utf-16-be"), "UTF-16BE (byte pattern)"),
+            (b"\xff\xfe\x00\x00" + xml.encode("utf-32-le"), "UTF-32LE (BOM)"),
+            (b"\x00\x00\xfe\xff" + xml.encode("utf-32-be"), "UTF-32BE (BOM)"),
+            (xml.encode("utf-32-le"), "UTF-32LE (byte pattern)"),
+            (xml.encode("utf-32-be"), "UTF-32BE (byte pattern)"),
+            (b"\x00<rss/>", "unknown (NUL bytes present)"),
+            (b"<rss>\x00</rss>", "unknown (NUL bytes present)"),
+            (b"<rss/>\x00", "unknown (NUL bytes present)"),
+        ):
+            with self.subTest(signal=signal), patch.object(n.ET, "fromstring") as parser, redirect_stdout(StringIO()) as output:
+                with self.assertRaises(n.NullByteFeedError):
+                    n.parse_feed(raw, "Test feed", NOW)
+                parser.assert_not_called()
+                self.assertIn(f"{signal}, nul_bytes={raw.count(bytes([0]))}", output.getvalue())
+
+    def test_fetch_reports_nul_rejection_as_nonblocking_source_error(self):
+        with patch.object(n, "urlopen") as request, redirect_stdout(StringIO()) as output:
+            request.return_value.__enter__.return_value.read.return_value = b"<rss/>\x00"
+            self.assertEqual(n.fetch(("Test feed", "https://example.com/feed"), NOW),
+                             ("Test feed", [], "NullByteFeedError"))
+            self.assertIn("nul_bytes=1", output.getvalue())
+            self.assertNotIn("example.com", output.getvalue())
+
     def test_public_source_previews_bounded_and_restored(self):
         legacy = story(title="Bank deploys AI for operations")
         legacy["excerpt"] = " ".join(["word"] * 40)

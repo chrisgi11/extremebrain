@@ -1,6 +1,7 @@
 """Extreme Brain's deterministic, rolling news desk. Python standard library only."""
 from __future__ import annotations
 import argparse
+import codecs
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -317,7 +318,46 @@ def category(title, excerpt, adoption=False):
     if adoption or enterprise_adoption(title, excerpt) or INDUSTRY.search(text): return CATEGORIES[2]
     return CATEGORIES[0]
 
+class NullByteFeedError(ValueError):
+    """A feed contains at least one forbidden NUL byte (0x00)."""
+
+def xml_encoding(raw, nul_count=0):
+    """Report an XML encoding signal, not arbitrary feed text or an HTTP URL."""
+    # Check four-byte signatures first, since UTF-32LE shares the UTF-16LE BOM.
+    signatures = (
+        (b"\xff\xfe\x00\x00", "UTF-32LE (BOM)"),
+        (b"\x00\x00\xfe\xff", "UTF-32BE (BOM)"),
+        (b"\xff\xfe", "UTF-16LE (BOM)"),
+        (b"\xfe\xff", "UTF-16BE (BOM)"),
+        (b"\xef\xbb\xbf", "UTF-8 (BOM)"),
+        (b"<\x00\x00\x00", "UTF-32LE (byte pattern)"),
+        (b"\x00\x00\x00<", "UTF-32BE (byte pattern)"),
+    )
+    for signature, label in signatures:
+        if raw.startswith(signature):
+            return label
+    if len(raw) >= 4:
+        if raw.startswith(b"<\x00") and raw[2] != 0 and raw[3] == 0:
+            return "UTF-16LE (byte pattern)"
+        if raw.startswith(b"\x00<") and raw[2] == 0 and raw[3] != 0:
+            return "UTF-16BE (byte pattern)"
+    declaration = re.match(rb"<\?xml\s[^?]{0,512}\?>", raw[:1024])
+    if declaration:
+        encoding = re.search(rb"""\bencoding\s*=\s*(['"])([A-Za-z][A-Za-z0-9._-]{0,63})\1""",
+                             declaration.group())
+        if encoding:
+            try:
+                # Only log a normalized, Python-recognized codec name.
+                return codecs.lookup(encoding.group(2).decode("ascii")).name.upper() + " (XML declaration)"
+            except LookupError:
+                return "unknown (XML declaration)"
+    return "unknown (NUL bytes present)" if nul_count else "UTF-8 (XML default)"
+
 def parse_feed(raw, name, now):
+    nul_count = raw.count(b"\x00")
+    print(f"{name} feed encoding: {xml_encoding(raw, nul_count)}, nul_bytes={nul_count}")
+    if nul_count:
+        raise NullByteFeedError("Feed contains NUL bytes")
     if b"<!DOCTYPE" in raw.upper() or b"<!ENTITY" in raw.upper():
         raise ValueError("Unsafe feed XML")
     root = ET.fromstring(raw)

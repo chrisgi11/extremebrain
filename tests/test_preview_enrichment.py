@@ -1,4 +1,5 @@
 from pathlib import Path
+import gzip
 import sys
 import unittest
 from unittest.mock import patch
@@ -56,6 +57,17 @@ class PreviewEnrichmentTests(unittest.TestCase):
         self.assertEqual(md.feeds, ["/feed/"])
         self.assertEqual(md.title, "Article Title")
         self.assertNotIn("description", md.fields)
+
+    def test_nul_bytes_rejected_before_parsing_preview_xml(self):
+        for raw in ("<rss/>".encode("utf-16"), b"<rss/>\x00", b"<rss>\x00</rss>"):
+            with self.subTest(raw=raw), patch.object(p.ET, "fromstring") as parser:
+                self.assertEqual(p.feed_entries(raw), [])
+                parser.assert_not_called()
+        for raw in ("<urlset/>".encode("utf-16"), b"<urlset/>\x00",
+                    gzip.compress(b"<urlset/>\x00")):
+            with self.subTest(raw=raw), patch.object(p.ET, "fromstring") as parser:
+                self.assertEqual(p.sitemap_document(raw, "examplepress.com"), ([], []))
+                parser.assert_not_called()
 
     def test_news_sitemap_matches_title_date_and_origin(self):
         source = '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"><url><loc>https://examplepress.com/story</loc><news:news><news:publication_date>2026-12-28T19:00:00Z</news:publication_date><news:title>' + ITEM["title"] + '</news:title></news:news></url><url><loc>https://wired.com/story</loc><news:news><news:publication_date>2026-12-28T19:00:00Z</news:publication_date><news:title>' + ITEM["title"] + '</news:title></news:news></url></urlset>'

@@ -220,7 +220,7 @@ def article_preview(item, url, expected):
     return ""
 
 def feed_entries(raw):
-    if b"<!DOCTYPE" in raw.upper() or b"<!ENTITY" in raw.upper():
+    if b"\x00" in raw or b"<!DOCTYPE" in raw.upper() or b"<!ENTITY" in raw.upper():
         return []
     root = ET.fromstring(raw)
     if n.local(root.tag).lower() not in {"rss", "feed", "rdf"}:
@@ -277,7 +277,7 @@ def sitemap_document(raw, expected):
     if raw.startswith(b"\x1f\x8b"):
         with gzip.GzipFile(fileobj=BytesIO(raw)) as f:
             raw = f.read(FEED_LIMIT + 1)
-    if len(raw) > FEED_LIMIT or b"<!DOCTYPE" in raw.upper() or b"<!ENTITY" in raw.upper():
+    if len(raw) > FEED_LIMIT or b"\x00" in raw or b"<!DOCTYPE" in raw.upper() or b"<!ENTITY" in raw.upper():
         return [], []
     root = ET.fromstring(raw)
     links, indexes = [], []
