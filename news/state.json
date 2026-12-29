@@ -107,14 +107,15 @@
       "publisher_url": "https://the-decoder.com/",
       "source": "the-decoder.com",
       "sources": [
+        "cbsnews.com",
         "the-decoder.com"
       ],
       "title": "Hacker steals code from two of Google's Gemini AI models",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd2dId2lrMW40WUdwUkJuNkFQYmdIdkV3RXdKeXYzNmxMQ25HbWxmVTFFNVNMZnVhckdzOU50V2pIa3JlbDJqb3pUWmJKNWNXckJqUWMzTmVBT0FoZ1ZWaUhMeHE5ZkZJS1lCNEFaRUJmSlNBZ3RZYklDQ0hKNzNnNHFKSkNzUkU"
     },
     {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
+      "category": "Technology & Industry",
+      "enterprise_adoption": true,
       "excerpt": "Autonomous AI agents could help federal agencies overcome fragmented applications, workforce constraints and legacy modernization challenges, provided their authority is carefully defined.…",
       "id": "f5e0ffe69de7d0c24931",
       "published_at": "2026-12-29T17:32:25Z",
@@ -135,6 +136,7 @@
       "publisher_url": "https://www.nytimes.com/",
       "source": "The New York Times",
       "sources": [
+        "CNBC",
         "The New York Times"
       ],
       "title": "Google Says Attacker Stole Code From Two of Its A.I. Models",
@@ -363,6 +365,20 @@
       ],
       "title": "Anthropic's A.I. Found 270 Potential Biological 'Discoveries.' Now, the Company Will Pay Scientists Up to $100 Million to Test Them",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQ2wwWlc0T2dhemYzUXctdUlURS0tcVRvMG16c0o5TkhHTzM2ckJjaDFJeVdIZ19ieHpTX1ZXTC1VYTdtZWxQc25BTTdoUlI4Nlp2alJRZlJzM2pob0ZRYjFqb1JQaUllcW1sSW5lSnUzRnc2TXBvQkxMZ3poNG81am45MnV4dUV3Nm01UkRsVXVxLUUtd1YwSnNoVWRaYU40UVZHWkctSTFxMG9sUHVCeloyZ0gxSE5MLTNNeUdPc28yZ3BDbjV3ampTWi1HRUR5M2NzRkhtZTF1OWNpRXhjLVgwcnhzc2FJY2RSaGt0bVQ1NTh6MFUyMTM0WVA3RXlGWjRIYnliVQ"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "d1e0f695450bd9ce349a",
+      "published_at": "2026-12-29T16:37:14Z",
+      "publisher_url": "https://finance.yahoo.com/",
+      "source": "finance.yahoo.com",
+      "sources": [
+        "finance.yahoo.com"
+      ],
+      "title": "Why Does Nightview Capital Believe Microsoft’s (MSFT) AI Distribution Advantage Is Difficult to Replicate?",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTVBfQmlRQ0JuX3dsblc1ZGg1T1JLdGt3cG9lZDVSSkMzNHJRR3pqY3JhQWVaTlpVMzJ1dnBOc3YzdHRqcTNMMXpfbm80VkR3azMxZlJFc19sMGdacHdGeFEwbDFWMXpQaURVdWwyakNOazJCN1dmZ2ZoRmZpTDVYSzBxeFNmV09JTmVydkwzQWFMMDFodVBDY0ZlbVJtRW8"
     },
     {
       "category": "AI & Research",
@@ -3912,6 +3928,7 @@
     "c239f46b42e140b42b96": "2026-12-29T15:53:50Z",
     "c368f4c3a287f7922e69": "2026-12-29T15:53:50Z",
     "c394e6788919eb008328": "2026-12-29T16:12:19Z",
+    "c3a6abdf0f104d2b3077": "2026-12-29T18:09:03Z",
     "c57e00579f074f1711aa": "2026-12-29T15:53:50Z",
     "c62dd16eabc40ced1c6d": "2026-12-29T15:53:50Z",
     "c6770a8bb1f83f0b41c7": "2026-12-29T18:07:53Z",
@@ -3921,6 +3938,7 @@
     "cb7adc45bb31920ff2db": "2026-12-29T18:07:53Z",
     "cf87c929cedfe70f3b64": "2026-12-29T18:07:53Z",
     "d07856f0192af740b439": "2026-12-29T10:06:18Z",
+    "d1e0f695450bd9ce349a": "2026-12-29T18:09:03Z",
     "d2093c1f8866c9d34559": "2026-12-29T18:07:53Z",
     "d2ee4255a09818711a6d": "2026-12-29T05:43:54Z",
     "d48bbe9f27923e28bfd1": "2026-12-29T15:53:50Z",
