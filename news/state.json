@@ -589,8 +589,8 @@
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZmxvQ1BDeFczeVk4SmdWbEdPdDhZWWwzRjdMVmpLTmRwZDNrWmdrUGprREFTMDFJQ21tMTZucURvdzZ0b0x1VjJRb0xUc3JEWUxzMEV1ZFhWSldCNHVHUGVTMnZfcnVBMWNDaTlMYnVyTmRCZ3FBbEo4UTZaQVI0VVF2UWdLTS1yVW9VNVZDT3NKdmdUSm9maHdoc1lVUlZEc09kd1dlM3htM1dpWVZKU1JQamplUGZrOHVRZzZGUlFjMlVBdzMtejJUV2htNl94M19BdldWbnA5d2RyZFJJbEFrWTc0MTNIMGFxVFVYLWg"
     },
     {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
+      "category": "Technology & Industry",
+      "enterprise_adoption": true,
       "excerpt": "This year’s SaaSpocalypse showed just how quickly investors will turn on companies they fear are being disrupted by Claude and its peers.…",
       "id": "ea9b60796724b35f20ca",
       "published_at": "2026-12-29T05:01:00Z",
@@ -1705,34 +1705,6 @@
       ],
       "title": "Is Michael Burry Right About the A.I. Boom?",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN2pJVkFKbmkzR2tWZk96enVhYVd1b1V1V1dJMzRQTndMOUJzTjBQcWhsVmNGUUNVSkVQMnc5RGRDWi1semdjOVMzaWExVnJ2UUJ1MXlvdmJydm9mWnBlT3BXbE4yR3FhYV85UWFrVFpxR3c2cDVrUjJtZWdja1I3VG5HNk9Na3dhWVFlV1Y0TQ"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "5f3d04d5938b97d0140a",
-      "published_at": "2026-12-28T10:10:57Z",
-      "publisher_url": "https://www.reuters.com/",
-      "source": "Reuters",
-      "sources": [
-        "Reuters"
-      ],
-      "title": "EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzlfaDFKRnBhSERhTWtoc3RQNXRoQThsWDU0R1ZTbnBPWnE4MjNTQy1pNFU0cEVDZUNVdUQwNkM4RzFtandfVVRJUlpUNUxJV3JXc0FhZW1DM2VfZ3U3aVlKNzdkYkdjZVJWa201cXBzQ29ocDU1Mmdwd3o5a1kwV0tPbFdtbldFNDlvVWpKdU9ESFNFY1BlbkYxdVNkd0RWZVJCeHR6OXpNWkpyakEtY0xDYXotUXpCaTI4eQ"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "53d8a3c4c7a733e0f12a",
-      "published_at": "2026-12-28T10:08:52Z",
-      "publisher_url": "https://www.axios.com/",
-      "source": "Axios",
-      "sources": [
-        "Axios"
-      ],
-      "title": "How to master AI's five parallel universes",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WcVpQRG1pVXhZQlJRaEFSQjZqb2xFV3J2WUs4MnhiSlNraG9WYU5IdURLek15VlFlSTNpX2xpemZyUlBsMXo4alZpWWVlZGttbjl3Z0h0Wk9UWnNETEt1RXY0blFSSHlGTTFJalZSSQ"
     }
   ],
   "preview_attempts": {
@@ -1763,7 +1735,7 @@
     "8437aa14a8e3735ebf6b": "2026-12-29T10:06:18Z",
     "90972df43703328ed248": "2026-12-29T05:43:54Z",
     "98174050deeaba1f7dbe": "2026-12-29T10:06:18Z",
-    "9c0b6fde836cf7b44b7b": "2026-12-29T05:43:54Z",
+    "9c0b6fde836cf7b44b7b": "2026-12-29T10:46:16Z",
     "a2977d712e1ba6d6a5e1": "2026-12-29T10:06:18Z",
     "a2e7a58c2789ca753440": "2026-12-29T10:06:18Z",
     "a49cc52f6cf1f00ad3a6": "2026-12-29T10:06:18Z",
