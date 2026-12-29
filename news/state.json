@@ -1,6 +1,132 @@
 {
   "items": [
     {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "0ef546b511da8b562c74",
+      "published_at": "2026-12-29T16:09:47Z",
+      "publisher_url": "https://blog.gitguardian.com/",
+      "source": "blog.gitguardian.com",
+      "sources": [
+        "blog.gitguardian.com"
+      ],
+      "title": "AWS Credential Daemon: What It Means for AI Agent Secrets",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObEZEckhDVlQzNzBDOGMyUS1sSlpRSDE3VnZwSURvek1kN3VaRGI5SE00N3ZzV1FyR3VHVHZaRE94S2xFUjA5QWhzc3hzY09FTVVZVGVrUG93ODB5WUtZMEZlNFVSaVh6UDlvN05pc2RrREZOWWJ0dEdyMmdYRzktRGk1eVJMUU84U0hwbHZVaU4"
+    },
+    {
+      "category": "Technology & Industry",
+      "enterprise_adoption": false,
+      "excerpt": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the…",
+      "id": "e56e61663b1608ac09c0",
+      "published_at": "2026-12-29T16:05:00Z",
+      "publisher_url": "https://techcrunch.com/",
+      "source": "TechCrunch",
+      "sources": [
+        "TechCrunch"
+      ],
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRkF0ME5YVzJ5Q3o1d0x5TE83aFZsZEZ6Q1FIcERDdW1wU05XbzVyUVVDUUF0ZnFHeTBISkJvRjZLM3lkVi1OTVpBNm9XQV9TaEg0TnY3bUtZYXRjbEJFM25WbThWM2VmLUpJTUU1TzhlUHlaemJVZkt1eG5GT05RdEU4czFSRktLYzRvWnRGZnExRXBr"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "d4f81bfaa970b6e16aa3",
+      "published_at": "2026-12-29T16:04:00Z",
+      "publisher_url": "https://www.cdomagazine.tech/",
+      "source": "cdomagazine.tech",
+      "sources": [
+        "cdomagazine.tech"
+      ],
+      "title": "Google Adds Gemini Safeguards to Prevent AI-Assisted Attacks on Cryptography",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVURoS3Vfdmh3aW44M2Q4cTBUcGxualRCdXp6QWdqaXV1Uzk5UTdVcHVnUDJWa1I2eWZuNjFJcE1pXzUxWDNKcWJmNXE0VnZLNWo2ZHVyQzVFNXlRYUY1VHg1U0JLdXNVSDVOMmgzUXJMWnlMLUZpVkItSkxoMWRtajRGOW9LbzhjclpTLVdJd2pOVmg2MkUxUXVZT3ZWc2NfaEpKMUdDNkxGLUh3aTZJ"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "A new tool provides teachers with transcriptions, translations, and analysis from group activities.",
+      "id": "83ab4dea9205cf76cbd0",
+      "published_at": "2026-12-29T16:01:14Z",
+      "publisher_url": "https://www.edweek.org/",
+      "source": "edweek.org",
+      "sources": [
+        "edweek.org"
+      ],
+      "title": "Can AI Help Teachers Analyze English Learners’ Small-Group Discussions?",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaHRjNHZWQ1ZzQ2xuTGJJcjhYWGRNeUVUMDVfM2VfZF9PcmszY3FsR0dpTVNLUTFUaVhKVnpTQ3FMM1h2Yl82ZWxCUHVWRk0tUW9oS1Bnd0UwTGlWZjVQazJMcEhoX1B2aE9YU0NOdDBPanU4d2IxVF9CTUd0bGNCMGs4bGFLNE5HUXk0OGtDUTU0cEYzV2FjcDM4Z0hzU3dkd1NaNzh2V0RjVTNoa1NJNA"
+    },
+    {
+      "category": "Technology & Industry",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "0537abaf21e30bb223a6",
+      "published_at": "2026-12-29T16:00:28Z",
+      "publisher_url": "https://builtin.com/",
+      "source": "builtin.com",
+      "sources": [
+        "builtin.com"
+      ],
+      "title": "15 Enterprise AI Companies in Paris to Know",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50S2FEVHpPVGJTQ2hnUW9RODVFUnFEOEJmcU9jTE1EaGZBN0ZvUF9YdXZJeHVkN0tsS2xBWkJCejJEQlpnMmhObjIzdFp0X2NiZzNwRmw1aDdPUEY1Q3ZPb2JjWFNWNjlpckVtTklQWWZVQjI0ZW5UYw"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "add4daa4b49c7a68e0b9",
+      "published_at": "2026-12-29T15:57:32Z",
+      "publisher_url": "https://www.healthcareitnews.com/",
+      "source": "healthcareitnews.com",
+      "sources": [
+        "healthcareitnews.com"
+      ],
+      "title": "Why agentic AI and payment reform must advance together",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVEpWdjAxOXFncXlYTjRueWVHaU8zTF9DR3IyWHg2ZWFOTkxQUEtacnBDODNPTG9hYmI0ajZCSlMzdmpndkFUeEd3S3pHNTl1YnYycnJnSmw0c0FsZE5Db3RNN1JxRGROMW9RMHJWTVZUemZBTDI2NHc4M0RBb3hnU3VPcGQ5Q1hvWVlIc2QzLUgxekdvTGxlbQ"
+    },
+    {
+      "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "c394e6788919eb008328",
+      "published_at": "2026-12-29T15:57:00Z",
+      "publisher_url": "https://www.cdomagazine.tech/",
+      "source": "cdomagazine.tech",
+      "sources": [
+        "cdomagazine.tech"
+      ],
+      "title": "Trump to Let AI Chip Export-Control Bill Become Law Without His Signature",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNjItUlBQNERXbGpyRUlleHJlNlhzYVNJcW9udjlQMWZUYWhNMGs3b1VxS1VKMUdIVFhBX1A2VmlUclk0TWR2ejFMV0xrNVBBcnJNTWFRa3QtQ3NkcERSYnh3WDlyTzBxQS16RFlSVGlJVFNyTlNnTkJHZUZOZzJpWW1adUpIZUs0ME1kOE5CZUpMNmdleVNHN19BTmdiQTgzUnN3N3Z0TFZTLTlpLVkwTFk5Q1huLXdpcVhUa0dLNlNpVUU"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "8d3f84da0839f4255b1d",
+      "published_at": "2026-12-29T15:56:40Z",
+      "publisher_url": "https://therecord.media/",
+      "source": "therecord.media",
+      "sources": [
+        "therecord.media"
+      ],
+      "title": "Testing environment for two AI models penetrated by attacker, Google says",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IYy1mM2NKbFdLcUw4VUUwOG9YSXVYRzlVUWktYzJ0VW5Za1FGSERIRERNVjRUSGZpTnZSeFhkS1JyNlJhczA3eE1MckZQczNDN2sxVmVsU1MwSjJlSmJGVUJB"
+    },
+    {
+      "category": "Technology & Industry",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "6867f3f2a5a7847e12f1",
+      "published_at": "2026-12-29T15:56:15Z",
+      "publisher_url": "https://www.barrons.com/",
+      "source": "barrons.com",
+      "sources": [
+        "barrons.com"
+      ],
+      "title": "Beyond the AI Giants: 3 Lesser-Known Chip Stocks Positioned for Growth in 2027",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbzcwRXJSS0Znbmd3ZUdIMDBMS1J1MDh2a0RadWJEa0ZCNlJQNVljQmZvcXRzOFZ2cFl2c0hhQ2ExWjN5aUhmYzVaX2paR0pDMDNLNF9JNnV4V2xENmM4VDQ0aUJGSmtiWVJoLXhDQUpLRFB4RGlDTHVnYUVtQWlGdnhHUkRZbWd3UGU1WQ"
+    },
+    {
       "category": "Technology & Industry",
       "enterprise_adoption": true,
       "excerpt": "",
@@ -195,6 +321,20 @@
       ],
       "title": "How Pope Leo’s encyclical shaped the conversation about A.I. in 2026",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZExsVDQzVC1ZM1lvQmdhU25QblNHWGlpalA5bG8yaGl3d0xhNkpLRUFnTGR6bHlxX0gyZnJ2UER1TDhwYnRJSjJNWkZXZzZxVkdRVlpIZXdSTEItcHhNU0xtUHdnOU9uWXRpNG9TdTVIaU9BMmx1VjNWeDZqajdzclpXMVVKck1oZTBGeDk5MHlnYXdUcWRGeURwSTByT3ZqbFY5dV9qSQ"
+    },
+    {
+      "category": "Technology & Industry",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "5ebfcd9e3dcfe466ac9f",
+      "published_at": "2026-12-29T15:06:39Z",
+      "publisher_url": "https://www.bloomberg.com/",
+      "source": "Bloomberg",
+      "sources": [
+        "Bloomberg"
+      ],
+      "title": "Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjVpYXE5SzlyamtPU0E2UDNjVWl3S3FrVVlZNDFDeDh1bmd5RWNOWVdidHRpUmlWY3ZjQzdIZGhMUlpXeHI3TTA4VkhNZXAxT0d1Z0Z4T2xGNEhnSXkxR09DSWJ5dzVqNjNFa0RXcFdtTlZ6bC1RUm1uTTl3YU9RMWp6dTdJNkVpZHFTUTdXZnZoUUdGejh0TlJhaWJVN2pCN2ZUblY5dVpEV3N4TWF3TXZ6Z0RRdw"
     },
     {
       "category": "Technology & Industry",
@@ -480,6 +620,20 @@
     {
       "category": "AI & Research",
       "enterprise_adoption": false,
+      "excerpt": "The Chinese AI developer gives no count of the simulated break-ins but says common security software can be blinded by AI attackers.",
+      "id": "ed294feeed51a50d54c1",
+      "published_at": "2026-12-29T14:39:01Z",
+      "publisher_url": "https://casrai.org/",
+      "source": "casrai.org",
+      "sources": [
+        "casrai.org"
+      ],
+      "title": "AI attacks broke into MiniMax’s own network again and again in tests, says Chinese lab now selling the defence",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CZXBmajFDN3RPV0REcW8yNFJDeDZHWV9ibXFnNTBfYmFPX1kydG9LRi1LZkNfemM2bElsN3I5OEh2cTNSNjdYOWVCZWV2NWRlRVE1SkxQcjVrSFhlU2QwRU8zZEx4SjdjZDlVc3l1YzRBZTI3TlBr"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
       "excerpt": "",
       "id": "26121238142172481f07",
       "published_at": "2026-12-29T14:39:00Z",
@@ -588,6 +742,20 @@
       ],
       "title": "Why America Must Win the AI Race at Home",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRzd6bEQzSktoaUhicGRnZ3p5eXY2TkRJVTVDT0JZVF90a3Y2TEIwRnVrY3ROYnFNLWM3TVIxRlRETjh6VEVvUWItWWl0N0dHTEJ3SUp5OG0wNEwxbWtXSXpLUHIzOUl2X1YtakE1SFcyWWk2R1BwVUI4QjhVempJcUttY18yZmlyTGlr"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "760cbac785e1917e7afb",
+      "published_at": "2026-12-29T14:00:05Z",
+      "publisher_url": "https://techxplore.com/",
+      "source": "techxplore.com",
+      "sources": [
+        "techxplore.com"
+      ],
+      "title": "After 30,000 simulated drives, self-driving AI wins Innovation Prize in global challenge",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UQzJyeGIzZ3F1dkJCQ3RUcWk5ZURaV3hjcXJROVpjRXg5TWVKOFhlYXlaT20wVUVKWTJaZU9XV0NVV0l2c1V2MFl2RWt6LU1xOWU3OGRjRnlRTjk4cU9WME1ObkVsa2pRQy1pUjB0Z2otMHY5"
     },
     {
       "category": "AI & Research",
@@ -924,6 +1092,20 @@
       ],
       "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN1pDV3pVSXFjeEhDbnJ3T2c4OVREUnctbS1fd3RaV0o5Y3hvNmppTGZDYTFmWDJSMmNlaEU1TFhUMnRNNzVuX1R3R1o5YzUyZ05pQ2NSVVhwV1A4dEZ2UFl3TzJHbk4xdDhrTjh2X2o0cXN3RHhRTi1NUkVDVnl4dFpPSWNNYl9LMTZ1dzFaN3BCYUI0d2k0S1l0eHBTRVdSelFWY1BXOGFBT3pmQVFyTlpfdzhFWFEwVkQ3Z3RWdw"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "d19ce49cce222c16aa56",
+      "published_at": "2026-12-29T11:50:22Z",
+      "publisher_url": "https://www.bloomberg.com/",
+      "source": "Bloomberg",
+      "sources": [
+        "Bloomberg"
+      ],
+      "title": "UK Jobs Are Being Devoured by AI’s Advance, Recruiter Warns",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUWljTFRtZFhDdWFUaHp0VUNzUXN2UGh4WGZnTDBxY1p5V0h1Sm14Nm5iRHpFVWxSMEZrQUh1UzRLbFNPWEh5cWpuYlF4b3RYWFkyYlRWQ2JUbEpNXzlqTkhoVHNGcFg5SThRTF96T0FyamF1TndXdDh4MHJFS0g5Q0dRbWNBN25jckpaUHdrNENiUUYtUzF5MFM0NTJTOVVfRXhBMlh2OVJqdVZWSmc"
     },
     {
       "category": "Technology & Industry",
@@ -1286,6 +1468,7 @@
       "publisher_url": "https://www.fool.com/",
       "source": "fool.com",
       "sources": [
+        "finance.yahoo.com",
         "fool.com",
         "nasdaq.com"
       ],
@@ -2988,42 +3171,16 @@
       ],
       "title": "Anthropic engineer says Claude 'should be allowed to kill in some circumstances' — compares lethal AI autonomy to police, military, and congressionally authorized acts of war",
       "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPeHhRUncxU3Nra3Y2N1NzTEpNRHZqMFVZOWRna29aY1hmb0M0ZDdLZFFVcm1OR2pqNDR1RzlQLW1vSDFZQXFiZmR3RGdVdW5WNjd1cE4zRG5RSm41SHNhb3BzbjJEejVzWmFtdXZqRzloandHMVJ3eWt5cGJQUmVRQXBUTnB2UWd4ZlNvQU0zMjZBNGZ1LUhmR2RzSEliSHUxY2dGUk8zZGRjUmRMdXV6akJHclFobTJ6TlhvQTk4T0cyakNnZXNBYnU4ZDFibHJUZzVTd0lrcHNtMmFBSmNMaWRkYWQydlQ3UUprTWRhMTZMeVJrVmtLaFMxMllvUS1vUWVucks2bkFjZkt1ZjQ3bHlEaXZtWFFhRks1TTJwZWVwV2R2S3pFTC0wbGRJWWt6R3pmOGlNNHRnN0hEem1JWXdnWU8zcWt5TUE5Sl84VVRhbTM4b1E"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "d6abfaf70543fdd98855",
-      "published_at": "2026-12-28T16:04:34Z",
-      "publisher_url": "https://www.chron.com/",
-      "source": "chron.com",
-      "sources": [
-        "chron.com"
-      ],
-      "title": "Texas megachurch's AI Christmas video sparks a holy internet meltdown",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaHFRMDZ1WWN4TVg4cXBrQ29qcFpHV180eUxwSHFDcG83SmczZkF6VndqX2xKRmQ4REc5MWR1UEw1R09MZ1kwR0tsTzdpZEYxYmx1SEhLQmljODB4U1hDQmg4WUh6VnI1eWNIcnVpS1BsVS1GeTNzVWR2MWIwVnVEYU5FMk1yQm1z"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "dd1a0c560f49f9c56459",
-      "published_at": "2026-12-28T16:00:00Z",
-      "publisher_url": "https://www.sciencenews.org/",
-      "source": "sciencenews.org",
-      "sources": [
-        "sciencenews.org"
-      ],
-      "title": "In 2026, AI agents got better at doing tasks. What comes next?",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10dkM5dzBJcTZMRlFCaWc3TGtNb1A2WDlJUXRFbmo0U0hrOHltVGUzQy1pYmF4Rm9ucDc0Y2FrZHdKRkdRSzNnZDlGVldUSndUVGwwZU1sQzBaN0paQldPYWtqeS1tRmNqX1RqX0tucW5GR3FiY2o4YVZSa1hfSTQ"
     }
   ],
   "preview_attempts": {
     "03d93d8245a32bd64a7b": "2026-12-29T15:53:50Z",
     "04df5abd1b778fdb7c8c": "2026-12-29T15:53:50Z",
+    "0537abaf21e30bb223a6": "2026-12-29T16:12:19Z",
     "070baa4b935d064272f6": "2026-12-29T15:53:50Z",
     "0a12d010f5cc8a4c5b16": "2026-12-29T10:06:18Z",
     "0c99e5d754b26e26cfd9": "2026-12-29T15:53:50Z",
+    "0ef546b511da8b562c74": "2026-12-29T16:12:19Z",
     "0f3edc76b120619dc64f": "2026-12-29T10:06:18Z",
     "13739e2ee24aaeeeb56d": "2026-12-29T05:43:54Z",
     "1862351a97fbd38eea7e": "2026-12-29T05:43:54Z",
@@ -3056,10 +3213,13 @@
     "5937a8f0898172522697": "2026-12-29T15:53:50Z",
     "599cfb420e665576317e": "2026-12-29T05:43:54Z",
     "5a0fa4af6fb5eba4e984": "2026-12-29T15:53:50Z",
+    "5ebfcd9e3dcfe466ac9f": "2026-12-29T16:12:19Z",
     "6002c16d1fa435c0e688": "2026-12-29T15:53:50Z",
     "662c117af939fa7506ed": "2026-12-29T10:06:18Z",
+    "6867f3f2a5a7847e12f1": "2026-12-29T16:12:19Z",
     "713b68a9d40a0f5be440": "2026-12-29T15:53:50Z",
     "75bda9382798173937fe": "2026-12-29T15:53:50Z",
+    "760cbac785e1917e7afb": "2026-12-29T16:12:19Z",
     "760e17e21535e291c5d5": "2026-12-29T05:43:54Z",
     "7ba1a9b39a6be2f0806e": "2026-12-29T10:06:18Z",
     "7c35c4b866d833b726e4": "2026-12-29T05:43:54Z",
@@ -3069,6 +3229,7 @@
     "8147043c5fd04eddc60e": "2026-12-29T15:53:50Z",
     "8342b599fc1dbeb21dfe": "2026-12-29T15:53:50Z",
     "8437aa14a8e3735ebf6b": "2026-12-29T10:06:18Z",
+    "8d3f84da0839f4255b1d": "2026-12-29T16:12:19Z",
     "90972df43703328ed248": "2026-12-29T05:43:54Z",
     "98174050deeaba1f7dbe": "2026-12-29T15:53:50Z",
     "9c0b6fde836cf7b44b7b": "2026-12-29T10:46:16Z",
@@ -3083,6 +3244,7 @@
     "a9f091048b747e504985": "2026-12-29T05:43:54Z",
     "aa6469fa2a1dc4635050": "2026-12-29T15:53:50Z",
     "abdc3dd1627cc3dde9b5": "2026-12-29T10:06:18Z",
+    "add4daa4b49c7a68e0b9": "2026-12-29T16:12:19Z",
     "af5142d83b6039096752": "2026-12-29T15:53:50Z",
     "b186e56427bae58e17d7": "2026-12-29T15:53:50Z",
     "b1ca1410cd8ea9b9d3c2": "2026-12-29T05:43:54Z",
@@ -3095,6 +3257,7 @@
     "c1bf626631b63fd5f854": "2026-12-29T05:43:54Z",
     "c239f46b42e140b42b96": "2026-12-29T15:53:50Z",
     "c368f4c3a287f7922e69": "2026-12-29T15:53:50Z",
+    "c394e6788919eb008328": "2026-12-29T16:12:19Z",
     "c57e00579f074f1711aa": "2026-12-29T15:53:50Z",
     "c62dd16eabc40ced1c6d": "2026-12-29T15:53:50Z",
     "c7473731dfa92caa6871": "2026-12-29T10:06:18Z",
@@ -3102,6 +3265,7 @@
     "d07856f0192af740b439": "2026-12-29T10:06:18Z",
     "d2ee4255a09818711a6d": "2026-12-29T05:43:54Z",
     "d48bbe9f27923e28bfd1": "2026-12-29T15:53:50Z",
+    "d4f81bfaa970b6e16aa3": "2026-12-29T16:12:19Z",
     "d9cf8c91f47ed51649ce": "2026-12-29T15:53:50Z",
     "da8a175ecc17145141f1": "2026-12-29T15:53:50Z",
     "dc4433c8005eff6572bc": "2026-12-29T15:56:28Z",
