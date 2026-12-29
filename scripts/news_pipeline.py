@@ -48,7 +48,7 @@ PUBLIC_FEEDS = (
 )
 ENTERPRISE_FEEDS = {"CIO", "Computerworld", "InformationWeek"}
 # Chris's editorial policy: explicitly excluded publisher domains (including subdomains).
-EXCLUDED_DOMAINS = {"theverge.com", "wired.com", "jacobin.com"}
+EXCLUDED_DOMAINS = {"theverge.com", "wired.com", "jacobin.com", "wsj.com"}
 # Known publisher names/homepages and corroboration signals, NOT an intake allowlist.
 TRUSTED = {
     "arstechnica.com": "Ars Technica",
@@ -57,7 +57,7 @@ TRUSTED = {
     "openai.com": "OpenAI", "deepmind.google": "Google DeepMind",
     "anthropic.com": "Anthropic", "blog.google": "Google", "reuters.com": "Reuters",
     "apnews.com": "Associated Press", "bbc.com": "BBC", "bbc.co.uk": "BBC",
-    "ft.com": "Financial Times", "wsj.com": "The Wall Street Journal",
+    "ft.com": "Financial Times",
     "bloomberg.com": "Bloomberg", "nytimes.com": "The New York Times",
     "cnbc.com": "CNBC", "theguardian.com": "The Guardian", "spectrum.ieee.org": "IEEE Spectrum",
     "theregister.com": "The Register", "bleepingcomputer.com": "BleepingComputer",
@@ -80,7 +80,7 @@ SOURCE_HOME = {
     "Anthropic": "https://www.anthropic.com/", "Google": "https://blog.google/",
     "Reuters": "https://www.reuters.com/", "Associated Press": "https://apnews.com/",
     "BBC": "https://www.bbc.com/", "Financial Times": "https://www.ft.com/",
-    "The Wall Street Journal": "https://www.wsj.com/", "Bloomberg": "https://www.bloomberg.com/",
+    "Bloomberg": "https://www.bloomberg.com/",
     "The New York Times": "https://www.nytimes.com/", "CNBC": "https://www.cnbc.com/",
     "The Guardian": "https://www.theguardian.com/", "IEEE Spectrum": "https://spectrum.ieee.org/",
     "The Register": "https://www.theregister.com/", "BleepingComputer": "https://www.bleepingcomputer.com/",

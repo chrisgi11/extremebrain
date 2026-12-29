@@ -534,6 +534,32 @@ class NewsDeskTests(unittest.TestCase):
             self.assertEqual(n.parse_feed(rss, "Google News", NOW), [])
         self.assertIn("excluded_publisher=1", log.getvalue())
 
+    def test_excluded_wsj_cannot_reappear_from_direct_google_or_cache(self):
+        self.assertNotIn("The Wall Street Journal", n.TRUSTED.values())
+        self.assertNotIn("The Wall Street Journal", n.SOURCE_HOME)
+        for url in ("https://wsj.com/article", "https://www.wsj.com/article",
+                    "https://news.wsj.com/article",
+                    "https://www.google.com/url?url=https%3A%2F%2Fwww.wsj.com%2Farticle"):
+            self.assertEqual(n.canonical_result(url), (None, "excluded_publisher"))
+        direct = story(url="https://www.wsj.com/article", source="The Wall Street Journal")
+        opaque = self.google_story("wsj", publisher_url="https://www.wsj.com/", source="The Wall Street Journal")
+        for blocked in (direct, opaque):
+            self.assertFalse(n.fresh(blocked, NOW))
+            self.assertEqual(n.curate([blocked], NOW), [])
+        self.assertEqual(n.preview_candidates([opaque], {}, NOW), [])
+        allowed = story(url="https://www.reuters.com/ai/article")
+        allowed["sources"].extend(["The Wall Street Journal", "WSJ", "wsj.com", "news.wsj.com"])
+        merged = n.merge([direct, opaque], [allowed], NOW)
+        self.assertEqual(len(merged), 1)
+        self.assertEqual(merged[0]["sources"], ["Reuters"])
+        rss = b"""<rss><channel><item><title>AI story</title>
+          <link>https://news.google.com/rss/articles/wsj</link>
+          <pubDate>Mon, 28 Dec 2026 19:00:00 GMT</pubDate>
+          <source url="https://www.wsj.com/">The Wall Street Journal</source></item></channel></rss>"""
+        with redirect_stdout(StringIO()) as log:
+            self.assertEqual(n.parse_feed(rss, "Google News", NOW), [])
+        self.assertIn("excluded_publisher=1", log.getvalue())
+
     def test_editorial_summary_requires_explicit_origin_and_permission(self):
         with TemporaryDirectory() as td:
             root = Path(td)
