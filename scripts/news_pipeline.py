@@ -41,7 +41,6 @@ PUBLIC_FEEDS = (
     ("MIT Technology Review", "https://www.technologyreview.com/topic/artificial-intelligence/feed"),
     ("MIT News", "https://news.mit.edu/rss/topic/artificial-intelligence2"),
     ("OpenAI", "https://openai.com/news/rss.xml"),
-    ("Google DeepMind", "https://deepmind.google/blog/rss.xml"),
     ("Anthropic Newsroom", "https://www.anthropic.com/news"),
     ("CIO", "https://www.cio.com/feed/"),
     ("Computerworld", "https://www.computerworld.com/index.rss"),

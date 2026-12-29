@@ -176,6 +176,12 @@ class NewsDeskTests(unittest.TestCase):
         configured = n.configured_feeds(alert)
         self.assertEqual(configured, [("Google Alerts", alert), *n.PUBLIC_FEEDS])
 
+    def test_deepmind_direct_feed_removed_but_publisher_remains_eligible(self):
+        self.assertNotIn("Google DeepMind", dict(n.configured_feeds("")))
+        url = "https://deepmind.google/blog/example/"
+        self.assertEqual(n.canonical(url), url)
+        self.assertEqual(n.publisher(url), "Google DeepMind")
+
     def test_invalid_secret_errors_never_disclose_value(self):
         for bad in ("http://news.google.com/rss/search?q=private",
                     "https://news.google.com.evil.com/rss/search?q=private",
