@@ -46,7 +46,7 @@ class NewsDeskTests(unittest.TestCase):
         self.assertEqual(len(items), 1)
         log = out.getvalue()
         for count in ("total=7", "accepted=1", "missing_or_invalid_date=1",
-                      "too_old=1", "future_date=1", "invalid_or_unapproved_url=1",
+                      "too_old=1", "future_date=1", "excluded_publisher=1",
                       "invalid_title=1", "off_topic=1"):
             self.assertIn(count, log)
         self.assertNotIn("https://", log)
@@ -54,6 +54,51 @@ class NewsDeskTests(unittest.TestCase):
         with redirect_stdout(out):
             self.assertEqual(n.parse_feed(b'<feed xmlns="http://www.w3.org/2005/Atom"/>', "Google Alerts", NOW), [])
         self.assertIn("total=0, accepted=0", out.getvalue())
+
+    def test_google_alerts_open_publisher_policy(self):
+        atom = b"""<feed xmlns="http://www.w3.org/2005/Atom">
+          <entry><title>ChatGPT sends hiker toward cliff</title><published>2026-12-28T19:00:00Z</published>
+          <link href="https://www.google.com/url?url=https%3A%2F%2Fwww.foxnews.com%2Fus%2Fhiker%3Futm_source%3Drss"/></entry>
+          <entry><title>AI research in a new field</title><published>2026-12-28T18:00:00Z</published>
+          <link href="https://www.examplepress.com/tech/report"/></entry>
+          <entry><title>Basketball results</title><published>2026-12-28T19:00:00Z</published>
+          <link href="https://www.examplepress.com/sports"/></entry>
+          <entry><title>AI commentary</title><published>2026-12-28T19:00:00Z</published>
+          <link href="https://news.theverge.com/a"/></entry>
+          <entry><title>AI product update</title><published>2026-12-28T19:00:00Z</published>
+          <link href="https://www.google.com/url?q=https%3A%2F%2Fwww.wired.com%2Fstory"/></entry>
+        </feed>"""
+        log = StringIO()
+        with redirect_stdout(log):
+            found = n.parse_feed(atom, "Google Alerts", NOW)
+        self.assertEqual([x["source"] for x in found], ["Fox News", "examplepress.com"])
+        self.assertEqual(found[0]["url"], "https://www.foxnews.com/us/hiker")
+        self.assertIn("https://www.foxnews.com/", n.render_article(found[0]))
+        self.assertIn('href="https://www.examplepress.com/"', n.render_article(found[1]))
+        self.assertIn("excluded_publisher=2", log.getvalue())
+        self.assertEqual(len(n.curate(n.merge([], found, NOW), NOW)), 2)
+        self.assertEqual(n.merge(found, [], NOW + timedelta(hours=25)), [])
+
+    def test_public_url_safety_and_unresolved_google_links(self):
+        for bad in ("https://127.0.0.1/private", "https://[::1]/", "http://localhost/",
+                    "https://a.local/", "https://router.internal/", "https://x.invalid/",
+                    "https://user:pass@www.examplepress.com/", "https://examplepress.com:8080/",
+                    "https://www.examplepress.com/a\\b", "https://bad..examplepress.com/",
+                    "https://news.google.com/rss/articles/opaque", "https://www.google.com/alerts/feeds/secret"):
+            self.assertIsNone(n.canonical(bad), bad)
+        self.assertEqual(n.canonical_result("https://news.google.com/rss/articles/opaque")[1], "unresolved_google_link")
+        self.assertEqual(n.canonical_result("https://wired.com./story")[1], "excluded_publisher")
+        self.assertEqual(n.canonical("https://www.examplepress.com/story"), "https://www.examplepress.com/story")
+
+    def test_unfamiliar_publishers_do_not_manufacture_priority(self):
+        a = story(url="https://news.examplepress.com/a", source="news.examplepress.com")
+        b = story(url="https://another.examplepress.com/b", source="another.examplepress.com")
+        a["sources"].extend(["The Verge", "WIRED", "wired.com", "theverge.com"])
+        result = n.merge([a], [b], NOW)
+        self.assertEqual(len(result), 1)
+        self.assertEqual(set(result[0]["sources"]), {a["source"], b["source"]})
+        self.assertFalse(n.urgent(result[0]))
+        self.assertEqual(n.curate(result, NOW)[0]["sources"], result[0]["sources"])
 
     def test_enterprise_feeds_filter_general_it_and_prioritize_adoption(self):
         rss = b"""<rss><channel>
@@ -107,7 +152,7 @@ class NewsDeskTests(unittest.TestCase):
         self.assertIsNone(n.canonical("javascript:alert(1)"))
         self.assertIsNone(n.canonical("https://www.reuters.com.evil.test/fake"))
         self.assertIsNone(n.canonical("https://www.google.com/alerts/feeds/secret/secret"))
-        self.assertIsNone(n.canonical("https://example.com/no"))
+        self.assertEqual(n.canonical("https://example.com/no"), "https://example.com/no")
         self.assertIn("&amp;",n.render_article(story(title="AI <script> & testing")))
         self.assertNotIn("<script>",n.render_article(story(title="AI <script> & testing")))
 

@@ -38,7 +38,9 @@ PUBLIC_FEEDS = (
     ("InformationWeek", "https://www.informationweek.com/rss.xml"),
 )
 ENTERPRISE_FEEDS = {"CIO", "Computerworld", "InformationWeek"}
-# Deliberate allowlist for Google Alerts. Direct feeds are also validated against these domains.
+# Chris's editorial policy: all public publisher domains are eligible except these two.
+EXCLUDED_DOMAINS = {"theverge.com", "wired.com"}
+# Known publisher names/homepages and corroboration signals, NOT an intake allowlist.
 TRUSTED = {
     "arstechnica.com": "Ars Technica",
     "techcrunch.com": "TechCrunch",
@@ -58,6 +60,7 @@ TRUSTED = {
     "informationweek.com": "InformationWeek", "infoworld.com": "InfoWorld",
     "networkworld.com": "Network World", "csoonline.com": "CSO",
     "axios.com": "Axios", "semianalysis.com": "SemiAnalysis", "tomshardware.com": "Tom's Hardware",
+    "foxnews.com": "Fox News", "sfchronicle.com": "San Francisco Chronicle", "techspot.com": "TechSpot",
 }
 # Publisher homepages are explicit, trusted HTTPS destinations, not arbitrary article origins.
 SOURCE_HOME = {
@@ -82,6 +85,8 @@ SOURCE_HOME = {
     "InfoWorld": "https://www.infoworld.com/", "Network World": "https://www.networkworld.com/",
     "CSO": "https://www.csoonline.com/", "Axios": "https://www.axios.com/",
     "SemiAnalysis": "https://semianalysis.com/", "Tom's Hardware": "https://www.tomshardware.com/",
+    "Fox News": "https://www.foxnews.com/", "San Francisco Chronicle": "https://www.sfchronicle.com/",
+    "TechSpot": "https://www.techspot.com/",
 }
 
 PRIMARY = {"OpenAI", "Google DeepMind", "Anthropic", "Google", "NIST", "CISA", "MIT News",
@@ -161,32 +166,88 @@ def timestamp(value):
 def iso(dt):
     return dt.astimezone(UTC).isoformat(timespec="seconds").replace("+00:00", "Z")
 
-def canonical(raw):
+def domain_matches(host, domains):
+    return any(host == domain or host.endswith("." + domain) for domain in domains)
+
+def public_host(host):
+    """Validate a DNS-shaped public link destination without fetching or resolving it."""
     try:
-        p = urlsplit(unescape(raw).strip())
+        host = host.rstrip(".").encode("idna").decode("ascii").lower()
+    except (AttributeError, UnicodeError, ValueError):
+        return None
+    labels = host.split(".")
+    if (len(host) > 253 or len(labels) < 2
+            or not re.fullmatch(r"[a-z][a-z0-9-]*", labels[-1])
+            or any(not re.fullmatch(r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?", label) for label in labels)
+            or labels[-1] in {"local", "localhost", "internal", "test", "invalid",
+                              "example", "onion", "lan", "home", "arpa"}):
+        return None
+    return host
+
+# Google search/redirect links are not publisher article destinations.
+GOOGLE_REDIRECT_HOSTS = {"google.com", "www.google.com", "news.google.com",
+                         "alerts.google.com", "feedproxy.google.com"}
+
+def canonical_result(raw):
+    try:
+        raw = unescape(raw).strip()
+        if re.search(r"[\x00-\x20\x7f\\]", raw):
+            return None, "invalid_url"
+        p = urlsplit(raw)
         if p.hostname in {"www.google.com", "google.com"} and p.path == "/url":
-            raw = dict(parse_qsl(p.query)).get("url") or dict(parse_qsl(p.query)).get("q")
-            if not raw: return None
+            if p.scheme != "https" or p.username or p.password or p.port not in {None, 443}:
+                return None, "invalid_url"
+            query = dict(parse_qsl(p.query))
+            raw = query.get("url") or query.get("q") or ""
+            if not raw or re.search(r"[\x00-\x20\x7f\\]", raw):
+                return None, "invalid_url"
             p = urlsplit(raw)
         if p.scheme not in {"http", "https"} or not p.hostname or p.username or p.password:
-            return None
-        host = p.hostname.lower()
-        # No Google redirect links, internal addresses or unapproved domains reach the site.
-        if not any(host == d or host.endswith("." + d) for d in TRUSTED):
-            return None
+            return None, "invalid_url"
+        if p.port not in {None, 80 if p.scheme == "http" else 443}:
+            return None, "invalid_url"
+        host = public_host(p.hostname)
+        if not host:
+            return None, "invalid_url"
+        if domain_matches(host, EXCLUDED_DOMAINS):
+            return None, "excluded_publisher"
+        if host in GOOGLE_REDIRECT_HOSTS:
+            return None, "unresolved_google_link"
         params = [(k, v) for k, v in parse_qsl(p.query, keep_blank_values=True)
                   if not k.lower().startswith("utm_") and k.lower() not in
                   {"fbclid", "gclid", "mc_cid", "mc_eid", "ocid", "ref", "ref_src", "srsltid"}]
-        return urlunsplit(("https", host, p.path or "/", urlencode(params), ""))
-    except (TypeError, ValueError):
-        return None
+        return urlunsplit(("https", host, p.path or "/", urlencode(params), "")), None
+    except (TypeError, ValueError, AttributeError, UnicodeError):
+        return None, "invalid_url"
+
+def canonical(raw):
+    return canonical_result(raw)[0]
 
 def publisher(url):
-    host = urlsplit(url).hostname or ""
+    host = public_host(urlsplit(url).hostname or "")
+    if not host or domain_matches(host, EXCLUDED_DOMAINS) or host in GOOGLE_REDIRECT_HOSTS:
+        return None
     for domain in sorted(TRUSTED, key=len, reverse=True):
-        if host == domain or host.endswith("." + domain):
+        if domain_matches(host, {domain}):
             return TRUSTED[domain]
-    return None
+    # For unfamiliar publishers, use the actual domain instead of trusting arbitrary
+    # source labels in RSS metadata. This keeps attribution and homepage links honest.
+    return host.removeprefix("www.")
+
+def valid_source_names(sources):
+    return {name for name in sources if isinstance(name, str) and (
+        name in SOURCE_HOME or (public_host(name) == name and publisher("https://" + name) == name)
+    )}
+
+def recognized_sources(item):
+    # Only recognized, distinct publishers count for urgent/priority corroboration.
+    return set(item["sources"]) & set(SOURCE_HOME)
+
+def source_home(item):
+    url = canonical(item["url"])
+    if not url or publisher(url) != item["source"]:
+        return None
+    return SOURCE_HOME.get(item["source"]) or "https://" + urlsplit(url).hostname + "/"
 
 def link(node):
     links = [c for c in node if local(c.tag) == "link"]
@@ -220,7 +281,8 @@ def parse_feed(raw, name, now):
     items = []
     date_count = 0
     rejected = dict(missing_or_invalid_date=0, too_old=0, future_date=0,
-                    invalid_or_unapproved_url=0, invalid_title=0, off_topic=0)
+                    invalid_url=0, excluded_publisher=0, unresolved_google_link=0,
+                    invalid_title=0, off_topic=0)
     for entry in entries:
         dt = timestamp(field(entry, *STAMP_KEYS))
         if not dt:
@@ -233,9 +295,9 @@ def parse_feed(raw, name, now):
         if dt > now + timedelta(minutes=10):
             rejected["future_date"] += 1
             continue
-        url = canonical(link(entry))
+        url, rejection = canonical_result(link(entry))
         if not url:
-            rejected["invalid_or_unapproved_url"] += 1
+            rejected[rejection] += 1
             continue
         source = publisher(url)
         title = clean(field(entry, "title"))
@@ -474,7 +536,7 @@ def duplicate(a, b):
     return x == y or (len(x & y) >= 4 and len(x & y) / len(x | y) >= 0.68)
 
 def fresh(item, now):
-    # Recheck the current source allowlist even for persisted stories: an excluded
+    # Recheck the current source exclusions even for persisted stories: an excluded
     # publisher must disappear immediately rather than aging out over 24 hours.
     url = canonical(item["url"])
     if not url or publisher(url) != item["source"]:
@@ -486,7 +548,7 @@ def publication_item(item):
     """Retain link metadata and only a bounded public-source preview, not the raw feed."""
     keys = ("id", "url", "title", "source", "sources", "published_at", "category", "date_precision")
     a = {k: item[k] for k in keys if k in item}
-    a["sources"] = sorted((set(a["sources"]) & set(SOURCE_HOME)) | {a["source"]})
+    a["sources"] = sorted(valid_source_names(a["sources"]) | {a["source"]})
     a["excerpt"] = bounded_preview(item.get("excerpt", ""))
     adoption = is_enterprise(item)
     a["enterprise_adoption"] = adoption
@@ -504,7 +566,7 @@ def merge(previous, incoming, now):
         else:
             # Keep the first article's identity, date and link; a later duplicate never
             # renews its lifetime. Independent source names are useful corroboration.
-            old["sources"] = sorted(set(old["sources"]) | (set(new["sources"]) & set(SOURCE_HOME)) | {new["source"]})
+            old["sources"] = sorted(valid_source_names(old["sources"]) | valid_source_names(new["sources"]) | {new["source"]})
             if old["url"] == new["url"]:
                 if not old["excerpt"]:
                     old["excerpt"] = bounded_preview(new.get("excerpt", ""))
@@ -520,7 +582,7 @@ def score(item, now):
     age = max(0, (now - timestamp(item["published_at"])).total_seconds() / 3600)
     # Relevance and corroboration complement recency rather than replacing it.
     return ((24 - age) * 0.8 + (5 if item["source"] in PRIMARY else 3)
-            + min(len(item["sources"]) - 1, 3) * 4
+            + min(max(len(recognized_sources(item)) - 1, 0), 3) * 4
             + (3 if TOPIC.search(item["title"]) else 0)
             + (2 if item.get("excerpt") else 0)
             + (5 if RISK.search(item["title"]) else 0)
@@ -542,7 +604,7 @@ def curate(items, now):
 
 def urgent(item):
     # Never call a keyword alone breaking news. Require two distinct trusted publishers.
-    return len(set(item["sources"])) >= 2 and bool(URGENT.search(item["title"]))
+    return len(recognized_sources(item)) >= 2 and bool(URGENT.search(item["title"]))
 
 def load_json(path, default):
     return json.loads(path.read_text()) if path.exists() else default
@@ -588,7 +650,7 @@ def render_article(item, lead=False, editorial=None):
            else "Enterprise AI" if item["category"] == CATEGORIES[2] and is_enterprise(item)
            else item["category"])
     source = esc(item["source"])
-    home = SOURCE_HOME.get(item["source"])
+    home = source_home(item)
     source_label = (f'<a class="source-link" href="{esc(home)}" target="_blank" rel="noopener noreferrer" '
                     f'aria-label="{source} homepage (opens in a new tab)">{source}</a>' if home else source)
     description = ""
