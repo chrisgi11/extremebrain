@@ -4,6 +4,34 @@
       "category": "AI & Research",
       "enterprise_adoption": false,
       "excerpt": "",
+      "id": "ec88270fcd2a7ece2830",
+      "published_at": "2026-12-29T18:51:55Z",
+      "publisher_url": "https://time.com/",
+      "source": "time.com",
+      "sources": [
+        "time.com"
+      ],
+      "title": "What Universities Must Teach Students in the AI Era",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONGNWOHZMbjZWMmRjTWNod3A1NWQ5V1d4VlpQM1V4eUpNUHZZcmVwSjAzenhULTFWb2dhOEZXb0tIZW4yU3dBaXRIS3BUMFVJa1drYUVGaF9xWWxRRlEwVHZidmpjTWN2VGY0S0VabUhqdmlSUTNkeFhtN0QzcV9fYnpQSmxpc0Y1aXBoZEU2SkNJQQ"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "1ef76eb1ee12b63d7e9a",
+      "published_at": "2026-12-29T18:41:45Z",
+      "publisher_url": "https://www.forbes.com/",
+      "source": "forbes.com",
+      "sources": [
+        "forbes.com"
+      ],
+      "title": "AI Agent Payments Hit 68 Million In Crypto, Worth Pennies",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVWp3UWZCSUxwM1NCdnZVbXlaM1Z2VE5ZTVV0WHlSZ2RqVklrckpUWVRXVzlSWndWanJhUENfZEN6VGxWeTI1YzdWaUVnclE2Q3RCbjl2c2ZiLXlWWExjWmZ4MUxiXzVoaHlJRDVTVWh4eXBIQnFXeXZGS1U2ZmdkZVVOQXpLM0lULThTaVNvU1BmaVVOckQ1bUcwb2MtWVBDblBYRnRzYk5va19IOVhSX3RRMA"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
       "id": "5217be893f4ee74949e8",
       "published_at": "2026-12-29T18:30:59Z",
       "publisher_url": "https://www.cnbc.com/",
@@ -37,7 +65,9 @@
       "publisher_url": "https://www.wsj.com/",
       "source": "The Wall Street Journal",
       "sources": [
-        "The Wall Street Journal"
+        "The Wall Street Journal",
+        "cbsnews.com",
+        "journalrecord.com"
       ],
       "title": "Google Says Hackers Stole Code From Two Gemini Models",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRk5QNEtrNDJ1cEdWUmhIcnpLTHpQMjR5N0F0bjhZcjl2ampwZnFkZkpmSC1Gc3BxNkM0dEdyazhuY1BOczVUY3ZwUzVQbHlzUUloWk01R0c4cXlFQXhEeHRzcXZGakFnU3RISG1EMF81Q3BuemFfSVl6aFo0VWJGOGowSEpsODk5eU9KRjVEZXQ1cXg3"
@@ -65,6 +95,7 @@
       "publisher_url": "https://nypost.com/",
       "source": "nypost.com",
       "sources": [
+        "Reuters",
         "nypost.com"
       ],
       "title": "Google says hacker stole code of two widely available Gemini AI models in data breach",
@@ -121,6 +152,7 @@
       "publisher_url": "https://www.fool.com/",
       "source": "fool.com",
       "sources": [
+        "finance.yahoo.com",
         "fool.com"
       ],
       "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027",
@@ -334,7 +366,8 @@
       "publisher_url": "https://www.reuters.com/",
       "source": "Reuters",
       "sources": [
-        "Reuters"
+        "Reuters",
+        "ca.finance.yahoo.com"
       ],
       "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM"
@@ -380,6 +413,20 @@
       ],
       "title": "AI Is an Object Lesson in Capitalist Domination",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ETFk2ZDI4ZlBkc0VDYUxqQVNYeHg5UHRfMUVfSWRmam1LU1hLWXR2UTQyckZTMGl5M0tpamtlTk0wZWQ1VlpHV2ItZFNVSDBEX1Y1VG81bmhiTXBlblBSWWZLRGdmdFJVWW5pUlpnSVNmNVlYMGdXNA"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "c9f623eb6222c0c3f4b3",
+      "published_at": "2026-12-29T17:06:07Z",
+      "publisher_url": "https://www.france24.com/",
+      "source": "france24.com",
+      "sources": [
+        "france24.com"
+      ],
+      "title": "Musk, Zuckerberg, Altman to face US Congress AI hearing",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdG5MeFRjX1IyVmNoaXEyenRabGY3SzhJYjVjSEVMRUt6TnZ0TmVKV25XbDZNaDlpTzJmRE05S0tnZlp3dDcwYkVtUG56TU1abFFGcjd5ampqZXpnRWlPVXVlNXc4SnNCeVFiNlJteG8waTc3b0RGWk1NR3pzYzlpSlhlbWRaQndEZDEwd1haNUhIcURPOXNxUndNUU56UjY0QTRpcA"
     },
     {
       "category": "AI & Research",
@@ -593,7 +640,7 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN01NTVlFQWp2WGdYV1MtZ0FFWGRMV2lRVTMxTjB5b1ctS0hjaFlLbnFoLVFsbVpxdjRDaWZDX3FMS0pUUTJRUGdMdDU2ZERocmY0NUVzVG10cXkxSzl6X3hVbzVHUDM3d0ZnRWQxaDhGN1h5V2hpc25HdzdxZ1pWZ09VM0k1TWtTeTJnWHFXRXZfWk5nOG56VGIzeTBoYVNvcHRwUm1ZbDFsX3VU"
     },
     {
-      "category": "Technology & Industry",
+      "category": "Security & Policy",
       "enterprise_adoption": true,
       "excerpt": "Nightmare bots screw up basic security questions, rarely admit what they are and never get tired of waiting.",
       "id": "161a9634967ce1297301",
@@ -3948,34 +3995,6 @@
       ],
       "title": "AI’s Impact on Jobs Is Becoming Clearer",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaHB5eHJScjRfOHlXalNUcHRuenozZ2tKOWpCS0R2VEtldmxoQ1Fnd3VGUlBaVEc5UjN0UUFyamZBTU9kLVBGVnZYcGc1cW8xYnh1bU1ZNWo0cHpObG1fbmJtU2pUY0tpVWEyeHhUT3JNeU5WMjRQOXBoVU5FQkNMaQ"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "They could even see if your laptop was plugged in. The post Claude Desktop Caught Gathering Information About Users’ Computers appeared first…",
-      "id": "262c3a385152006cbf98",
-      "published_at": "2026-12-28T18:59:55Z",
-      "publisher_url": "https://futurism.com/",
-      "source": "futurism.com",
-      "sources": [
-        "futurism.com"
-      ],
-      "title": "Claude Desktop Caught Gathering Information About Users’ Computers",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWGtaaTB0LUNObUVRRk5xTnFWT0lkUDU0b0J2c05qelRLcmpjSlN2N25vZFIwYlZEMjZlTldOczRDeFh2Y0piU3pTdVVRNEplR1dkLXAyUlZmLUppV3B2c0s1WnV4X1c1VGFjLTFyRlZXTFZSLUUtZ2hHNl95UE50bUNHcTFMS2g3T25uVjdWbWR1ZEVZYmFxRzZWMk16Q1czaVp3M1pRWWxBQQ"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "Claude Desktop could count keystrokes and check whether your antivirus was running. Anthropic says it switched off the “experiment.\"",
-      "id": "8ffd6cbc8e00dc5c19ee",
-      "published_at": "2026-12-28T18:56:30Z",
-      "publisher_url": "https://decrypt.co/",
-      "source": "decrypt.co",
-      "sources": [
-        "decrypt.co"
-      ],
-      "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmJSR2pab0tiNm5hNUU2ZUNCRTRhRHJNc1dOdXFNVU11TVJFU0NGNFZ1WGJOQlZmb1ljWXdkNk1qTHg5cjRkZkU2QXRTS1Q3M0NOUVVMMEt1bWZBSXRHYTNsTUhqeDQ2Y0N4NWl5eloyTkNZaWR0Z2N0bjNEYXdYZWhRVQ"
     }
   ],
   "preview_attempts": {
