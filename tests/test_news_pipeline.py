@@ -1,4 +1,6 @@
 import sys
+import json
+import subprocess
 from contextlib import redirect_stdout
 from io import StringIO
 import unittest
@@ -18,6 +20,92 @@ def story(title="AI agents hit critical vulnerability", url="https://www.reuters
                 excerpt="A published feed excerpt describing a confirmed issue.", published_at=n.iso(at), category=n.category(title, ""))
 
 class NewsDeskTests(unittest.TestCase):
+    def google_story(self, key="one", **kwargs):
+        item = story(title="Company deploys AI agents", url=f"https://news.google.com/rss/articles/{key}")
+        item.update(excerpt="", publisher_url="https://www.reuters.com/")
+        item.update(kwargs)
+        return item
+
+    def test_preview_enrichment_keeps_fresh_story_order_and_updates_state(self):
+        direct = story(url="https://reuters.com/direct")
+        google = self.google_story()
+        missing = self.google_story("two")
+        ranked = [google.copy(), direct.copy(), missing.copy()]
+        merged = [article.copy() for article in ranked]
+        attempts = {}
+        teaser = " ".join(["preview"] * 36)
+        lines = [json.dumps({"id": google["id"], "method": "rss", "excerpt": teaser}),
+                 json.dumps({"id": direct["id"], "method": "rss", "excerpt": "Do not replace an existing publisher preview."}),
+                 json.dumps({"id": missing["id"], "method": "unknown", "excerpt": "Do not accept unrecognized enrichment methods."}),
+                 "malformed json"]
+        result = subprocess.CompletedProcess([], 0, "\n".join(lines).encode(), b"")
+        out = StringIO()
+        with patch.object(n.subprocess, "run", return_value=result) as run, redirect_stdout(out):
+            n.enrich_previews(ranked, merged, attempts, NOW)
+        self.assertEqual([a["id"] for a in ranked], [google["id"], direct["id"], missing["id"]])
+        self.assertEqual(len(ranked[0]["excerpt"].split()), 22)
+        self.assertEqual(merged[0]["excerpt"], ranked[0]["excerpt"])
+        self.assertEqual(ranked[1], direct)
+        self.assertEqual(ranked[2], missing)
+        self.assertEqual(n.trim_preview_attempts(attempts, merged), {missing["id"]: n.iso(NOW)})
+        self.assertIn("attempted=2, restored=1, rss=1, sitemap=0", out.getvalue())
+        self.assertNotIn(teaser, out.getvalue())
+        self.assertEqual(run.call_args.kwargs["timeout"], n.PREVIEW_LOOKUP_TIMEOUT)
+        self.assertNotIn("GOOGLE_ALERTS_FEED", run.call_args.kwargs["env"])
+        self.assertNotIn("GITHUB_TOKEN", run.call_args.kwargs["env"])
+
+    def test_preview_timeout_preserves_completed_results_and_missing_stories(self):
+        a, b = self.google_story(), self.google_story("two")
+        ranked, merged = [a.copy(), b.copy()], [a.copy(), b.copy()]
+        preview = "A verified public publisher description about the current AI rollout."
+        partial = (json.dumps({"id": a["id"], "method": "sitemap", "excerpt": preview}) + '\n{"id":').encode()
+        error = subprocess.TimeoutExpired("preview worker", n.PREVIEW_LOOKUP_TIMEOUT, output=partial)
+        attempts = {}
+        with patch.object(n.subprocess, "run", side_effect=error):
+            n.enrich_previews(ranked, merged, attempts, NOW)
+        self.assertEqual(ranked[0]["excerpt"], preview)
+        self.assertEqual(ranked[1]["excerpt"], "")
+        self.assertEqual(len(merged), 2)
+        self.assertEqual(attempts[b["id"]], n.iso(NOW))
+
+    def test_preview_lookup_backoff_and_exclusions(self):
+        fresh, retry = self.google_story(), self.google_story("two")
+        blocked = self.google_story("blocked", publisher_url="https://www.wired.com/", source="WIRED")
+        stale = self.google_story("old", published_at=n.iso(NOW-timedelta(hours=24)))
+        already = self.google_story("has-preview", excerpt="Existing public publisher source preview.")
+        attempts = {fresh["id"]: n.iso(NOW-timedelta(minutes=15)), retry["id"]: n.iso(NOW-timedelta(hours=4))}
+        self.assertEqual(n.preview_candidates([fresh, retry, blocked, stale, already, story()], attempts, NOW), [retry])
+        self.assertEqual(n.trim_preview_attempts({fresh["id"]: "invalid", "gone": n.iso(NOW)}, [fresh]), {})
+
+    def test_missing_preview_worker_never_raises_or_drops_story(self):
+        google = self.google_story()
+        ranked, merged, attempts = [google.copy()], [google.copy()], {}
+        with patch.object(n.subprocess, "run", side_effect=OSError("unavailable")):
+            n.enrich_previews(ranked, merged, attempts, NOW)
+        self.assertEqual(ranked, [google])
+        self.assertEqual(merged, [google])
+        self.assertEqual(attempts, {google["id"]: n.iso(NOW)})
+
+    def test_preview_worker_runs_only_when_publication_is_due(self):
+        article = self.google_story(published_at=n.iso(datetime.now(timezone.utc)-timedelta(minutes=5)))
+        with TemporaryDirectory() as td:
+            root = Path(td)
+            state = root / "news/state.json"
+            snapshot = root / "news/published.json"
+            def fake_fetch(spec, now):
+                return spec[0], [article] if spec[0] == "Google News" else [], None
+            with patch.object(n, "ROOT", root), patch.object(n, "STATE", state), patch.object(n, "SNAPSHOT", snapshot), patch.object(n, "fetch", side_effect=fake_fetch), patch.object(n, "enrich_previews") as enrich, patch.object(n, "render") as render, patch.dict(n.os.environ, {"GOOGLE_ALERTS_FEED": n.GOOGLE_NEWS_FEED}, clear=True), redirect_stdout(StringIO()):
+                with patch.object(sys, "argv", ["news_pipeline.py", "--mode", "collect"]):
+                    n.main()
+                enrich.assert_not_called()
+                render.assert_not_called()
+                with patch.object(sys, "argv", ["news_pipeline.py", "--mode", "force"]):
+                    n.main()
+                enrich.assert_called_once()
+                render.assert_called_once()
+                self.assertEqual(len(n.load_json(root / "news/next-published.json", {})["items"]), 1)
+
+
     def test_secret_can_override_google_news_search_without_duplicate_feed(self):
         new_url = "https://news.google.com/rss/search?q=enterprise%20AI&hl=en-US&gl=US&ceid=US%3Aen"
         configured = n.configured_feeds(new_url)

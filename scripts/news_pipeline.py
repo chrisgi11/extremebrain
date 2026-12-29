@@ -12,6 +12,8 @@ import os
 from pathlib import Path
 import re
 import shutil
+import subprocess
+import sys
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit, urljoin
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
@@ -130,6 +132,9 @@ def clean(s):
     return re.sub(r"\s+", " ", unescape(" ".join(p.parts))).strip()
 
 PREVIEW_WORD_LIMIT = 22
+PREVIEW_LOOKUP_TIMEOUT = 60
+PREVIEW_LOOKUP_LIMIT = 80
+PREVIEW_RETRY_INTERVAL = timedelta(hours=4)
 
 def bounded_preview(text):
     """Retain at most the original 22-word teaser; never save the full description."""
@@ -798,6 +803,78 @@ def configured_feeds(secret):
         raise ValueError(error) from None
     raise ValueError(error)
 
+def trim_preview_attempts(previous, items):
+    """Keep retry bookkeeping only for current stories still missing previews."""
+    if not isinstance(previous, dict):
+        return {}
+    missing = {item["id"] for item in items if not item.get("excerpt")}
+    return {key: at for key, at in previous.items()
+            if key in missing and isinstance(at, str) and timestamp(at) is not None}
+
+def preview_candidates(ranked, attempts, now):
+    candidates = []
+    for item in ranked:
+        if (item.get("excerpt") or not item.get("publisher_url")
+                or google_news_article(item["url"]) != item["url"] or not fresh(item, now)):
+            continue
+        last = timestamp(attempts.get(item["id"], ""))
+        if last is not None and now - PREVIEW_RETRY_INTERVAL < last <= now:
+            continue
+        candidates.append(item)
+    return candidates[:PREVIEW_LOOKUP_LIMIT]
+
+def enrich_previews(ranked, merged, attempts, now):
+    """Best-effort enrichment; the subprocess has a hard wall-clock budget.
+
+    Capture per-publisher completed results even after timeout, never print their text,
+    and record attempted IDs to avoid repeated requests during collection runs.
+    """
+    candidates = preview_candidates(ranked, attempts, now)
+    if not candidates:
+        return
+    requested = {item["id"]: item for item in candidates}
+    for item_id in requested:
+        attempts[item_id] = iso(now)
+    # Only public headline/link metadata is sent. The worker does not inherit the
+    # workflow's secrets, tokens, proxy settings or other environment variables.
+    payload = [{k: item[k] for k in ("id", "url", "title", "source", "published_at", "publisher_url")}
+               for item in candidates]
+    try:
+        result = subprocess.run([sys.executable, str(ROOT / "scripts" / "preview_enrichment.py")],
+                                input=json.dumps(payload).encode(), stdout=subprocess.PIPE,
+                                stderr=subprocess.PIPE, env={"PATH": os.defpath, "PYTHONUTF8": "1"},
+                                cwd=ROOT, timeout=PREVIEW_LOOKUP_TIMEOUT, check=False)
+        output = result.stdout
+        if result.returncode != 0:
+            print("::warning::Preview worker exited early; using completed results only.")
+    except subprocess.TimeoutExpired as exc:
+        output = exc.stdout or b""
+        print("::warning::Preview lookup time budget exhausted; using completed results only.")
+    except Exception as exc:
+        print(f"::warning::Preview lookup unavailable ({type(exc).__name__}); continuing publication.")
+        return
+    counts = {"rss": 0, "sitemap": 0}
+    merged_by_id = {item["id"]: item for item in merged}
+    for line in output.splitlines():
+        try:
+            record = json.loads(line)
+            if not isinstance(record, dict) or record.get("method") not in counts:
+                continue
+            item = requested.get(record.get("id"))
+            if item is None or item.get("excerpt") or not isinstance(record.get("excerpt"), str):
+                continue
+            text = bounded_preview(clean(record["excerpt"]))
+            if not text:
+                continue
+            item["excerpt"] = text
+            if item["id"] in merged_by_id:
+                merged_by_id[item["id"]]["excerpt"] = text
+            counts[record["method"]] += 1
+        except (ValueError, TypeError, AttributeError):
+            continue
+    print(f"Preview enrichment: attempted={len(requested)}, restored={sum(counts.values())}, "
+          f"rss={counts['rss']}, sitemap={counts['sitemap']}")
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", choices=("collect", "curate", "publish", "force"), default="publish")
@@ -826,15 +903,23 @@ def main():
     prior = load_json(STATE, {"items": []})
     former = load_json(SNAPSHOT, {"items": [], "deployed": False})
     merged = merge(prior["items"], incoming, now)
-    save_json(STATE, {"items": merged})
     ranked = curate(merged, now)
     old_items = former.get("items", [])
     old_ids = {a["id"] for a in old_items}
     expired = any(not fresh(a, now) for a in old_items)
     priority = any(urgent(a) and a["id"] not in old_ids for a in ranked)
-    different = ranked != old_items
     initial = not former.get("deployed", False)
     due = args.mode in {"publish", "force"} or expired or priority
+    attempts = trim_preview_attempts(prior.get("preview_attempts", {}), merged)
+    if secret and due and ranked:
+        # Enrich already-selected stories; never hold articles or alter this edition's
+        # selection because an optional preview could not be recovered.
+        try:
+            enrich_previews(ranked, merged, attempts, now)
+        except Exception as exc:
+            print(f"::warning::Optional preview enrichment failed ({type(exc).__name__}); continuing publication.")
+    save_json(STATE, {"items": merged, "preview_attempts": trim_preview_attempts(attempts, merged)})
+    different = ranked != old_items
     if not secret:
         outputs(False, "RSS feed secret not configured; collection-only setup mode")
         return
