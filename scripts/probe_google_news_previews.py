@@ -3,6 +3,8 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
 from html.parser import HTMLParser
+from io import BytesIO
+import gzip
 from http.client import HTTPSConnection
 from ipaddress import ip_address
 import json
@@ -286,6 +288,82 @@ def rss_preview(item, entries, expected):
                 return result
     return ""
 
+def sitemap_document(raw, expected):
+    """Only publisher-advertised, same-origin news sitemap records are candidates."""
+    if raw.startswith(b"\x1f\x8b"):
+        with gzip.GzipFile(fileobj=BytesIO(raw)) as f:
+            raw = f.read(FEED_LIMIT + 1)
+    if len(raw) > FEED_LIMIT or b"<!DOCTYPE" in raw.upper() or b"<!ENTITY" in raw.upper():
+        return [], []
+    root = ET.fromstring(raw)
+    links, indexes = [], []
+    kind = n.local(root.tag).lower()
+    if kind == "sitemapindex":
+        for e in root:
+            url = n.field(e, "loc")
+            if n.local(e.tag) == "sitemap" and allowed(url, expected):
+                indexes.append((url, n.timestamp(n.field(e, "lastmod"))))
+    elif kind == "urlset":
+        for e in root:
+            url = n.field(e, "loc")
+            info = next((c for c in e if local_news(c.tag)), None)
+            if info is None or not allowed(url, expected):
+                continue
+            title = n.clean(n.field(info, "title"))
+            date = n.timestamp(n.field(info, "publication_date"))
+            if title and date:
+                links.append((title, url, date))
+    return links, indexes
+
+def local_news(tag):
+    return tag.startswith("{http://www.google.com/schemas/sitemap-news/0.9}") and n.local(tag) == "news"
+
+def sitemap_priority(url):
+    path = urlsplit(url).path.casefold()
+    return 0 if re.search(r"(?:news|article)[_./-]", path) else 1
+
+def collect_news_sitemaps(origin, expected):
+    rules = robot_rules(urlsplit(origin).hostname)
+    if rules in (True, False):
+        return []
+    seeds = [url for url in (rules.site_maps() or []) if allowed(url, expected)]
+    queue = sorted(dict.fromkeys(seeds), key=sitemap_priority)
+    visited = set()
+    records = []
+    # At most four advertised sitemap documents per publisher; no guessed endpoints.
+    while queue and len(visited) < 4:
+        url = queue.pop(0)
+        if url in visited:
+            continue
+        visited.add(url)
+        try:
+            status, raw, _ = same_origin_read(url, expected, FEED_LIMIT, obey_robots=True)
+            if status != 200:
+                continue
+            links, nested = sitemap_document(raw, expected)
+            records.extend(links)
+            # General site indexes may be enormous; follow explicitly news/article
+            # child indexes only, preferring their latest dated entries.
+            nested = [(u, dt) for u, dt in nested if sitemap_priority(u) == 0 and u not in visited]
+            nested.sort(key=lambda row: row[1].timestamp() if row[1] else 0, reverse=True)
+            queue = list(dict.fromkeys([u for u, _ in nested[:3]] + queue))
+        except Exception:
+            pass
+    return records
+
+def sitemap_preview(item, records, expected):
+    dt = n.timestamp(item["published_at"])
+    candidates = [(abs((dt - published).total_seconds()), url)
+                  for title, url, published in records
+                  if titles_match(item["title"], title) and allowed(url, expected)
+                  and abs((dt - published).total_seconds()) <= 86400]
+    for _, url in sorted(candidates)[:1]:
+        try:
+            return article_preview(item, url, expected)
+        except Exception:
+            pass
+    return ""
+
 def test_publisher(items):
     origin = items[0]["publisher_url"]
     expected = urlsplit(origin).hostname
@@ -302,9 +380,17 @@ def test_publisher(items):
         else:
             unmatched.append((item, bool(url)))
     entries = collect_publisher_feeds(origin, expected) if unmatched else []
+    pending = []
     for item, resolved in unmatched:
         text = rss_preview(item, entries, expected)
-        results.append(("rss" if text else "resolved_no_preview" if resolved else "unresolved_no_preview", item, text))
+        if text:
+            results.append(("rss", item, text))
+        else:
+            pending.append((item, resolved))
+    records = collect_news_sitemaps(origin, expected) if pending else []
+    for item, resolved in pending:
+        text = sitemap_preview(item, records, expected)
+        results.append(("sitemap" if text else "resolved_no_preview" if resolved else "unresolved_no_preview", item, text))
     return results
 
 def main():
@@ -321,7 +407,7 @@ def main():
     matched = [r for r in results if r[2]]
     print("PREVIEW_PROBE_RESULTS " + json.dumps({
         "articles": len(results), "publishers": len(groups), "metadata": counts["metadata"],
-        "rss": counts["rss"], "resolved_no_preview": counts["resolved_no_preview"],
+        "rss": counts["rss"], "sitemap": counts["sitemap"], "resolved_no_preview": counts["resolved_no_preview"],
         "unresolved_no_preview": counts["unresolved_no_preview"],
         "preview_total": len(matched), "preview_publishers": len({x[1]["source"] for x in matched}),
         "max_preview_words": max((len(x[2].split()) for x in matched), default=0),

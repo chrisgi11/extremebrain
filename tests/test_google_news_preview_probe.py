@@ -53,6 +53,26 @@ class ProbeTests(unittest.TestCase):
         self.assertEqual(md.title, "Article Title")
         self.assertNotIn("description", md.fields)
 
+    def test_news_sitemap_matches_title_date_and_origin(self):
+        source = '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"><url><loc>https://examplepress.com/story</loc><news:news><news:publication_date>2026-12-28T19:00:00Z</news:publication_date><news:title>' + ITEM["title"] + '</news:title></news:news></url><url><loc>https://wired.com/story</loc><news:news><news:publication_date>2026-12-28T19:00:00Z</news:publication_date><news:title>' + ITEM["title"] + '</news:title></news:news></url></urlset>'
+        records, indexes = p.sitemap_document(source.encode(), "examplepress.com")
+        self.assertEqual(len(records), 1)
+        self.assertEqual(indexes, [])
+        with patch.object(p, "article_preview", return_value=PREVIEW) as fetch:
+            self.assertEqual(p.sitemap_preview(ITEM, records, "examplepress.com"), PREVIEW)
+            fetch.assert_called_once_with(ITEM, "https://examplepress.com/story", "examplepress.com")
+        with patch.object(p, "article_preview") as fetch:
+            self.assertEqual(p.sitemap_preview({**ITEM, "title": "Unrelated title"}, records, "examplepress.com"), "")
+            fetch.assert_not_called()
+
+    def test_sitemap_index_uses_only_same_origin_and_news_paths(self):
+        source = b'<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><sitemap><loc>https://examplepress.com/news-sitemap.xml</loc></sitemap><sitemap><loc>https://otherpress.com/news-sitemap.xml</loc></sitemap></sitemapindex>'
+        records, indexes = p.sitemap_document(source, "examplepress.com")
+        self.assertEqual(records, [])
+        self.assertEqual(indexes, [("https://examplepress.com/news-sitemap.xml", None)])
+        self.assertEqual(p.sitemap_priority(indexes[0][0]), 0)
+        self.assertEqual(p.sitemap_document(b'<!DOCTYPE x><urlset/>', "examplepress.com"), ([], []))
+
     def test_redirect_cannot_bypass_robots(self):
         with patch.object(p, "can_fetch", side_effect=[True, False]), patch.object(p, "read_once", return_value=(302, "/blocked", b"")) as fetch:
             status, _, _ = p.same_origin_read("https://examplepress.com/", "examplepress.com", 100, obey_robots=True)
