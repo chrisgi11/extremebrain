@@ -6,6 +6,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
+from urllib.parse import parse_qs, urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import news_pipeline as n
@@ -17,6 +18,74 @@ def story(title="AI agents hit critical vulnerability", url="https://www.reuters
                 excerpt="A published feed excerpt describing a confirmed issue.", published_at=n.iso(at), category=n.category(title, ""))
 
 class NewsDeskTests(unittest.TestCase):
+    def test_google_news_feed_configuration(self):
+        query = parse_qs(urlsplit(dict(n.PUBLIC_FEEDS)["Google News"]).query)
+        self.assertEqual(query["q"], ['AI OR "artificial intelligence" OR "rogue agent" OR "enterprise AI" OR "corporate AI" OR ChatGPT OR Claude OR Gemini'])
+        self.assertEqual(query["hl"], ["en-US"])
+        self.assertEqual(query["gl"], ["US"])
+        self.assertEqual(query["ceid"], ["US:en"])
+
+    def test_google_news_rss_links_and_publisher_metadata(self):
+        rss = b'''<rss><channel>
+          <item><title>Company adopts AI agents - Reuters</title><link>https://news.google.com/rss/articles/CBMiABC_123?oc=5</link>
+          <pubDate>Mon, 28 Dec 2026 19:00:00 GMT</pubDate><source url="https://www.reuters.com">Reuters</source>
+          <description>&lt;a&gt;Company adopts AI agents&lt;/a&gt; &lt;font&gt;Reuters&lt;/font&gt;</description></item>
+          <item><title>Gemini update - Example Press</title><link>https://news.google.com/rss/articles/CBMiDEF</link>
+          <pubDate>Mon, 28 Dec 2026 19:00:00 GMT</pubDate><source url="https://news.examplepress.com/">Example Press</source></item>
+          <item><title>Claude product news</title><link>https://news.examplepress.com/claude</link>
+          <pubDate>Mon, 28 Dec 2026 19:00:00 GMT</pubDate><source url="https://news.examplepress.com/">Example Press</source></item>
+        </channel></rss>'''
+        items = n.parse_feed(rss, "Google News", NOW)
+        self.assertEqual(len(items), 3)
+        self.assertEqual(items[0]["title"], "Company adopts AI agents")
+        self.assertEqual(items[0]["source"], "Reuters")
+        self.assertEqual(items[0]["publisher_url"], "https://www.reuters.com/")
+        self.assertEqual(items[0]["url"], "https://news.google.com/rss/articles/CBMiABC_123")
+        self.assertEqual(items[0]["excerpt"], "")
+        self.assertEqual(items[1]["source"], "news.examplepress.com")
+        self.assertEqual(items[2]["url"], "https://news.examplepress.com/claude")
+        self.assertNotIn("publisher_url", items[2])
+        ranked = n.curate(n.merge([], items, NOW), NOW)
+        self.assertEqual(len(ranked), 3)
+        for item in ranked:
+            self.assertTrue(n.fresh(item, NOW))
+            self.assertIn('href="' + n.source_home(item) + '"', n.render_article(item))
+            self.assertEqual(n.render_article(item).count('href="' + item["url"] + '"'), 2)
+        self.assertEqual(n.merge(items, [], NOW + timedelta(hours=24)), [])
+        # Only the explicit Google News feed gets this exception.
+        self.assertEqual(len(n.parse_feed(rss, "Google Alerts", NOW)), 1)
+        duplicate = story(title=items[0]["title"], url="https://www.reuters.com/ai/agents")
+        self.assertEqual(len(n.merge(items, [duplicate], NOW)), 3)
+
+    def test_google_news_rejects_excluded_missing_and_unsafe_sources(self):
+        entries = [
+            ('https://news.google.com/rss/articles/one', '<source url="https://news.wired.com">WIRED</source>'),
+            ('https://news.google.com/rss/articles/two', '<source url="https://www.theverge.com">The Verge</source>'),
+            ('https://news.google.com/rss/articles/three', ''),
+            ('https://news.google.com/rss/articles/four', '<source url="http://127.0.0.1/">Private</source>'),
+            ('https://news.google.com/rss/articles/five', '<source url="https://news.google.com/">Google News</source>'),
+            ('https://news.google.com/redirect', '<source url="https://reuters.com">Reuters</source>'),
+            ('https://news.google.com/rss/articles/six/extra', '<source url="https://reuters.com">Reuters</source>'),
+            ('https://news.google.com/rss/articles/seven', '<source url="https://www.google.com/url?q=https%3A%2F%2Freuters.com">Reuters</source>'),
+            ('https://www.wired.com/article', '<source url="https://reuters.com">Reuters</source>'),
+        ]
+        rss = '<rss><channel>' + ''.join(f'<item><title>AI story</title><link>{url}</link><pubDate>Mon, 28 Dec 2026 19:00:00 GMT</pubDate>{source}</item>' for url, source in entries) + '</channel></rss>'
+        log = StringIO()
+        with redirect_stdout(log):
+            self.assertEqual(n.parse_feed(rss.encode(), "Google News", NOW), [])
+        self.assertIn("excluded_publisher=3", log.getvalue())
+        self.assertIn("accepted=0", log.getvalue())
+        article = story(url="https://news.google.com/rss/articles/one")
+        self.assertFalse(n.fresh(article, NOW))
+        for origin in ("https://theverge.com/", "https://sub.wired.com/", "https://news.google.com/", "https://www.reuters.com/path"):
+            article["publisher_url"] = origin
+            self.assertFalse(n.fresh(article, NOW))
+        article["publisher_url"] = "https://www.reuters.com/"
+        self.assertTrue(n.fresh(article, NOW))
+        article["source"] = "Fox News"
+        self.assertFalse(n.fresh(article, NOW))
+        self.assertEqual(n.merge([article], [], NOW), [])
+
     def test_alert_atom_and_tracking_removed(self):
         atom = b'''<feed xmlns="http://www.w3.org/2005/Atom"><entry>
         <title>AI agents and new safeguards</title><published>2026-12-28T19:00:00Z</published>

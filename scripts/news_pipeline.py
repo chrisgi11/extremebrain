@@ -25,7 +25,14 @@ UTC = timezone.utc
 CENTRAL = ZoneInfo("America/Chicago")
 WINDOW = timedelta(hours=24)
 MAX_BYTES = 3_000_000
+GOOGLE_NEWS_NAME = "Google News"
+GOOGLE_NEWS_FEED = (
+    "https://news.google.com/rss/search?q=AI%20OR%20%22artificial%20intelligence%22"
+    "%20OR%20%22rogue%20agent%22%20OR%20%22enterprise%20AI%22%20OR%20%22corporate%20AI%22"
+    "%20OR%20ChatGPT%20OR%20Claude%20OR%20Gemini&hl=en-US&gl=US&ceid=US%3Aen"
+)
 PUBLIC_FEEDS = (
+    (GOOGLE_NEWS_NAME, GOOGLE_NEWS_FEED),
     ("Ars Technica", "https://arstechnica.com/ai/feed/"),
     ("TechCrunch", "https://techcrunch.com/category/artificial-intelligence/feed/"),
     ("MIT Technology Review", "https://www.technologyreview.com/topic/artificial-intelligence/feed"),
@@ -223,6 +230,30 @@ def canonical_result(raw):
 def canonical(raw):
     return canonical_result(raw)[0]
 
+def google_news_article(raw):
+    """Accept only opaque article identifiers on Google's News HTTPS origin."""
+    try:
+        if re.search(r"[\x00-\x20\x7f\\]", raw):
+            return None
+        p = urlsplit(raw)
+        if (p.scheme != "https" or p.hostname != "news.google.com"
+                or p.username is not None or p.password is not None or p.port not in (None, 443)
+                or not re.fullmatch(r"/(?:rss/articles|articles|read)/[A-Za-z0-9_-]{1,2048}", p.path)):
+            return None
+        return urlunsplit(("https", "news.google.com", p.path, "", ""))
+    except (TypeError, ValueError, AttributeError):
+        return None
+
+def google_news_publisher(raw):
+    """Validate Google's RSS source URL and retain only the publisher origin."""
+    url, rejection = canonical_result(raw)
+    if not url:
+        return None, rejection
+    host = urlsplit(url).hostname
+    if public_host(urlsplit(raw).hostname) != host:
+        return None, "invalid_url"
+    return f"https://{host}/", None
+
 def publisher(url):
     host = public_host(urlsplit(url).hostname or "")
     if not host or domain_matches(host, EXCLUDED_DOMAINS) or host in GOOGLE_REDIRECT_HOSTS:
@@ -243,8 +274,18 @@ def recognized_sources(item):
     # Only recognized, distinct publishers count for urgent/priority corroboration.
     return set(item["sources"]) & set(SOURCE_HOME)
 
-def source_home(item):
+def item_publisher_url(item):
+    """Keep the regular direct-URL policy; a Google News link requires its recorded source origin."""
     url = canonical(item["url"])
+    if url:
+        return url
+    if google_news_article(item["url"]) != item["url"]:
+        return None
+    origin, _ = google_news_publisher(item.get("publisher_url", ""))
+    return origin if origin == item.get("publisher_url") else None
+
+def source_home(item):
+    url = item_publisher_url(item)
     if not url or publisher(url) != item["source"]:
         return None
     return SOURCE_HOME.get(item["source"]) or "https://" + urlsplit(url).hostname + "/"
@@ -296,15 +337,34 @@ def parse_feed(raw, name, now):
             rejected["future_date"] += 1
             continue
         url, rejection = canonical_result(link(entry))
+        source_label = ""
+        publisher_url = None
+        if name == GOOGLE_NEWS_NAME:
+            metadata = next((c for c in entry if local(c.tag) == "source"), None)
+            if metadata is not None:
+                source_label = clean("".join(metadata.itertext()))
+                publisher_url, source_rejection = google_news_publisher(metadata.attrib.get("url", ""))
+                if source_rejection == "excluded_publisher":
+                    rejected[source_rejection] += 1
+                    continue
+            if not url and rejection == "unresolved_google_link" and publisher_url:
+                url = google_news_article(link(entry))
         if not url:
             rejected[rejection] += 1
             continue
-        source = publisher(url)
+        google_link = google_news_article(url)
+        source = publisher(publisher_url if google_link else url)
         title = clean(field(entry, "title"))
+        if source_label and title.casefold().endswith((" - " + source_label).casefold()):
+            title = title[:-(len(source_label) + 3)].strip()
         if not title or len(title) > 300:
             rejected["invalid_title"] += 1
             continue
         summary = field(entry, "summary", "description", "content")
+        # Google News descriptions usually repeat the headline/source or list other stories,
+        # not a publisher-authored preview. Do not misrepresent those as article summaries.
+        if name == GOOGLE_NEWS_NAME:
+            summary = ""
         # Use a bounded portion of the publisher's feed metadata for classification.
         context = " ".join(clean(summary).split()[:70])
         combined = title + " " + context
@@ -315,12 +375,15 @@ def parse_feed(raw, name, now):
             rejected["off_topic"] += 1
             continue
         adoption = enterprise_adoption(title, context)
-        items.append({
+        item = {
             "id": sha256(url.encode()).hexdigest()[:20], "url": url,
             "title": title, "source": source, "excerpt": teaser(summary, title, source),
             "sources": [source], "published_at": iso(dt), "category": category(title, context, adoption),
             "enterprise_adoption": adoption,
-        })
+        }
+        if google_link:
+            item["publisher_url"] = publisher_url
+        items.append(item)
     # Counts only: no private feed URL, article titles, links, or response content.
     counts = ", ".join(f"{reason}={count}" for reason, count in rejected.items())
     print(f"{name} feed diagnostics: total={len(entries)}, accepted={len(items)}, {counts}")
@@ -518,6 +581,10 @@ def fetch(spec, now):
         req = Request(url, headers={"User-Agent": "ExtremeBrainNewsDesk/1.0 (RSS reader)",
                                     "Accept": "application/atom+xml, application/rss+xml, application/xml, text/xml, */*"})
         with urlopen(req, timeout=20) as response:
+            if name == GOOGLE_NEWS_NAME:
+                final = urlsplit(response.geturl())
+                if final.scheme != "https" or final.hostname != "news.google.com":
+                    raise ValueError("Unexpected Google News feed origin")
             raw = response.read(MAX_BYTES + 1)
         if len(raw) > MAX_BYTES: raise ValueError("Feed exceeds size limit")
         items = parse_feed(raw, name, now)
@@ -538,7 +605,7 @@ def duplicate(a, b):
 def fresh(item, now):
     # Recheck the current source exclusions even for persisted stories: an excluded
     # publisher must disappear immediately rather than aging out over 24 hours.
-    url = canonical(item["url"])
+    url = item_publisher_url(item)
     if not url or publisher(url) != item["source"]:
         return False
     dt = timestamp(item["published_at"])
@@ -546,7 +613,7 @@ def fresh(item, now):
 
 def publication_item(item):
     """Retain link metadata and only a bounded public-source preview, not the raw feed."""
-    keys = ("id", "url", "title", "source", "sources", "published_at", "category", "date_precision")
+    keys = ("id", "url", "title", "source", "sources", "published_at", "category", "date_precision", "publisher_url")
     a = {k: item[k] for k in keys if k in item}
     a["sources"] = sorted(valid_source_names(a["sources"]) | {a["source"]})
     a["excerpt"] = bounded_preview(item.get("excerpt", ""))
