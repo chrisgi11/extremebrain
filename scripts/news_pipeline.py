@@ -775,20 +775,41 @@ def outputs(publish, reason):
         with open(output, "a") as f: f.write(f"publish={str(publish).lower()}\nreason={reason}\n")
     print(f"publish={publish} ({reason})")
 
+def configured_feeds(secret):
+    """The existing secret may contain either an Alerts feed or a News RSS search."""
+    feeds = list(PUBLIC_FEEDS)
+    if not secret:
+        return feeds
+    error = "GOOGLE_ALERTS_FEED must be an HTTPS Google Alerts feed or Google News RSS search"
+    try:
+        parsed = urlsplit(secret)
+        if (re.search(r"[\x00-\x20\x7f\\]", secret) or parsed.scheme != "https"
+                or parsed.username is not None or parsed.password is not None
+                or parsed.port not in (None, 443) or parsed.fragment):
+            raise ValueError(error)
+        if parsed.hostname in {"google.com", "www.google.com"} and parsed.path.startswith("/alerts/feeds/") and parsed.path != "/alerts/feeds/":
+            return [("Google Alerts", secret), *feeds]
+        if parsed.hostname == "news.google.com" and parsed.path == "/rss/search":
+            queries = [v for k, v in parse_qsl(parsed.query, keep_blank_values=True) if k == "q"]
+            if len(queries) == 1 and queries[0].strip():
+                # Override the default public search rather than fetching two copies.
+                return [(name, secret if name == GOOGLE_NEWS_NAME else url) for name, url in feeds]
+    except (ValueError, TypeError):
+        raise ValueError(error) from None
+    raise ValueError(error)
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", choices=("collect", "curate", "publish", "force"), default="publish")
     args = ap.parse_args()
     now = datetime.now(UTC)
-    feeds = list(PUBLIC_FEEDS)
-    alert = os.environ.get("GOOGLE_ALERTS_FEED", "").strip()
-    if alert:
-        parsed = urlsplit(alert)
-        if parsed.scheme != "https" or parsed.hostname not in {"google.com", "www.google.com"} or not parsed.path.startswith("/alerts/feeds/"):
-            raise SystemExit("GOOGLE_ALERTS_FEED is not a valid HTTPS Google Alerts feed")
-        feeds.insert(0, ("Google Alerts", alert))
-    else:
-        print("::warning::Google Alerts repository secret is not set; using supplementary publisher feeds only.")
+    secret = os.environ.get("GOOGLE_ALERTS_FEED", "").strip()
+    try:
+        feeds = configured_feeds(secret)
+    except ValueError as exc:
+        raise SystemExit(str(exc)) from None
+    if not secret:
+        print("::warning::RSS feed repository secret is not set; collecting public feeds only.")
     with ThreadPoolExecutor(max_workers=8) as pool:
         results = list(pool.map(lambda spec: fetch(spec, now), feeds))
     incoming = []
@@ -814,8 +835,8 @@ def main():
     different = ranked != old_items
     initial = not former.get("deployed", False)
     due = args.mode in {"publish", "force"} or expired or priority
-    if not alert:
-        outputs(False, "Google Alerts secret not configured; collection-only setup mode")
+    if not secret:
+        outputs(False, "RSS feed secret not configured; collection-only setup mode")
         return
     if not due:
         outputs(False, "collection/curation complete; hourly publication not due")

@@ -18,6 +18,37 @@ def story(title="AI agents hit critical vulnerability", url="https://www.reuters
                 excerpt="A published feed excerpt describing a confirmed issue.", published_at=n.iso(at), category=n.category(title, ""))
 
 class NewsDeskTests(unittest.TestCase):
+    def test_secret_can_override_google_news_search_without_duplicate_feed(self):
+        new_url = "https://news.google.com/rss/search?q=enterprise%20AI&hl=en-US&gl=US&ceid=US%3Aen"
+        configured = n.configured_feeds(new_url)
+        self.assertEqual(len(configured), len(n.PUBLIC_FEEDS))
+        self.assertEqual([url for name, url in configured if name == "Google News"], [new_url])
+        self.assertNotIn(("Google News", n.GOOGLE_NEWS_FEED), configured)
+        self.assertEqual(dict(configured)["CIO"], dict(n.PUBLIC_FEEDS)["CIO"])
+        self.assertNotIn("Google Alerts", dict(configured))
+        self.assertEqual(n.configured_feeds(n.GOOGLE_NEWS_FEED), list(n.PUBLIC_FEEDS))
+
+    def test_legacy_alerts_secret_and_public_defaults_still_supported(self):
+        self.assertEqual(n.configured_feeds(""), list(n.PUBLIC_FEEDS))
+        alert = "https://www.google.com/alerts/feeds/test-id/test-feed"
+        configured = n.configured_feeds(alert)
+        self.assertEqual(configured, [("Google Alerts", alert), *n.PUBLIC_FEEDS])
+
+    def test_invalid_secret_errors_never_disclose_value(self):
+        for bad in ("http://news.google.com/rss/search?q=private",
+                    "https://news.google.com.evil.com/rss/search?q=private",
+                    "https://news.google.com/rss/search?q=",
+                    "https://news.google.com/rss/search?q=private&q=duplicate",
+                    "https://user:pass@news.google.com/rss/search?q=private",
+                    "https://news.google.com/rss/articles/private",
+                    "https://news.google.com:8080/rss/search?q=private",
+                    "https://www.google.com/alerts/feeds/",
+                    "https://[malformed/private"):
+            with self.subTest(bad=bad), self.assertRaises(ValueError) as exc:
+                n.configured_feeds(bad)
+            self.assertNotIn("private", str(exc.exception))
+            self.assertNotIn(bad, str(exc.exception))
+
     def test_google_news_feed_configuration(self):
         query = parse_qs(urlsplit(dict(n.PUBLIC_FEEDS)["Google News"]).query)
         self.assertEqual(query["q"], ['AI OR "artificial intelligence" OR "rogue agent" OR "enterprise AI" OR "corporate AI" OR ChatGPT OR Claude OR Gemini'])
