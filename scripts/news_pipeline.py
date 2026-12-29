@@ -685,7 +685,7 @@ def render(items, now):
     html = template.split(start)[0] + start + "\n" + "\n".join(cols) + "\n  " + end + template.split(end)[1]
     local_time = now.astimezone(CENTRAL)
     html = re.sub(r'<div class="edition">.*?</div>',
-                  f'<div class="edition"><h2>Last 24 Hours</h2><time datetime="{iso(now)}">Updated {local_time.strftime("%b %d, %I:%M %p").replace(" 0", " ")} CT</time></div>',
+                  f'<div class="edition"><h2>Last 24 Hours</h2><time datetime="{iso(now)}">{local_time.strftime("%b %d, %I:%M %p").replace(" 0", " ")} CT</time></div>',
                   html, count=1, flags=re.S)
     if html.count('<section class="column"') != 3 or html.count('class="read-more"') != len(items):
         raise ValueError("Newspaper output verification failed")

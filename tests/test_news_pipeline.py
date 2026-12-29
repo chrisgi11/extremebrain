@@ -301,7 +301,8 @@ class NewsDeskTests(unittest.TestCase):
                 self.assertIn('src="assets/auto-refresh.js"', html)
                 marker = n.load_json(root/"_site/edition.json", {})
                 self.assertEqual(marker["edition"], n.iso(NOW))
-                self.assertIn(f'datetime="{marker["edition"]}"', html)
+                self.assertIn(f'datetime="{marker["edition"]}">Dec 28, 2:00 PM CT</time>', html)
+                self.assertNotIn(">Updated ", html)
 
 
 
