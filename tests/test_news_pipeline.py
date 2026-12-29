@@ -2,7 +2,6 @@ import sys
 import json
 import re
 import subprocess
-from html import unescape
 from contextlib import redirect_stdout
 from io import StringIO
 import unittest
@@ -22,57 +21,22 @@ def story(title="AI agents hit critical vulnerability", url="https://www.reuters
                 excerpt="A published feed excerpt describing a confirmed issue.", published_at=n.iso(at), category=n.category(title, ""))
 
 class NewsDeskTests(unittest.TestCase):
-    def read_share(self, html):
-        match = re.search(r'class="share-link" href="([^"]+)"', html)
-        self.assertIsNotNone(match)
-        uri = urlsplit(unescape(match.group(1)))
-        self.assertEqual(uri.scheme, "mailto")
-        self.assertEqual(uri.path, "")
-        self.assertEqual(uri.netloc, "")
-        params = parse_qs(uri.query)
-        self.assertEqual(set(params), {"subject", "body"})
-        return params["subject"][0], params["body"][0]
-
-    def test_email_share_title_and_excerpt_are_on_same_line(self):
+    def test_story_read_more_without_email_share(self):
         article = story(title="AI & Gemini: what's next? — 2027", url="https://www.reuters.com/story?a=1&b=2")
         html = n.render_article(article)
-        subject, body = self.read_share(html)
-        paragraphs = body.split("\r\n\r\n")
-        self.assertEqual(subject, article["title"])
-        self.assertEqual(len(paragraphs), 3)
-        self.assertEqual(paragraphs[0], "I saw this article on ExtremeBrain (https://extremebrain.com) and I thought you'd find it interesting…")
-        self.assertEqual(paragraphs[1], article["title"] + " — " + article["excerpt"])
-        self.assertEqual(paragraphs[2], "Read the article: " + article["url"])
-        self.assertNotIn("<a ", body)
-        self.assertLess(html.index('class="share-link"'), html.index('class="read-more"'))
+        self.assertIn('class="read-more" href="https://www.reuters.com/story?a=1&amp;b=2"', html)
+        self.assertIn(article["excerpt"], html)
+        self.assertNotIn('class="share-link"', html)
+        self.assertNotIn('mailto:', html)
 
-    def test_email_share_without_excerpt_and_google_news_link(self):
-        article = story(title="AI news", url="https://news.google.com/rss/articles/CBMiABC")
-        article["excerpt"] = ""
-        subject, body = self.read_share(n.render_article(article))
-        self.assertEqual(subject, "AI news")
-        self.assertEqual(body.split("\r\n\r\n")[1], "AI news")
-        self.assertTrue(body.endswith("Read the article: " + article["url"]))
-
-    def test_email_share_encoding_and_approved_editorial_credit(self):
-        article = story(title="AI\r\nBcc: a@example.com? & subject=unsafe")
-        html = n.render_article(article, editorial=("One original\neditorial summary.", "Approved credit"))
-        subject, body = self.read_share(html)
-        self.assertEqual(subject, "AI Bcc: a@example.com? & subject=unsafe")
-        self.assertNotIn("\n", subject)
-        self.assertEqual(body.split("\r\n\r\n")[1], subject + " — One original editorial summary. — Approved credit")
-        self.assertIn("%0D%0A", html)
-        self.assertNotIn("&bcc=", html)
-
-    def test_email_share_exists_in_static_fallback_edition(self):
+    def test_static_fallback_edition_has_no_email_share(self):
         html = (n.ROOT / "index.html").read_text()
         articles = re.findall(r'<article class="story[^"]*">.*?</article>', html, re.S)
         self.assertTrue(articles)
         for article in articles:
-            subject, body = self.read_share(article)
-            link = re.search(r'<a class="read-more" href="([^"]+)"', article)
-            self.assertTrue(body.endswith("Read the article: " + unescape(link.group(1))))
-            self.assertTrue(subject)
+            self.assertEqual(article.count('class="read-more"'), 1)
+        self.assertNotIn('share-link', html)
+        self.assertNotIn('mailto:', html)
 
     def google_story(self, key="one", **kwargs):
         item = story(title="Company deploys AI agents", url=f"https://news.google.com/rss/articles/{key}")
@@ -583,7 +547,7 @@ class NewsDeskTests(unittest.TestCase):
                 self.assertIn("About Us",html)
                 self.assertIn("Copyright &amp; Attribution",html)
                 self.assertIn("without advertising or subscriptions",html)
-                self.assertNotRegex(html, r'href="mailto:[^?\"]')
+                self.assertNotIn('mailto:', html)
                 self.assertIn('href="https://www.linkedin.com/company/extremebrain/" target="_blank" rel="noopener noreferrer"', html)
                 self.assertIn("content removal requests", html)
                 self.assertIn("Contact us on LinkedIn", html)
@@ -593,7 +557,7 @@ class NewsDeskTests(unittest.TestCase):
                 self.assertIn('target="_blank"',html)
                 self.assertEqual(html.count('<section class="column"'),3)
                 self.assertEqual(html.count('class="read-more"'),1)
-                self.assertEqual(html.count('class="share-link"'),1)
+                self.assertNotIn('share-link', html)
                 self.assertTrue((root/"_site/assets/brain-in-a-jar.webp").exists())
                 self.assertTrue((root/"_site/assets/auto-refresh.js").exists())
                 self.assertIn('src="assets/auto-refresh.js"', html)

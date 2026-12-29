@@ -15,7 +15,7 @@ import re
 import shutil
 import subprocess
 import sys
-from urllib.parse import parse_qsl, quote, urlencode, urlsplit, urlunsplit, urljoin
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit, urljoin
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 from zoneinfo import ZoneInfo
@@ -755,18 +755,6 @@ def editorial_summaries():
         result[url] = (text, credit)
     return result
 
-def email_share_url(title, url, additional=""):
-    """A plain-text draft for the visitor's default mail app; never send or set a recipient."""
-    def one_line(value):
-        return " ".join(re.sub(r"[\x00-\x1f\x7f]", " ", value).split())
-    title = one_line(title)
-    additional = one_line(additional)
-    article = title + (" — " + additional if additional else "")
-    body = ("I saw this article on ExtremeBrain (https://extremebrain.com) and I thought you'd find it interesting…"
-            "\r\n\r\n" + article + "\r\n\r\nRead the article: " + one_line(url))
-    # RFC 6068 percent encoding, including CRLF body breaks; subject has no newlines.
-    return "mailto:?subject=" + quote(title, safe="") + "&body=" + quote(body, safe="")
-
 def render_article(item, lead=False, editorial=None):
     esc = lambda t: escape(t, quote=True)
     tag = ("Lead story" if lead else "Developing" if urgent(item)
@@ -777,22 +765,17 @@ def render_article(item, lead=False, editorial=None):
     source_label = (f'<a class="source-link" href="{esc(home)}" target="_blank" rel="noopener noreferrer" '
                     f'aria-label="{source} homepage (opens in a new tab)">{source}</a>' if home else source)
     description = ""
-    additional = ""
     if editorial:
         summary, credit = editorial
         description = f'          <p>{esc(summary)} <span class="summary-credit">— {esc(credit)}</span></p>\n'
-        additional = summary + " — " + credit
     elif preview := bounded_preview(item.get("excerpt", "")):
         description = f'          <p>{esc(preview)}</p>\n'
-        additional = preview
-    share_url = email_share_url(item["title"], item["url"], additional)
     return (f'        <article class="story{" lead" if lead else ""}">\n'
             f'          <div class="eyebrow">{esc(tag)}</div>\n'
             f'          <h3><a href="{esc(item["url"])}" target="_blank" rel="noopener noreferrer">{esc(item["title"])}</a></h3>\n'
             f'{description}'
             f'          <div class="story-footer"><span class="source">{source_label} <span class="source-separator">·</span> {esc(display_date(item["published_at"], item.get("date_precision", "time")))}</span>'
-            f'<span class="story-actions"><a class="share-link" href="{esc(share_url)}" aria-label="{esc("Share via email: "+item["title"])}">Share</a>'
-            f'<a class="read-more" href="{esc(item["url"])}" target="_blank" rel="noopener noreferrer" aria-label="{esc("Read more: "+item["title"]+" (opens in a new tab)")}">Read More… <span aria-hidden="true">↗</span></a></span></div>\n'
+            f'<a class="read-more" href="{esc(item["url"])}" target="_blank" rel="noopener noreferrer" aria-label="{esc("Read more: "+item["title"]+" (opens in a new tab)")}">Read More… <span aria-hidden="true">↗</span></a></div>\n'
             '        </article>')
 
 def render(items, now):
@@ -816,7 +799,7 @@ def render(items, now):
                   f'<div class="edition"><h2>Last 24 Hours</h2><time datetime="{iso(now)}">{local_time.strftime("%b %d, %I:%M %p").replace(" 0", " ")} CT</time></div>',
                   html, count=1, flags=re.S)
     if (html.count('<section class="column"') != 3 or html.count('class="read-more"') != len(items)
-            or html.count('class="share-link"') != len(items)):
+            or 'class="share-link"' in html or 'href="mailto:' in html):
         raise ValueError("Newspaper output verification failed")
     if SITE.exists(): shutil.rmtree(SITE)
     SITE.mkdir()
