@@ -3,6 +3,34 @@
     {
       "category": "AI & Research",
       "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "5d7a7850841170d32d80",
+      "published_at": "2026-12-30T00:49:06Z",
+      "publisher_url": "https://www.forbes.com/",
+      "source": "forbes.com",
+      "sources": [
+        "forbes.com"
+      ],
+      "title": "Five Things I’ve Learned About Bringing AI Fluency To An Organization",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSGd1Y3Q5ejdPZTRpb1dNcnhES0VXeGdmNjJzUDE5LTVTVEdkNDJhNTNoSnNjT3BTZnVtOVZUWFRnLXZwUHd5X3I3TkVnOXBscDhaZE1HTlBhMFo5ZEhOWlVScW5lN0R3ZVBVZ3Y2Tjh2cENtRkpDMU9wNk9DMmM5cGpmbVlDLWpzODJ1NEROX0RycnJEeXpPVklLb1NaalZBd21UODZFdk5EZ2VlRlNhbFBxcWc0b3p5ZUxad3Rtb3A"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "ab36ab4dadfea2c15a66",
+      "published_at": "2026-12-30T00:15:00Z",
+      "publisher_url": "https://variety.com/",
+      "source": "variety.com",
+      "sources": [
+        "variety.com"
+      ],
+      "title": "Meta Chief AI Officer Apologizes For Using Slur During Private Retreat: ‘It Was Totally Dumb and Wrong’",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYzhMNmxKa3lPWGhhYjh2RllLS0xhczVycDhqRTZHSGNTUlNEa0hsZWFKM0pDNVZfQWxYdkhnQXp4ZEtpNXRmS0M2d3JsZUhxQ3lla3dHdUt2clY3VVNucDRDVWtZb1MwYnZrM1hULVMzVGJsam9hcW03aXFUbldWR0FndEJFY0JPREo4Y0o5VE94Uk1lY2xva1B2cw"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
       "excerpt": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
       "id": "20990d2059ab529886a2",
       "published_at": "2026-12-30T00:02:26Z",
@@ -23,10 +51,39 @@
       "publisher_url": "https://www.fool.com/",
       "source": "fool.com",
       "sources": [
-        "fool.com"
+        "fool.com",
+        "nasdaq.com"
       ],
       "title": "One AI Stock to Buy in 2027 and Hold for Five Years",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONnlnSFpjVmNHcWNvTEJsZ0ZaOHdvOTctVHMtd0tpQXhDYXF6RXNfQkRyeDNTSHZFejlTcmx6TlNfOE5YT3UyWlBPQkV6RW5Xb0hDNkd2cXF5UXp5SjBLejlzQ0tjUlY2Q0ZhRFhyZjR1N0N0OTdpMzNZOU9aMnpKVm9BRlotV0ItbjlJbHltcXBVcnRlUGV3Wm5n"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "b01a81007466a450e599",
+      "published_at": "2026-12-29T23:45:00Z",
+      "publisher_url": "https://mynews13.com/",
+      "source": "mynews13.com",
+      "sources": [
+        "mynews13.com"
+      ],
+      "title": "What AI-driven ransomware threats mean for Florida's small businesses",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZ1ZhcGlkQVpqMXVQSzIyRlpiM0s2STh2d25Kc2h5dzR6bFdTZnBqcW1RUEI0RDRUUXRQZndnSWlMbVRCMzk0WG16QVJHRFlNd1RKYzRtS2hJbWVuRHRuODM0LU9nNTVSM3pmSzlhYkJqZF8wOUJnc1E3VDROeHpNT002eHpDOEpObEFLLWk1YmoxSDVwdUN0MWdSbVVpRnhaa2J1SGhkRzAzQ2kxTEEzSnVtbm5MQjRxN0JaNDZJS28zcWtpd3NLSGU0b2tadlFsQ25zNGc0VHRXVnpLNVdLUUtpU09xV1A2dTZkaQ"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "9f5a2a9304b70e5c13ca",
+      "published_at": "2026-12-29T23:24:30Z",
+      "publisher_url": "https://www.theregister.com/",
+      "source": "The Register",
+      "sources": [
+        "The Register"
+      ],
+      "title": "Google cries thief as attacker steals code from two AI models",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNldUUEp2RFhzZXVEZ1hhN1pzR0xPSld1aVkycXlzNE13WnlYYzZpM2tIaDV3YWVYRDVNa2F2MGNzXzdYNGNkb2E5UFRhSXVqNDlMc0pKQ3JYQ2xDaVl6LWhKWEpqZ3JlTXRQblhMcGo2eDAzdHdrTmRWYmdINGxDOWxNV0JPaG1DYWlkdllVMUtLd0VrdkhoYlVMNXl4ZUZqekdzMTNaTmI0SmJEQ0paVWZoamVHdVd4a2pGSw"
     },
     {
       "category": "AI & Research",
@@ -82,6 +139,34 @@
       ],
       "title": "Meta's AI chief reportedly called humans 'stupid,' a slur, and said AI will replace them",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNEJjU0k5TWN0S3NpY3dqa28wcllHdHF0NVRqbHBHaXhnWm02Ynd5a00wSTcwa3hacDhsWEZuQWhCSzVkU0hTRTVZVG9ReklKeFU4RjZrdU9nRk5KSHkyZ2ZILTBaUnM5UzRUNE9oQkNfcjB4WWdISW9IQ3AtTm1mREZYSXhJbWo0MFRnWW9UZw"
+    },
+    {
+      "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "b7b4cd2ca790b7ebc5ea",
+      "published_at": "2026-12-29T23:11:00Z",
+      "publisher_url": "https://www.marketwatch.com/",
+      "source": "marketwatch.com",
+      "sources": [
+        "marketwatch.com"
+      ],
+      "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLVJNQ290TElRcUVUQ0hUUnBGTTRXd3liYmtBMC1Obld3d0JFSGZzVk1hTjdDZmpZeDN4X1lSN2F3SVRhZkYxdHdISlRBc01QTVZ2eFpPV0t3Nkh1MVV4Q3gwUjZ5aXV1bDJlWlBiV1JaRG1rY2tZMkx4YmdoVWZuc3ZQdVlkTXhnTWkxQV9aa2hDMEZ5ZWw5dFIzX1JUVnltbDB2WFU3eG9xYXRUbXNmeWZlR0V1RlFHdmkwb256QURkWnJZMkFKV1pxRkE2b2NNYU0wX2NpcVZmTHduRXc"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "cb68940bb67e5db42f28",
+      "published_at": "2026-12-29T23:10:00Z",
+      "publisher_url": "https://siliconangle.com/",
+      "source": "siliconangle.com",
+      "sources": [
+        "siliconangle.com"
+      ],
+      "title": "AI-assisted proof claims to settle part of math’s grand unified theory, the Langlands program",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbl8tWDJibnJON09sRGtPck82ekI1YndXVGp4dWJQQmVXUkZyaHVnOVRZbnZQSVBfalppbU5TZENGQkVKZEs0bFFiOW1fTHV5dDRuQ1ExR3k4UUVodmR5U2FudDU0S1dOb3dXZGxXaDNDTUxaYTNlLVBPeEktdGRORVc0RG80ZWlWQ0xXZEVEa19YU2xYQlNvQ1hZRXlkN2hBNmdMZzRmbUp3aUZhUjNHMDhtaklMZWlNQ0M5c3hLUERvSVlOd3Uw"
     },
     {
       "category": "AI & Research",
