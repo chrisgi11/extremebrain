@@ -1,6 +1,133 @@
 {
   "items": [
     {
+      "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "NY and Illinois will require AI developers to report certain safety incidents, while other states regulate chatbot conversations and automated decisions",
+      "id": "4e9bcb3aeb1bc9a919d3",
+      "published_at": "2026-12-30T21:24:11Z",
+      "publisher_url": "https://broadbandbreakfast.com/",
+      "source": "broadbandbreakfast.com",
+      "sources": [
+        "broadbandbreakfast.com"
+      ],
+      "title": "New Year, New AI Rules: States Target Lab Safety, Chatbots and Automated Health Decisions",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWDZkQWRILWc0T3VrU3NsYlg0Z1ZBd1c2VmRNamtBU0kxdzdFT1pSUWhFR214Y0dZSmVBMFlBU0d6cWRyTmw4aUtwLTdzUXdvQllCall4Z3JLZF85SDBfTm9TX1oyWnVqTWFCQU1wNkt6RXd0QTdodGJWdW5xbWViTElGRDI4Szh6Tm5aeHcxc3ROMC1jWjQtYTVEVm5qTUMya0RNLWx6V0NKX2xGR0pVQXBnd2Fzdnc2MVE"
+    },
+    {
+      "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "0d3f90d798fddca16ac4",
+      "published_at": "2026-12-30T20:53:31Z",
+      "publisher_url": "https://www.reuters.com/",
+      "source": "Reuters",
+      "sources": [
+        "Reuters"
+      ],
+      "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzVEX3hHTWwwSktBdkpTQy1lU2tZWHRVNXZGVUN3dE9hRmxQRmRzcjFoLTVWUWR0TUsyY1NrRkxOWkE5S3k2aEpZdWNwLS1SUk42d1AtQ0JLYzgwMGRtRVo1X0JPRXB6Z1Q1QzNlSkpJVjhORWh2cUVidzlER1ZXOTE1NVFMZF8yMk5KTml2ODB2Y09VN3lnSkhwbjRiazgzVk1FcDBLbTV5NW56M001NC1mVGk4THc5anhvN2o0OFJxREQ5cTRDcHdCcw"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "93a7cff3e5e49c2fd923",
+      "published_at": "2026-12-30T20:33:00Z",
+      "publisher_url": "https://www.reuters.com/",
+      "source": "Reuters",
+      "sources": [
+        "Reuters"
+      ],
+      "title": "Domyn leads Italy's bid to host EU AI gigafactory",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPckoxYkRDQ1FTLTRvWnBxOXNHNktnTmZYak5nSnA4cUVNWDVUNFVVWlc5QVZTc180RVB2ZVhDV3FpVUtTUTR4U19tT0lHb3M4Ym9Zbjlka1dXTFBnZDl1bGpidEtBRk93dnQzVzFZTlFrU0FHeEZxUnlpcUllalFvc2lzSE1DbnMzZVJ2dy1PdnhET2M0MThDNUJCeU1uZ3M"
+    },
+    {
+      "category": "Technology & Industry",
+      "enterprise_adoption": false,
+      "excerpt": "Broadcom is a top AI stock pick for 2027.",
+      "id": "38df94bbf270d2c84e89",
+      "published_at": "2026-12-30T20:30:02Z",
+      "publisher_url": "https://www.fool.com/",
+      "source": "fool.com",
+      "sources": [
+        "fool.com",
+        "nasdaq.com"
+      ],
+      "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbk0zamg5cUo2Z0ZrblMzQkpRQ2piV0pGeWhBQVMxcDN1OWhTeElmaG0tMVBjYlhrbVZqNVZQRnJEbFVnYVhYcFMzQ1ZzT1ZkbWFGdmFCRDVyanlRYjJJMkN1UG85ZkhBM1VLMHQ5QmJtdGxGczBaV09PRTBHOTh5aWpWaHR0ZEpNcVk1ZTRsSGxGWjRxMVAwMmxvUHBSZXBKRkVBQVBVZ09IXzd3TGE0Zg"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "a52aee69d2c2bc9ae811",
+      "published_at": "2026-12-30T20:11:00Z",
+      "publisher_url": "https://www.marketwatch.com/",
+      "source": "marketwatch.com",
+      "sources": [
+        "marketwatch.com"
+      ],
+      "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQODNGTWx2VkpWaGM2UllTcy1GQ0x4bGkwXzh1anJYeHBPaldHSHdFeTRaOXhSQjdLTHNaeE54WXh1QlNFdkdKTHNzQml3bllwdEp2dG1mbU9XU1Eza3NtT3lqMmZGQmw4VVRHYUJwVG8yOEVpRWVHMTc1OTcxeGlhUkpuTXdYdU95Rko4LVUxWFJzR19XcVdpZlN2c1JvbU84U1l5SlZwejFlbG1NVmdVRjJUREZMY1ZhN0o5Sm1NLUJPeDVQYUFJX1dxRFhFOGhGQ2c"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "Few people outside the bubble want the world the AI labs are promising, even if everything goes right. Expect 2027 to bring…",
+      "id": "2db8f1581f4b0ac31072",
+      "published_at": "2026-12-30T20:08:42Z",
+      "publisher_url": "https://www.natesilver.net/",
+      "source": "natesilver.net",
+      "sources": [
+        "natesilver.net"
+      ],
+      "title": "Nobody asked for this AI future",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KVjVqZXhrR1JCSXNwbExtUTYtV0VXcnZSUEJTRTcxQl8zTkZxWDcySElkYnQ1MklPalZLSzdyaFNmeUtjTGIwbjBwczJ4bzRCTXVhSVRCb1RudjluWkRWdzNvTzV4T1pCLVFGNg"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "AI probably won’t kill us all. But thousand-strong swarms of AI agents can do unprecedented damage to the digital world that we…",
+      "id": "7a7940971fd9c9277b20",
+      "published_at": "2026-12-30T20:03:21Z",
+      "publisher_url": "https://breakingdefense.com/",
+      "source": "breakingdefense.com",
+      "sources": [
+        "breakingdefense.com"
+      ],
+      "title": "Getting AI agents under control (hopefully): 2027 preview",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb3Rvd3ZkazhHbFBjRVUxSDZLakNDamJDdkd3TTc0UXk4N3FRVXdSay01Zzl0UXpNVlhQYk5QS1B3djd2N1FxZU9wX0VmSkVUSFMtV3MxLUlma25aeE5DTnpNQ2FBQjZ2N1R0dE9fek1iQ1JPV2hncFZ5TTNGcHdCNlJEaG1UQTc3WGduZGVGS2NGTDBLVnc"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "18c42586abdb3e2017ad",
+      "published_at": "2026-12-30T20:01:00Z",
+      "publisher_url": "https://www.nytimes.com/",
+      "source": "The New York Times",
+      "sources": [
+        "The New York Times"
+      ],
+      "title": "Opinion | 6 Ways of Thinking About A.I. in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OVUprMHcyZy11QjJwcWFlXzZRUTBreTI1X2lLSXFfMmJUamRFRnprbGRYc1NWeTRQY3FaenZmU1hLd2Rldjh5UmxleVpMaFNEOExlMTBKMnd3RktacEVuWXY0OFFzdw"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "e1801d68089fd88ca77d",
+      "published_at": "2026-12-30T19:58:55Z",
+      "publisher_url": "https://www.nbcnews.com/",
+      "source": "nbcnews.com",
+      "sources": [
+        "nbcnews.com"
+      ],
+      "title": "How far away are we from AI robots?",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORjdJRWR1QWc0a3pJMVBDWVdhNFpJMzBIb2FFLWJZMmpRTW9hNnBQRHhYbVBGMkN3WTdoRFB2ZmsyelhWTDVkMncyUHdhLUtoanFDQzl1LWktcHpKT09feFNROGpuaU1nRjI4RThpRTlaQl9JbmZ1ZTAyS3AwTHI1UDJWMGM2YXJCUU9NNA"
+    },
+    {
       "category": "AI & Research",
       "enterprise_adoption": false,
       "excerpt": "",
@@ -17,6 +144,20 @@
     {
       "category": "AI & Research",
       "enterprise_adoption": false,
+      "excerpt": "A Toyota Corolla controlled by the technology got a “perfect” driving score — albeit at a snail’s pace — on a closed-course…",
+      "id": "a3bdc8381ab38f985344",
+      "published_at": "2026-12-30T19:15:00Z",
+      "publisher_url": "https://nypost.com/",
+      "source": "nypost.com",
+      "sources": [
+        "nypost.com"
+      ],
+      "title": "AI models have figured out how to drive real cars — and that’s a little terrifying",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN3lvQ3RLbFFmbWFwVFR1RExTajFYOC1JM0EyVG8tOHJjZkxfVDNFTGxWZjJjM0dkcVdQYzhaZk5Nbl9sVDMyQWtjVkZLYXM1SV9kcFB5YWVnVzcwaTNXdTIwLUUtQzNYYUwxYVdkeFBYbnNrbWZsajBzcEFRQ05TSFpCS2lnVFVvV1Z4Y2gwTUIwc1RhcmQxQU1qNDBYaGNjcDIwaWtiSlp5Vm5LdGN4dm9zZjhyWlc3R2c"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
       "excerpt": "A viral 103-minute 'Demon Slayer' film made by a fan with AI was taken down after a copyright claim from Sony Music…",
       "id": "ddb17d784927811884f6",
       "published_at": "2026-12-30T19:11:11Z",
@@ -27,6 +168,34 @@
       ],
       "title": "Viral AI ‘Demon Slayer’ fan film pulled after Sony copyright claim",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUlhGWVY2ejVTX3BoNTFMSUFENGJQbUl6WHhaajFHNGZhZE9DQWNyMVROVUZkUGZTUGxtc1A5Tk4yTDBEUk5SOVV6eG1OaEFSRldQbzEzT0hPVGJTU09MakJPdHF0M0p3ODl0ODdGdTJlak5wZmhtN1dicHFjZG9zSkdUa1J5Q0Q1NXI0djZYNnBfVDdSRm44STRGSXlWRTU2OXQ0dlB2WEMwajZRZ21zdjJaZXZQTnl6V0h0LVV5Q3JNMF9mUXc"
+    },
+    {
+      "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "Their proposals include mandatory safety disclosures, liability for AI developers and emergency shutdown authority as concerns grow over AI-driven cyberattacks.",
+      "id": "e094c69ea7c9530c4ff6",
+      "published_at": "2026-12-30T19:00:15Z",
+      "publisher_url": "https://statescoop.com/",
+      "source": "statescoop.com",
+      "sources": [
+        "statescoop.com"
+      ],
+      "title": "‘If Washington won’t lead, states must’: Five governors offer framework for regulating frontier AI development",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMzRUYVptQmRIUld4N0dIcEQxeW00aDdxQzJnYmxnTXM4WnphZHNtNTlIZFNjbUNXd3ktMTJTWDczMTdweC1iUVBXZzY2dGtGNy1vOFp4YjlxeEJIVTFRSzZUUnBTa05hQ2xtX29DbWlTS253YWtiWEVQMGhxSXR0TGNNY08yMTNTQ2RIYl9HOXZVdC1GMmVrVlhjTVBtdEk0WE91VkEyOHR0T05NZTU5R1BsRlZzYWNzckxsS3dKR3FGT2ZsTl9BNw"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "China is expanding its influence over global AI governance through a new international organization that promotes tighter oversight and technological cooperation.",
+      "id": "37e82634f0850e582d83",
+      "published_at": "2026-12-30T19:00:00Z",
+      "publisher_url": "https://oilprice.com/",
+      "source": "oilprice.com",
+      "sources": [
+        "oilprice.com"
+      ],
+      "title": "China Challenges U.S. AI Dominance With New Global Organization",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQU5SRm5IcC0tVEZFOTZKckE3NlVWYWRtcFFtNFFacG5LcmZESXFSZU1RQ3EwTHRBN0ppUndzbUJhUmx4NWticThOSmRRQWpZRm51Uno2bDhEbkpTWENrR2tjM2VBVC1LbE5SdmRkVVVLb2pxWHRVTHdmcktnZkRDaHlaLUFkWWVsd2tuUWtCQzBFNm9hWW1TWkMxNHRhQ3NXSjZSb2FuVdIBrAFBVV95cUxPdGRPMFZpN3h0QWREbXZyUXppRzZEem4tOE1kTG95Q0c5RC1BczFMYkNSTVhTQ3ZfTkllRUV3eG9RTUZKZnFRb0FxeldMbmNXUWZVcHpNNHhVUUpKLVRqNjhlcWdyQzNHNnF0Ui13elRVaUNLaDlHVVZMeXA5VVhKd1BvdUVhNVJ2RVB1aFRfYXpoTDhVb3hHclU4d0xpSUtYM1pqZHU3MUpXX2Q3"
     },
     {
       "category": "AI & Research",
@@ -41,6 +210,34 @@
       ],
       "title": "Google says hacker stole code for its AI models",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWm9yX1NvdDI4QXQ3SE85ZF9pR0poTjl0X00wSXdBWVFBSkYzelBjalgyU3JaMEtpRUNRWW5TY3djMGFjWDNIMjlCQWV4dFpGVy1NSHVNMXhEeG1GckZmdWJUNUlaZ2xmQ3hOQ2h6RGVFQUc4QU50WWVrbUVwcU5tZl9PeGszbGgwZ0HSAY8BQVVfeXFMUFhtVXRFUVAwYzRKVDhKbEh3T3A5MVM5Y0ZkcW9pZUt4Y1ZRZ2p3T3hSU1NrZGZXY3JOcFJFb2JpUW41djVJVXFyVnhCdG5vRk9ZZUJEX3dRTm9WMXlMVHFQZHd0WXBYN0dSMjBOaTNBTFdoU0hqXzg1X241YnR5bENKYkhYZy1zOVBrVTM5Njg"
+    },
+    {
+      "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "21bf55d2a6c1fc8566e2",
+      "published_at": "2026-12-30T18:56:01Z",
+      "publisher_url": "https://www.transparencycoalition.ai/",
+      "source": "transparencycoalition.ai",
+      "sources": [
+        "transparencycoalition.ai"
+      ],
+      "title": "2026 Year in Review: 23 AI bills the Transparency Coalition helped become law",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQazQzMVZqUmdYQk94X0lJYW9Na3lpTTE5dlFOUk1lMWhOamY5Nkd0VU50VnJtenBRaC1mcTFOd2RDOS1FM0NKQ3VNcGFuVktlczY2eEtIVkZEZkRXM3B3dTN5eW9JTFdZbHRPVGtMNlRDSG42V3N0Y1NCYUpEMHExWWlBWjQtcE85Mmdid3lEbFd3V083YkZlMEQ2YUNPSk5qVVM3Z0d2VUxOUGZMR2ZpbnVNMnA"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "e029afb700361eda6b7d",
+      "published_at": "2026-12-30T18:50:59Z",
+      "publisher_url": "https://finance.yahoo.com/",
+      "source": "finance.yahoo.com",
+      "sources": [
+        "finance.yahoo.com"
+      ],
+      "title": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMks4NmpJbFZZMW5td0VfQVdXNmZONlNHeG1PZm9wV3U5Y05BaE9rcnA1Rm5qcE5YMkFVazZwblAzR2JqRHo1eUwtQy0xTWNVVUhfSjBMaXJfTFZZRVI1QmxwVDcwcVplX0xtWnV6MmhvT2pRUHJsOEgybkFfYkxLZlViNEE1eHo0enJlOEFJXzZZRzZTZHJoTjBHYnpjOGo2UXFmeFVfRXpsV29HbFc2Vm10elYzUktoQ2YwQWJFckhoLTFiaFhnYm1lVktoc0pSMGZxcGw5NW16aWxZdGppek1sVkZGNU5ITDlNNy02TGU3UjdBTXc"
     },
     {
       "category": "AI & Research",
@@ -387,6 +584,7 @@
       "publisher_url": "https://www.pbs.org/",
       "source": "pbs.org",
       "sources": [
+        "Associated Press",
         "pbs.org"
       ],
       "title": "Meta AI chief apologizes for using a slur at private event",
@@ -1876,6 +2074,7 @@
         "Associated Press",
         "abcnews.com",
         "macrumors.com",
+        "pbs.org",
         "wtop.com"
       ],
       "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
@@ -2087,6 +2286,7 @@
       "publisher_url": "https://www.cnn.com/",
       "source": "cnn.com",
       "sources": [
+        "The Guardian",
         "cnn.com",
         "nbcnews.com",
         "today.com",
@@ -2926,6 +3126,20 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanF0cGczelczeDRkX0pvNE1JbWhjMGtHdDZBUlJLazRNZ1JZTzl6OFBvMmNtVWx6VXU5bGdnLTV6YTFxY1M0MHBKVHdma0N4TVNVX2h2b2VLTEthQTkxX1NUMHJCUFJsbGNPeXBOLTBiaHdjUnU1QV9jMVpNSG5SRE9jZHc4Z0RXX3dsVVV3MXQyX2pfZmhXNGlOVWd3bUIzdGxmOHhFSjlKZ0VSckpWWVZFNA"
     },
     {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "b14abf4c3e5d03bbb506",
+      "published_at": "2026-12-29T22:24:29Z",
+      "publisher_url": "https://www.nytimes.com/",
+      "source": "The New York Times",
+      "sources": [
+        "The New York Times"
+      ],
+      "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ"
+    },
+    {
       "category": "Security & Policy",
       "enterprise_adoption": false,
       "excerpt": "",
@@ -3051,452 +3265,18 @@
       ],
       "title": "Green Bay hopes survey will help shape policy on AI use in city-funded art",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWDdwYm5rV0FzUDRxQW5pRWhNNy1LVnlMd29DZkdwdlVzQzBGRmhNVG1VR3NnR0JIUVd1UTJCVFVEYXNXS3RmeFhDTHlhSXBEU2dSOFRnc2YyX01sTlJvMVd0ajJEektFWmV2cGVSaXA1M1lrRzFEUkNIYmpBdTg2UDZKS2Z5b0d6VXRHSlM2a19icGh2OXJMSHBtb2ZkcnZjdDRBS1Y3U0RMOUVDMnVjX3VZYUVLUXhkeDc4"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "e39889d63772ec190940",
-      "published_at": "2026-12-29T21:44:03Z",
-      "publisher_url": "https://www.deseret.com/",
-      "source": "deseret.com",
-      "sources": [
-        "deseret.com"
-      ],
-      "title": "Opinion: AI agents chose their own goals, what this means going forward",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaFNNWE90Tnk2VEVwektMVDNiNERVekhVZk5pUkpibVNac1pkUTA0SFJqdVJybldJWWZpc3lILXMxU19URnNTdTFoa1RtTmVGYWFQZlRqVHc1QXlmeVI1VWhOeGlwbDl1QkR3NWJyNzFMeVBCc3Z5NEtLVVFNaW55OU9SeHhLZXBtSmZzb2RQZ08"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "bd14ebb980274908c068",
-      "published_at": "2026-12-29T21:40:47Z",
-      "publisher_url": "https://finance.yahoo.com/",
-      "source": "finance.yahoo.com",
-      "sources": [
-        "finance.yahoo.com"
-      ],
-      "title": "Apollo Sees US AI Computing Power More Than Quintupling by 2028",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVlhZmJqT2FDZ081a0JfMW1QOVExV2FZT21VUG1wNV9tempOenUtRVZkaXA2NUV0ZE9tUklKX1JFaXZmUEZVZWxCU1hsWERkNHFWN29GTDluTk03MDh4dTRRb1NSbUZZMkMwV296eE9ZVTZIV0xrY1RIeFlhQ2VWQzZ4WVVyTktrVzR2YTVSTHRaNzFPQUE"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "3b65cb0ceef5409e0629",
-      "published_at": "2026-12-29T21:40:05Z",
-      "publisher_url": "https://www.interconnects.ai/",
-      "source": "interconnects.ai",
-      "sources": [
-        "interconnects.ai"
-      ],
-      "title": "2026 Interconnects year in review",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ibFZUNndSZUJIaERzUTUzSmx4RHZXQWg1Z0FKRWpjc1I2MW85TTdMX212N0ZQMThpSS15SXBjVlQ0N29UM0JpMFdoU2FSX1dBb3didlZLSWhKWDdEeVRCaUZFTjYzOE1mTkI5YUxHQWxjdw"
-    },
-    {
-      "category": "Technology & Industry",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "876433521f8710a78180",
-      "published_at": "2026-12-29T21:38:35Z",
-      "publisher_url": "https://www.nbcnews.com/",
-      "source": "nbcnews.com",
-      "sources": [
-        "nbcnews.com"
-      ],
-      "title": "Inside the race to track America’s most powerful AI chips",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZk1acUdCRVZYMW11WUE1OUlFR1NabHNxSnQtN1JNZmxTc2NoMWdfQTRKd0diUHhQX0ctNUZBbHdNeU83N3FvYllZakZoSmQ4RWp4S29Bcks0UVlMRFY1YW5uV0dFc1ZEempZRlJra0EzU1FGbEVfYTFGSDNRTFBydFMzR1REMXRkSDdHQmVqM3VTWFVIc1ZadVl3clhsamZIeTBoTVQtdzQ"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "d00f12bce13b187b8076",
-      "published_at": "2026-12-29T21:37:55Z",
-      "publisher_url": "https://finance.yahoo.com/",
-      "source": "finance.yahoo.com",
-      "sources": [
-        "finance.yahoo.com"
-      ],
-      "title": "How Google's Gemini hack is a 'double-edged sword' for AI adoption",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX0lmWkxrYkxtRDhNWUh3OG85cmUxaUJ4cmZPaFV5ell1MG1SNm9xWFBKQ0hVM2R1eHc5dHFTUlJiUktHakZSajNxYjR4cEJIYzBXZkw1eFo2cDhMWVh4bWl6Z294ZHdKSW1NS0ItN002MXRiR21jR2IwX29aYzEtbVctNk55aThSM1dkRHBDSGlFYmZvcFQ4QVppRFBIUFYzbUxId0Vibk5aaEQ3Y3dB"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "5e5bb23b9472a7f8a9be",
-      "published_at": "2026-12-29T21:34:43Z",
-      "publisher_url": "https://www.bloomberg.com/",
-      "source": "Bloomberg",
-      "sources": [
-        "Bloomberg"
-      ],
-      "title": "Watch Hacker Steals Google Gemini AI Code",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ3k2NUJhbGxLRk1VdmEwU1ZHZEtnUmlJTDlaTXg5cVpaNmNxMGJuQ2VENG5DbG9UX0ZnMUNkcS1aUGRjcVhjVC1ja1Q0Qnlvd1pjNThHUlBwZDRwcVo1M0Nsdk1xR1FQZW5YT2loajg0WlJUUjhFRlltSWYta25YX3VsZFRDekZjOGFlUEhJWXFrODFw"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "aa03e1b10af2e7d918d0",
-      "published_at": "2026-12-29T21:34:16Z",
-      "publisher_url": "https://www.cnbc.com/",
-      "source": "CNBC",
-      "sources": [
-        "CNBC"
-      ],
-      "title": "The AI trade got us into correction territory and is likely to get us out, says Adam Turnquist",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVXlrTVNmQWIzbkFvdllhdTNqbXlPcEZ3bjRvV0JvV1JxeUpYY2dMd2lhbEZnbWgyOS0yVEpFUjJNb0JmODIwWC04dWREdFFaLXJFMHVjTkdQUUoyQndId24zYkdFblhOZGd6OTc4VTNOalB2ZWhlWUFwTFpoUEVXSFdqZC15ZTNUcUhKMEFOdUVhaUM2LUNWSDBSNWZFRDFLSDRCM2k3aTdBeEI5VXQ1QUhMZVdIUHd2MnhSajVKcjVhaEpVUUw2UnFRQXlHS21Ob0E"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "4cb1f18d5922bdd95b5f",
-      "published_at": "2026-12-29T21:31:26Z",
-      "publisher_url": "https://www.nytimes.com/",
-      "source": "The New York Times",
-      "sources": [
-        "The New York Times"
-      ],
-      "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRF9JZHV3Y3lSTk00dlU0ZllXUDRYT2czSnRjaVhKeHJacHFMVFlpLU4tUVdxVUxJV1dQdmIyTFBaYWVYM1RNMmlQOGtUcHlJOTNGZ01TMWZXdEJxYzZwMUdha0VRUEZDZkVYX204endNZHBzRnJ6YVoydnVYLW1wbVF0UkJaVVlLSXpPaGFVV3lFeFUtR3Nj"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "Copies of code from Gemini 4 Hydrogen and Carbon were stolen via “a vulnerability involving an employee credential,” Alphabet wrote in an…",
-      "id": "f00d9641c9baf77a50e7",
-      "published_at": "2026-12-29T21:30:28Z",
-      "publisher_url": "https://gizmodo.com/",
-      "source": "gizmodo.com",
-      "sources": [
-        "gizmodo.com"
-      ],
-      "title": "Two of Google’s Most Powerful AI Models Were Hacked Over Christmas",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQazQzcTZ4N2ktTUxURGFzZEhNakdIRVZFM2VPbE16X3UzRWV1T2FuQkhFRmtxUGNmYjZGUWs1dFYxOTFNR2QxbHVZODQ5NGVwd2w0OVh2TzRwc1VlM0o2WDNYMThBSzhNaVBHcWVRWU5DZnE0V1Y5OUhaYkF3MXR6SGRqdzJTc2k0QkktUUs2U0tpMFowME1RT2loc1Y"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "8b4e48a6387f605bc99d",
-      "published_at": "2026-12-29T21:25:06Z",
-      "publisher_url": "https://www.cnbc.com/",
-      "source": "CNBC",
-      "sources": [
-        "CNBC"
-      ],
-      "title": "Transparency in AI tools is critically important, says CrowdStrike's Michael Sentonas",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRzBnMG5KSlF5aWN2TnhFYVh1b1dDMko0ZWZfeUJTcXA1bWIza0liYzN6OEZ6QTVFcEc5YUpMSUdnTXdwWWo0RnktYWlWYkpTaGpBRlBiMkNvQnZaaWdaeTJUNFNKQ2Vac0MzYWpFUUc0NVlHWHZKSjZ2aUs2T01USEZEZzE1aDJpT3FycWN1RGx1Wm9pcEFRNVNBZ3k2SUpRNlI0NV85cEFucVlXQk9rMUg1S3RlUmcxLWlkMXRZUDB3X3ZU"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "5529d0a7d40077fa3ff1",
-      "published_at": "2026-12-29T21:22:51Z",
-      "publisher_url": "https://www.nbcnews.com/",
-      "source": "nbcnews.com",
-      "sources": [
-        "nbcnews.com"
-      ],
-      "title": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZFZsUkI4ajNFcjdDZzFsZmI2MkdOTkZNVFhHd29UVkg2cTU4M3Z0RTdIUXk4RVZESlh1b05DLTlZemNISWI2Uk53S1N3Zm5kZnZNTm5zOE5oV0ZSelhOQkJ2MG92WEpxOTVSY1g1VEIzSWFHdFoycV8tb2ozM013aVVJRHRMbXlaRTQxc29Pa0dmNlN5Wk5TeXlGd1hQSUFSU0pUNXdMaUp6UzRrbkQ3WQ"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "f7330157948b8d02e618",
-      "published_at": "2026-12-29T21:15:07Z",
-      "publisher_url": "https://www.cnbc.com/",
-      "source": "CNBC",
-      "sources": [
-        "CNBC"
-      ],
-      "title": "Bernstein's Roosevelt Bowman on maintaining exposure to AI trade in medicine, manufacturing",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaWZsdTJpM0JNVTFsNWFGd05LX1FXcXJQQnZDeHBuT2F6YkI5Z3VGZWh2d1RhLVZYYktVdEIzZUxHWWlsQnNVZm1tNmxsVndOU1lleVh5S0ViZEVsc18xOUhvVGh6ejV5a3JjQUpzaUo0VE52ajdDTFhhTnVXdGZDdEtCWGFCUlRodGMyNHJvMG9XaDhWMElEZEJ1aFk5ZXBjWWhoX2VHOS1MS1UtYVgwMTFDdTl0QUdZeWdPSFh5YjNydUpiOUlWRjBTdC0"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "6ee97bfeb75730f7c740",
-      "published_at": "2026-12-29T21:14:00Z",
-      "publisher_url": "https://www.theguardian.com/",
-      "source": "The Guardian",
-      "sources": [
-        "The Guardian"
-      ],
-      "title": "New AI tool spots heart inflammation years before it can cause heart attack",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVGpZWFJDN0h0SUZfUWEwcDFZT044LUhhUFpZcHgtMzM4WVZUdWM2azhHakxwempBVXRESXNCdmJRMmFQMGRyOUpiOTZld0xfalRJLWVVSHQxQkhNT1haNGl0ME9KMUtsUHlsUVlMYWVab0cwa1c4UGNtVVpBU3JhbEI5aVV1Qm9zdXU0YTFoNTI5WTFYWTQwWEF1OVF3UkVTOVRQTTAzM1AwNVpLN2NLM0dreTlKMjdDTHVmLVlPV1Y"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "The new legislation creates parameters on how students interact with AI and technology at home and in the classroom.",
-      "id": "44a4ee760466f3b2972a",
-      "published_at": "2026-12-29T21:06:00Z",
-      "publisher_url": "https://www.kpbs.org/",
-      "source": "kpbs.org",
-      "sources": [
-        "kpbs.org"
-      ],
-      "title": "New state laws establish guardrails on K-12 student AI and technology use",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYXJlcjZvRXBldFFHbS1KQWYxbk9BVDhZUHRKYUdGRVc1Vm5vNEVxLXFVU21mYndEa3dCakJrVVVkWUxMRFhuUm40NnpzMG03LUlsTDUxZ29hYUFYQW51Q2NNM0dXVE1VdS1LNW1ZaTBnMWx2RXVQQVhlLW5reGFydndKM2hzMHdFd01GMVNCY3dEeHJBMjF2eWJscXdGZEhPTnA0LXRXakd5THRzdWdoeHJFbzE2Zk5IREctSA"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "The policy took effect in September, though Sony didn’t notify players until this week.",
-      "id": "ff0786c3b171933df3a8",
-      "published_at": "2026-12-29T21:02:38Z",
-      "publisher_url": "https://www.cnet.com/",
-      "source": "cnet.com",
-      "sources": [
-        "cnet.com"
-      ],
-      "title": "Your PlayStation Data May Be Training Sony’s AI",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MUllBS24yS3NjQ1RoOC04dFdaMDFyTENwU2lZZW1UcGJGWnZfUkNxV0NwY2xwVGt1cFF4WHlZOFdMcHdicm5xdVhoQ3d5ZmlfTTllTjJfanpUc2VHeGo4TEN0RTZuS3JpT0pXQlI5a2EwaDNHUnc"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "4f166f5ba3070b2e6983",
-      "published_at": "2026-12-29T20:56:00Z",
-      "publisher_url": "https://thehill.com/",
-      "source": "thehill.com",
-      "sources": [
-        "thehill.com"
-      ],
-      "title": "Sanders invites AI CEOs to testify before Senate Health panel",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeDRKZDFHYmxoX2ZhZlFGUHFRdU9aeS05c21mNWNxMTNqOGZERU9nUnJBWGd2MmJtRV9uZWlYeTYwM2Y2VS1WaFhHVHpxbXVDZFlPRXVRM3N1RXBjdEx3TFhjcnpUYXpIcW1DTGZjSkhWSGJUbzRHV19zY3c2WjAtMEZiaURPWGMxak1aaXVkZWdGeVZxcWliQkdHRWV1Z3PSAaQBQVVfeXFMTklPc09RYUd5V2RyczhSb0twTnYtNjJreUZFTnBsT0lqd0tzV2p5MVhIU0ZqeUJ6cFhGNkJmYmljd3FTdk5zck9aOGNFb3l1RnBWRTdaMnV0YXZIQ3pESHotc2w1alIzd2hBclJhQ0FiNUdvMDA5ekpjWmRQT2oyczVScFRUeGZicDMwLTJGdTUxYzZPVzVkUThCMDIxY1phdldQVmg"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "9f6b994816dbec571d16",
-      "published_at": "2026-12-29T20:47:01Z",
-      "publisher_url": "https://www.abc.net.au/",
-      "source": "abc.net.au",
-      "sources": [
-        "abc.net.au"
-      ],
-      "title": "Google says Gemini AI code stolen by hackers in potential world first",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZmdEMEhCWkZhSlBhR1pJNnF5b2VSbTY3ZkxvQ3M0YVM1UEpoaW9fRkhGQTA4UTUtVnVoOVFQa2dYbGM4UklPakJlMUQ3VlRiQnplMjdhSlJVVTRtNWpyT0MzeHp4dGJZSVZYUzNKcW44bktya2FNamwyTWFaTVg5QnpGelU4Zw"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "b14abf4c3e5d03bbb506",
-      "published_at": "2026-12-29T20:42:51Z",
-      "publisher_url": "https://www.nytimes.com/",
-      "source": "The New York Times",
-      "sources": [
-        "The New York Times",
-        "seattletimes.com"
-      ],
-      "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "a96907d78dcacb21ce72",
-      "published_at": "2026-12-29T20:37:20Z",
-      "publisher_url": "https://www.morganlewis.com/",
-      "source": "morganlewis.com",
-      "sources": [
-        "morganlewis.com"
-      ],
-      "title": "Illinois Proposes AI Employment Notice Rules",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa1FKN2pUUHdTQ0Y0NlY5Yjg1ZVFWbVFTZTVndk5zWjNZcUVZRjh2cnBkQTNQcDQxQXpIemtfVFJJSHVvbG05R2VWVFVfWVRzb2JuR3RPZlRRMFF4MWhocEVKbVlFR3ZHdmowdHR3MXBjTGxMV1RGY2xVaHE2emxjMVBaZUxCT3YzRzlJY3BB"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "Google confirmed a hacker stole code from two Gemini models over Christmas but hasn't disclosed whether the attacker also got the weights.",
-      "id": "79c1c312b10b5c55d204",
-      "published_at": "2026-12-29T20:34:57Z",
-      "publisher_url": "https://decrypt.co/",
-      "source": "decrypt.co",
-      "sources": [
-        "decrypt.co"
-      ],
-      "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUkkyNlA2VlVRQ0ptUjRfWFpIUlNyOWFlZl93bE1qdlVQbkx0UHpSQ1lsd2pWTnJLOWNYOG5pOUlDRXBZNzMybXk5N0E2VHJ5elZtUUZpRDNYQ1RuNE8wc2xHVTZvUUZDRktvRVZhRnluYW93b21QbWtKVTBGZ1hfc3lzZ3VsZ2lkQ2ZkTDluNU9VZw"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "cdfc2f627c28c1553838",
-      "published_at": "2026-12-29T20:31:26Z",
-      "publisher_url": "https://moneywise.com/",
-      "source": "moneywise.com",
-      "sources": [
-        "moneywise.com"
-      ],
-      "title": "Google says a hacker stole code from two Gemini AI models in first-ever disclosed theft from a major AI firm",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbmtSSGctR25ONXpYVHdLQzVZaUt6d29HMlVKT1dGQlpIcGxWNUh0V0xkT0dRWEdqQ0RsMlVQdEFaYnpaOHB3cWJsX01qek5abm9SWGxFN01WYklYbFVnNzN5clQ3NU9WRW9uZy1NUmFLTmhqSzV1dE45ckJxakVWTmppRFNRUkpJYzEyTS02bEY"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "c9eb4cefba8ed68e8027",
-      "published_at": "2026-12-29T20:29:48Z",
-      "publisher_url": "https://www.housingwire.com/",
-      "source": "housingwire.com",
-      "sources": [
-        "housingwire.com"
-      ],
-      "title": "The AI risk in real estate is not aesthetics, it is accountability",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMklFR3YtT3FpU2hPZmdTWmNOM1o3Z2F1ZFVnNmV2MGlUUTJ3MUh6aFNDNTlfUFZKRzBEcW5mZy1YRnVYR1hyZkx2dEVxajVqUkE1ak1paVZBM0hQTEl6ZENoU2R0OTU0c0owM19hUEh4N3k2NnJvOWx2cDlQU1F3bmhZRUM"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "5409fe2537337a1ad00d",
-      "published_at": "2026-12-29T20:25:06Z",
-      "publisher_url": "https://legal.thomsonreuters.com/",
-      "source": "legal.thomsonreuters.com",
-      "sources": [
-        "legal.thomsonreuters.com"
-      ],
-      "title": "AI in oil and gas legal: 3 questions for General Counsel",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX1NYMlllb0pOX2ROTTNuLUFWaFgySHhlQ1VqdmtxZjF2MmdGVkRIMGNhZXp6Z3Z2VUpYSWtDRFBTdG5ZU2R0SkJpZUtYeFdpVk1BVXdOdGhTSDlIUEtVTFJxc1oxMkFKX3A4cDN1SFFLV3BobEhoMDd2ZnhCNnBWaVdHQUxmZE5Jb3NqU3RfV3c3NTloMVBBLWVB"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "Online grocery and fulfillment platform Everli says it will begin offering autonomous shopping powered by artificial intelligence (AI) agents. The Italian company…",
-      "id": "74327a7a7a617a53c6d7",
-      "published_at": "2026-12-29T20:19:48Z",
-      "publisher_url": "https://www.pymnts.com/",
-      "source": "pymnts.com",
-      "sources": [
-        "pymnts.com"
-      ],
-      "title": "Everli Opens Online Grocery Network to AI Agents",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTklnbVhuYUtuLXZmY0ZaSGdUcFdQUUdxZXBMVWtDM3puVGxLZzhiUmVvandhMTZza1dZTUY3cHhrZERZS01zSVlXWURYQUJwbmRfTENNZ1U1MTJNZGFWbXdyR1pzckc1ZTRlNVZXa1dXSk5nTXA0elFoOTRDN1VrQmJZa293amVwMkYyLVBjYy1ZcTEtYjR0SkYxR3I"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "2c5d1118bd2c11e557aa",
-      "published_at": "2026-12-29T20:16:00Z",
-      "publisher_url": "https://www.nextgov.com/",
-      "source": "nextgov.com",
-      "sources": [
-        "nextgov.com"
-      ],
-      "title": "Predictions 2027: AI goes on a crash diet, federal digital workers get badges and space becomes a construction site",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQZlVwRDl1UzNJc3BhdW5Kc0tnWGpZR2N4ZlI2YVozYXJJODJtUjNkU1gtb2dRVUMzbHhSck1rb2RnMDh3Y2pXS2x4cllnaU9XV3ladUhJWW4zbFhjWUk1elRxMVdCblZyLWtEaWkxZU5rZXdwcWFLZ2duV1dSbV9vWE91cXBySEYzVldWcV9hd1VzOWhTTFZhcHlkTUlqVm9lVnJLdGFWak5mT1M3VVVWaUtqaGNScDR4dERrY0tHVGcwM2c0NE1RX1lORENvMGJ6VGxEMldfSzY3MW1LR2RsSW1DOEtLUHM0WjI0YUdQTUZ6X2dhVTJ0aW1ZaTFsM2ZtLTNKUTBBTXBvYlJDTklxTUU5dEtrRWM"
-    },
-    {
-      "category": "Technology & Industry",
-      "enterprise_adoption": false,
-      "excerpt": "XPeng founder and CEO Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive…",
-      "id": "aedbdae572fdea415c62",
-      "published_at": "2026-12-29T20:15:00Z",
-      "source": "TechCrunch",
-      "sources": [
-        "TechCrunch"
-      ],
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "fa1571a9cdb75e889a0c",
-      "published_at": "2026-12-29T20:13:56Z",
-      "publisher_url": "https://appleinsider.com/",
-      "source": "appleinsider.com",
-      "sources": [
-        "appleinsider.com"
-      ],
-      "title": "Google Gemini models stolen in major AI code breach",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdXU2Q2hXYTJIZU5YS0NLMk14N0N3a3V0SnU0VC1ia2NLVHJ6MjNZaWFzUGVrSm1VcE9GcWh0RUtORUxGaW81WDNFTmJvcERsdTJyRkloV2hQcWg4WkpkUV9zYnVncWtDSjYtSXNYUUNqc0ZIZVBINEhtUDhPdDRzbmpDMDR5NEtoZlVjQVpmXzFxSEVyeGR6MDBR"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "0387adf7d197c4385a22",
-      "published_at": "2026-12-29T20:12:27Z",
-      "publisher_url": "https://www.mobihealthnews.com/",
-      "source": "mobihealthnews.com",
-      "sources": [
-        "mobihealthnews.com"
-      ],
-      "title": "Wolters Kluwer acquires AgileMD to expand clinical AI",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb0U0aWxBc1oxc0FZaXNNQzVQNzdXVjFmTUk1eDg0TjB6RFhqenZfMnJWY1pvbjVSbXlGendXYjFLVml6NHVYb09DNDFaTHJGdHRDNE5Hd1RHUktnNHA5RHZzQmJ4SVY3V0xZWklRdk9oVGxreVFRX0M4ZU1NUTJ5NnFpeDd4NnpSemVIbjZaYw"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "806653950e01b8eb15d0",
-      "published_at": "2026-12-29T19:59:02Z",
-      "publisher_url": "https://www.nytimes.com/",
-      "source": "The New York Times",
-      "sources": [
-        "The New York Times"
-      ],
-      "title": "Photography: An Obituary",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2NneTZtUl9KR3UtUjZ5YW9RQjRVUGV3alFDTHI2RC00bVNvV25KV0JoaWgxbkNTWTJpUnVyYWxPZUtYZ2EzTzBMaGV5MzJzemNXc1BQX201enFaTnFGSmFtNDhSM1JObDN5alY3dXpudHpVdEJSaGZSWUJTdmFIUGowYWI5MjdW"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "7846357892305091033d",
-      "published_at": "2026-12-29T19:58:27Z",
-      "publisher_url": "https://www.ynetnews.com/",
-      "source": "ynetnews.com",
-      "sources": [
-        "ynetnews.com"
-      ],
-      "title": "FBI investigates theft of Google's advanced Gemini AI model code",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MQmVPUUhaeG5UU0hPUUF1d0FOMTF0NDRVLTFaMm9pOUtrVFUyZndlMk80NFN1bHdMaUV2cDZwUmh4Mk00eHU0WkttVVBmNVc5QUplTWhpbUQwYVU5QWhtaWxB"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "9fc7e9956549fdc0fc34",
-      "published_at": "2026-12-29T19:57:38Z",
-      "publisher_url": "https://therecord.media/",
-      "source": "therecord.media",
-      "sources": [
-        "therecord.media"
-      ],
-      "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lZHExTnNWeFo3Z2NyZnVxZWtvd0tGbXNVSHMxbDhiaTFsc1I2RHVSTWR0aHp6TUtHaE1VNXRFWTh3eXFza19hSW9mM0VzLUVIelpsQkdTM3NfY1pPbHJTWEZ2bw"
     }
   ],
   "preview_attempts": {
     "003a1334b6f2f39d7809": "2026-12-30T13:45:04Z",
     "02c566341137225ac47f": "2026-12-30T18:09:46Z",
-    "0387adf7d197c4385a22": "2026-12-29T22:41:05Z",
     "0675195ad8015b6c8dce": "2026-12-30T07:49:51Z",
     "089dfb1b91dfd84235d0": "2026-12-30T10:45:09Z",
     "0b1516937b987f2d8d49": "2026-12-30T13:45:04Z",
-    "0b3c8309f75c38d397b1": "2026-12-30T16:28:08Z",
+    "0b3c8309f75c38d397b1": "2026-12-30T21:45:03Z",
     "0c8f04cb31d6bb5957a0": "2026-12-30T08:32:25Z",
-    "0d341d12386bab288a37": "2026-12-30T16:28:08Z",
+    "0d341d12386bab288a37": "2026-12-30T21:45:03Z",
+    "0d3f90d798fddca16ac4": "2026-12-30T21:45:03Z",
     "10eb76b017575cdc3948": "2026-12-30T03:47:28Z",
     "12a8561959acfcd41c05": "2026-12-30T13:45:04Z",
     "17c378806d8838903055": "2026-12-30T15:44:58Z",
@@ -3506,11 +3286,11 @@
     "1c799694f6bb003a3d5f": "2026-12-30T10:45:09Z",
     "1cf2637efad7c75ae110": "2026-12-30T05:45:06Z",
     "1fe850f1cb20e07913cb": "2026-12-30T05:45:06Z",
+    "21bf55d2a6c1fc8566e2": "2026-12-30T21:45:03Z",
     "22937e193e772546b0a6": "2026-12-30T18:09:46Z",
     "23377cbc152ceb11352a": "2026-12-30T19:44:59Z",
     "23a3a537d26c69f204c7": "2026-12-30T10:45:09Z",
     "243a4ab6a9d11729f18e": "2026-12-30T10:45:09Z",
-    "2c5d1118bd2c11e557aa": "2026-12-29T20:26:40Z",
     "2d4237a93ba053f19d73": "2026-12-30T13:45:04Z",
     "2da712819560f3cb9a28": "2026-12-30T10:45:09Z",
     "2f11f18a835b1df26d09": "2026-12-30T18:09:46Z",
@@ -3527,17 +3307,12 @@
     "489912f2c25e6721a4e0": "2026-12-30T07:45:09Z",
     "490c34bd7e9cce67813b": "2026-12-30T02:45:03Z",
     "49a29fc9a0fd2a9b4741": "2026-12-30T19:44:59Z",
-    "4cb1f18d5922bdd95b5f": "2026-12-30T16:28:08Z",
-    "4f166f5ba3070b2e6983": "2026-12-29T22:41:05Z",
     "520924f58ba9cb5096ed": "2026-12-30T10:45:09Z",
-    "5409fe2537337a1ad00d": "2026-12-29T20:26:40Z",
     "543445763e201d23a540": "2026-12-30T02:45:03Z",
-    "5529d0a7d40077fa3ff1": "2026-12-29T18:07:53Z",
     "557e6c6b3cf4ab67a4c9": "2026-12-30T16:28:08Z",
     "594858ffcb4e6849fd8a": "2026-12-30T07:49:51Z",
     "5bc3243a82582583e0dd": "2026-12-30T08:32:25Z",
     "5d7a7850841170d32d80": "2026-12-30T07:45:09Z",
-    "5e5bb23b9472a7f8a9be": "2026-12-29T23:30:03Z",
     "5f6900fa631b9d9e9516": "2026-12-30T11:20:57Z",
     "5f73dcbf1253d863bc87": "2026-12-30T18:09:46Z",
     "60974180c80e874019ea": "2026-12-30T15:44:58Z",
@@ -3553,45 +3328,39 @@
     "6cfd5443119e49d0a445": "2026-12-30T19:44:59Z",
     "6d209b4f422d2dcc4097": "2026-12-30T18:09:46Z",
     "6e76bd188f10ed4114f3": "2026-12-30T18:09:46Z",
-    "6ee97bfeb75730f7c740": "2026-12-29T18:07:53Z",
     "6f43aecce4a48ceaa729": "2026-12-30T05:45:06Z",
     "7520c1960c60d57ae1f8": "2026-12-30T08:32:25Z",
     "75b87d6c93734747725c": "2026-12-30T19:44:59Z",
     "75bda9382798173937fe": "2026-12-30T18:09:46Z",
     "75fe5f2e131c54b4d559": "2026-12-30T19:44:59Z",
     "76968c722b28fb4c3e1f": "2026-12-30T18:09:46Z",
-    "7846357892305091033d": "2026-12-29T22:41:05Z",
     "7ce228d09f7d9a1ac651": "2026-12-30T07:49:51Z",
     "7dd107ecffad88acda4b": "2026-12-30T19:44:59Z",
     "7e00291180f8d76ca331": "2026-12-30T03:47:28Z",
     "8402993b396d168d9ca4": "2026-12-30T16:28:08Z",
     "84bdbcc94522a3718703": "2026-12-30T18:09:46Z",
     "85969a682a1fd90f6cd4": "2026-12-30T19:44:59Z",
-    "876433521f8710a78180": "2026-12-30T18:09:46Z",
     "87a111858a69173eed06": "2026-12-30T18:09:46Z",
     "88459860e6570a76cf66": "2026-12-30T02:45:03Z",
     "89a79ea10feb7954137e": "2026-12-30T07:45:09Z",
     "8acb0f58b718222d390c": "2026-12-30T19:44:59Z",
-    "8b4e48a6387f605bc99d": "2026-12-29T22:41:05Z",
     "8dc4bcbe3a2a1eca414a": "2026-12-30T19:44:59Z",
     "8f9386960c66b2fe8abd": "2026-12-30T07:45:09Z",
     "8fc7650626f111739fd9": "2026-12-30T18:09:46Z",
     "903ed44a12b9f66200b5": "2026-12-30T18:09:46Z",
     "914c7356399801105994": "2026-12-30T18:09:46Z",
+    "93a7cff3e5e49c2fd923": "2026-12-30T21:45:03Z",
     "9574a37ef1ad0baea5b1": "2026-12-30T10:45:09Z",
     "9b0896459225b24b694c": "2026-12-30T13:45:04Z",
     "9b47769de87993d3372c": "2026-12-30T10:45:09Z",
     "9b48f65b509d777b8c9b": "2026-12-30T10:45:09Z",
     "9b5268625ee4c14e5098": "2026-12-30T18:09:46Z",
     "9f5a2a9304b70e5c13ca": "2026-12-30T07:45:09Z",
-    "9f6b994816dbec571d16": "2026-12-29T22:41:05Z",
-    "9fc7e9956549fdc0fc34": "2026-12-30T18:09:46Z",
+    "a52aee69d2c2bc9ae811": "2026-12-30T21:45:03Z",
     "a5d93ef0ba8b663fcefe": "2026-12-30T19:44:59Z",
     "a796ad2aa11729edeadf": "2026-12-30T19:44:59Z",
     "a905f11264a29fd428a3": "2026-12-30T13:45:04Z",
-    "a96907d78dcacb21ce72": "2026-12-29T22:41:05Z",
     "a96a1afd48f1c965e19e": "2026-12-30T02:45:03Z",
-    "aa03e1b10af2e7d918d0": "2026-12-29T22:41:05Z",
     "aa65348801244655efc8": "2026-12-30T13:45:04Z",
     "acfc8ddeccb24949b01a": "2026-12-30T19:44:59Z",
     "b01a81007466a450e599": "2026-12-30T07:45:09Z",
@@ -3601,28 +3370,25 @@
     "b7b4cd2ca790b7ebc5ea": "2026-12-30T18:09:46Z",
     "b83908860e4df70eeb73": "2026-12-30T19:44:59Z",
     "b8ccbf09b4f1cd8270b9": "2026-12-30T15:44:58Z",
-    "bd14ebb980274908c068": "2026-12-29T23:30:03Z",
     "c1baf063c26e78e10f44": "2026-12-30T07:45:09Z",
     "c4fe41efaf53302f4a6b": "2026-12-30T18:09:46Z",
     "c64fb134efd415350fd7": "2026-12-30T18:09:46Z",
     "c7c7924a5d9de6885594": "2026-12-30T19:44:59Z",
     "c899f86668db3823c553": "2026-12-30T07:45:09Z",
-    "c9eb4cefba8ed68e8027": "2026-12-30T18:09:46Z",
     "cb68940bb67e5db42f28": "2026-12-30T02:45:03Z",
     "cc5e54d57b73c343be8e": "2026-12-30T10:45:09Z",
     "cce8997353739cf2f854": "2026-12-30T15:44:58Z",
-    "cdfc2f627c28c1553838": "2026-12-29T23:30:03Z",
     "ce3f34667fcbda35926d": "2026-12-30T19:44:59Z",
     "ce4b2836cf2691ecf1b7": "2026-12-30T15:44:58Z",
-    "d00f12bce13b187b8076": "2026-12-30T18:09:46Z",
     "d1caec35a6206c7a4731": "2026-12-30T18:09:46Z",
     "d1faa824e60416d5b102": "2026-12-30T18:09:46Z",
     "d895a931347dfde0bfc6": "2026-12-30T18:09:46Z",
     "de642a447140d477cca4": "2026-12-30T19:44:59Z",
     "dfa4251451a3c2e8531e": "2026-12-30T18:09:46Z",
+    "e029afb700361eda6b7d": "2026-12-30T21:45:03Z",
+    "e1801d68089fd88ca77d": "2026-12-30T21:45:03Z",
     "e1df670e504349c415c2": "2026-12-30T18:09:46Z",
     "e1e26d5cbe4a10b82578": "2026-12-30T07:45:09Z",
-    "e39889d63772ec190940": "2026-12-30T02:45:03Z",
     "e4217c91296143df7413": "2026-12-30T15:44:58Z",
     "e6af3d631e18e24d2335": "2026-12-30T03:47:28Z",
     "e6ee6eb4eb61ff6d3ddf": "2026-12-30T03:47:28Z",
@@ -3635,11 +3401,9 @@
     "f3837fd6a66960f4b87d": "2026-12-30T10:45:09Z",
     "f4c19d5fd535082777bf": "2026-12-30T13:45:04Z",
     "f5640aca245ed9b83e85": "2026-12-30T05:45:06Z",
-    "f7330157948b8d02e618": "2026-12-29T22:41:05Z",
     "f8869140aac956f6a39d": "2026-12-30T19:44:59Z",
     "f9154c5a9004b3aaabb0": "2026-12-30T08:32:25Z",
     "f92382ae3e3f0fc5721c": "2026-12-30T03:47:28Z",
-    "fa1571a9cdb75e889a0c": "2026-12-30T18:09:46Z",
     "fa691980e1d41dbefc13": "2026-12-30T13:45:04Z",
     "fb2be973039a5c923a9d": "2026-12-30T19:44:59Z",
     "fdb5c3075eead4e3a158": "2026-12-30T10:45:09Z",
