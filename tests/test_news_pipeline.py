@@ -560,6 +560,32 @@ class NewsDeskTests(unittest.TestCase):
             self.assertEqual(n.parse_feed(rss, "Google News", NOW), [])
         self.assertIn("excluded_publisher=1", log.getvalue())
 
+    def test_excluded_newscientist_cannot_reappear_from_direct_google_or_cache(self):
+        self.assertNotIn("New Scientist", n.TRUSTED.values())
+        self.assertNotIn("New Scientist", n.SOURCE_HOME)
+        for url in ("https://newscientist.com/article", "https://www.newscientist.com/article",
+                    "https://news.newscientist.com/article",
+                    "https://www.google.com/url?url=https%3A%2F%2Fwww.newscientist.com%2Farticle"):
+            self.assertEqual(n.canonical_result(url), (None, "excluded_publisher"))
+        direct = story(url="https://www.newscientist.com/article", source="New Scientist")
+        opaque = self.google_story("newscientist", publisher_url="https://www.newscientist.com/", source="New Scientist")
+        for blocked in (direct, opaque):
+            self.assertFalse(n.fresh(blocked, NOW))
+            self.assertEqual(n.curate([blocked], NOW), [])
+        self.assertEqual(n.preview_candidates([opaque], {}, NOW), [])
+        allowed = story(url="https://www.reuters.com/ai/article")
+        allowed["sources"].extend(["New Scientist", "NewScientist", "newscientist.com", "news.newscientist.com"])
+        merged = n.merge([direct, opaque], [allowed], NOW)
+        self.assertEqual(len(merged), 1)
+        self.assertEqual(merged[0]["sources"], ["Reuters"])
+        rss = b"""<rss><channel><item><title>AI story</title>
+          <link>https://news.google.com/rss/articles/newscientist</link>
+          <pubDate>Mon, 28 Dec 2026 19:00:00 GMT</pubDate>
+          <source url="https://www.newscientist.com/">New Scientist</source></item></channel></rss>"""
+        with redirect_stdout(StringIO()) as log:
+            self.assertEqual(n.parse_feed(rss, "Google News", NOW), [])
+        self.assertIn("excluded_publisher=1", log.getvalue())
+
     def test_editorial_summary_requires_explicit_origin_and_permission(self):
         with TemporaryDirectory() as td:
             root = Path(td)
