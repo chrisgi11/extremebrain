@@ -15,6 +15,21 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWDZkQWRILWc0T3VrU3NsYlg0Z1ZBd1c2VmRNamtBU0kxdzdFT1pSUWhFR214Y0dZSmVBMFlBU0d6cWRyTmw4aUtwLTdzUXdvQllCall4Z3JLZF85SDBfTm9TX1oyWnVqTWFCQU1wNkt6RXd0QTdodGJWdW5xbWViTElGRDI4Szh6Tm5aeHcxc3ROMC1jWjQtYTVEVm5qTUMya0RNLWx6V0NKX2xGR0pVQXBnd2Fzdnc2MVE"
     },
     {
+      "category": "Technology & Industry",
+      "enterprise_adoption": false,
+      "excerpt": "Nvidia stands to profit from a $250 billion chip order, but the bigger winner may be the customer placing it.",
+      "id": "0a507287b29ebdbf1c61",
+      "published_at": "2026-12-30T21:15:01Z",
+      "publisher_url": "https://www.fool.com/",
+      "source": "fool.com",
+      "sources": [
+        "fool.com",
+        "nasdaq.com"
+      ],
+      "title": "Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSmVabXExMGNVQ0drVjhEc24xV0oxRVpGTHlfajcwM2k0cUFkM3Y5WG9yU2NzYlNPVDRJcVE3bm5fTGNLOWpGaUtWcnFRR0ZCOXQ4RDJRQ2J2eXA2a3JWVC1uSUFxUC1rMms2WWNlSU9HVzNEeVlhNGlMZ3ZBYmRQNHZOQ3NWclpvZWJtaU5WNkM4U1o2TWwxU2xqYjVmbjktT3B5UWlPQ3dtLWIydmgxb0tlTF8tX2RQRHJqd2FSbFV6bFRSTnBvVjA5SWM1SkU3S0E"
+    },
+    {
       "category": "Security & Policy",
       "enterprise_adoption": false,
       "excerpt": "",
@@ -51,11 +66,26 @@
       "publisher_url": "https://www.fool.com/",
       "source": "fool.com",
       "sources": [
+        "finance.yahoo.com",
         "fool.com",
         "nasdaq.com"
       ],
       "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbk0zamg5cUo2Z0ZrblMzQkpRQ2piV0pGeWhBQVMxcDN1OWhTeElmaG0tMVBjYlhrbVZqNVZQRnJEbFVnYVhYcFMzQ1ZzT1ZkbWFGdmFCRDVyanlRYjJJMkN1UG85ZkhBM1VLMHQ5QmJtdGxGczBaV09PRTBHOTh5aWpWaHR0ZEpNcVk1ZTRsSGxGWjRxMVAwMmxvUHBSZXBKRkVBQVBVZ09IXzd3TGE0Zg"
+    },
+    {
+      "category": "Technology & Industry",
+      "enterprise_adoption": false,
+      "excerpt": "Nvidia's revenue keeps climbing, yet its biggest customers are quietly building chips of their own. As AI shifts from training models to…",
+      "id": "951b7f48d2f947fc7732",
+      "published_at": "2026-12-30T20:15:00Z",
+      "publisher_url": "https://247wallst.com/",
+      "source": "247wallst.com",
+      "sources": [
+        "247wallst.com"
+      ],
+      "title": "Nvidia’s AI Chip Dominance Faces a 2027 Inference Test",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVmNjV1ZpNFd4QkJ1RklRRjQ3NDQ1Mnl4b2wwUTZWOXNoU0NyUDFnY1Fsc21iVmdUc3RRc3VTRWpHV3RWMURMd3Rfa1NfeU5FUnhDbWgybTVobzBIbTVyR1VVSl9CdUk3ZzM3VTdDRHJVMnFJclpDc1F1aEFlYU1Jb3o5SUdWUnJwcXgxQnlJS2kxYW1wcDBfYm9fRjJ6Zw"
     },
     {
       "category": "AI & Research",
@@ -294,6 +324,20 @@
       ],
       "title": "Cryptography Firms Flooded With Requests After AI Warnings",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQXFBWjgwOWpGN3FaV2tQLURzWGdxc2RsQkYzVF9LRGxidS1UUUxaRmpxcnI2OEtrMFZPT0p6RC1hQTJqMmM0dE5kTVBOZmN1VXpablFDUUlZSGJWQmpjcXFNNWN0Q3ZYSF8xcVI5YndpWi1mcUM2SmVKMmpoNUpXVDVKMFhGbWI0bFpYejZQeHFxb0JKcWRyREhqeXUyd190QWVV"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "Noem Chomsky argues artificial intelligence is a souped-up text predictor creating only the illusion a machine is thinking, not a system that…",
+      "id": "563e8640562d7a9efa36",
+      "published_at": "2026-12-30T18:27:45Z",
+      "publisher_url": "https://www.foxnews.com/",
+      "source": "Fox News",
+      "sources": [
+        "Fox News"
+      ],
+      "title": "DAVID MARCUS: What Chomsky and ball bearings tell us about so-called AI’s future",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV09palJiTFkydEd5TlN2UGUxTmNHX3NpN2c5MmFmMWxmTDVXaTNKbVJ1U3A1OXBjM0h1RW9rTzhQVUdOQUs3cmowVENKbHVFUzhTNndqaEROUFlVQ0tEbnVsd0VRSlZUVFQ3R1JDbUpiUUtDWV9IOV9MYmF2Xzk3M0h0MXlNOXZleXhGU1pva25aeTUwWHBCYkNvUzRtNlJJeXfSAacBQVVfeXFMT2hSRjFvVjJiOV9QSUhXVmNEOHpnMTFsLXZLOXZQYXEyZUJDdklHTE9QVlZfOTZQRHIwZURmMGY2NjdCX1VpTEdhS0puOHk2WFZjcTBSRTRvMHRkZUpRa2R1Q2xxajdreUo0YnlpYkVadWlxdWlOWjFiZ3lBb3lIaFBoTGZicDg0U0dXZHJWX25lUUhMaWg3NHlsbUxySDRZRWJvWHgtbXM"
     },
     {
       "category": "AI & Research",
@@ -3222,49 +3266,6 @@
       ],
       "title": "The 3 Modes of AI Use and Which One to Avoid",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWU5veG9HbWRFWUFxNGdKZjdoVG1qVF9UdUFjTENMT0JfelJvWUtkcDhZdTdLVVI5dVZCXzJyZWluYXdEUTktRUpDUzFMOXNROHVXRWJOTHp6LUROeFhsZzdNLW85ZE5QamRXc1dLbmlGSWVCakw4N0JwMW1pdm1yRkR5bmVkZER5"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "490c34bd7e9cce67813b",
-      "published_at": "2026-12-29T21:57:00Z",
-      "publisher_url": "https://www.theguardian.com/",
-      "source": "The Guardian",
-      "sources": [
-        "The Guardian"
-      ],
-      "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0k1SUFYZ1VfYmFJaTB2bW5oWVYzcUZIRzVFcjdxaTZmYU8tLUluckJpQTl2Z0wzUzZib1RJdFprYWI4bms1UEFQak5UQjk0TEVQa3ZqNnFaM0hVZUUzS1BNMkNDSW84eXFWeEZuODdHbjZLaHM2UExrTVVMZW5ZUXhyV2ROeTFiSndsT2RhdUVpY2paS2Y3NkVPRVN0VDJPcmJr"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "191346b8922dfefd13bf",
-      "published_at": "2026-12-29T21:50:00Z",
-      "publisher_url": "https://www.nasdaq.com/",
-      "source": "nasdaq.com",
-      "sources": [
-        "fool.com",
-        "nasdaq.com"
-      ],
-      "title": "3 of My Favorite AI Stocks for 2027",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpdHlqamdBVTI0U25pOC1UYUNWYzFZNWk3dzd3Tl9rQ1hvSWZvY1dwbU96eWR2ZjgySE9TNV81d3ZISndCdU9NR2JrbmxFS1c5N2pKT1ZCRG44V0t3VXJUTFprcE1NRm5uTExTNQ"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "fb2be973039a5c923a9d",
-      "published_at": "2026-12-29T21:48:35Z",
-      "publisher_url": "https://fox11online.com/",
-      "source": "fox11online.com",
-      "sources": [
-        "fox11online.com"
-      ],
-      "title": "Green Bay hopes survey will help shape policy on AI use in city-funded art",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWDdwYm5rV0FzUDRxQW5pRWhNNy1LVnlMd29DZkdwdlVzQzBGRmhNVG1VR3NnR0JIUVd1UTJCVFVEYXNXS3RmeFhDTHlhSXBEU2dSOFRnc2YyX01sTlJvMVd0ajJEektFWmV2cGVSaXA1M1lrRzFEUkNIYmpBdTg2UDZKS2Z5b0d6VXRHSlM2a19icGh2OXJMSHBtb2ZkcnZjdDRBS1Y3U0RMOUVDMnVjX3VZYUVLUXhkeDc4"
     }
   ],
   "preview_attempts": {
@@ -3281,7 +3282,6 @@
     "12a8561959acfcd41c05": "2026-12-30T13:45:04Z",
     "17c378806d8838903055": "2026-12-30T15:44:58Z",
     "18b3c5c6c2847d054d36": "2026-12-30T10:45:09Z",
-    "191346b8922dfefd13bf": "2026-12-30T02:45:03Z",
     "196040360daae735d903": "2026-12-30T07:45:09Z",
     "1c799694f6bb003a3d5f": "2026-12-30T10:45:09Z",
     "1cf2637efad7c75ae110": "2026-12-30T05:45:06Z",
@@ -3305,7 +3305,6 @@
     "412ae19066a9d978b883": "2026-12-30T15:59:05Z",
     "44555be415a8984aac09": "2026-12-30T08:32:25Z",
     "489912f2c25e6721a4e0": "2026-12-30T07:45:09Z",
-    "490c34bd7e9cce67813b": "2026-12-30T02:45:03Z",
     "49a29fc9a0fd2a9b4741": "2026-12-30T19:44:59Z",
     "520924f58ba9cb5096ed": "2026-12-30T10:45:09Z",
     "543445763e201d23a540": "2026-12-30T02:45:03Z",
@@ -3405,7 +3404,6 @@
     "f9154c5a9004b3aaabb0": "2026-12-30T08:32:25Z",
     "f92382ae3e3f0fc5721c": "2026-12-30T03:47:28Z",
     "fa691980e1d41dbefc13": "2026-12-30T13:45:04Z",
-    "fb2be973039a5c923a9d": "2026-12-30T19:44:59Z",
     "fdb5c3075eead4e3a158": "2026-12-30T10:45:09Z",
     "fe0f8bee7b4049062044": "2026-12-30T15:44:58Z",
     "fe9ebb25457b4574ba5c": "2026-12-30T13:45:04Z",
