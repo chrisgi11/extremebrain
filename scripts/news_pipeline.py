@@ -48,7 +48,7 @@ PUBLIC_FEEDS = (
 )
 ENTERPRISE_FEEDS = {"CIO", "Computerworld", "InformationWeek"}
 # Chris's editorial policy: explicitly excluded publisher domains (including subdomains).
-EXCLUDED_DOMAINS = {"theverge.com", "wired.com", "jacobin.com", "wsj.com"}
+EXCLUDED_DOMAINS = {"theverge.com", "wired.com", "jacobin.com", "wsj.com", "newscientist.com"}
 # Known publisher names/homepages and corroboration signals, NOT an intake allowlist.
 TRUSTED = {
     "arstechnica.com": "Ars Technica",
