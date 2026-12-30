@@ -1,6 +1,76 @@
 {
   "items": [
     {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "This piece is part of Yellow Scene Magazine’s Opinion section. The views expressed here are those of the author, and do not…",
+      "id": "5c84b0c7398655a0627b",
+      "published_at": "2026-12-30T22:05:59Z",
+      "publisher_url": "https://yellowscene.com/",
+      "source": "yellowscene.com",
+      "sources": [
+        "yellowscene.com"
+      ],
+      "title": "YS Staff Responds to Publisher’s Gen-AI Christmas Video",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaldvTm1uNnBTZk9ydWwxQTZCcDdPV2U5U3NiWTU1VTNQVm1SWWRDaWNIalFXdGFPWF9jQjAycjk0WEd6VlJXcjd1MnQ1cXRzbENiV192MzZ3b3I2Y2k2X2VGcnpxbDIyR01nNWVpZVVESDRFXzY1VVMtT1d5S1piSmdEdnluQ1A3NENISW4tTDd0S180"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "Banks and FinTechs face a widening retention gap as seasoned generative artificial intelligence users move past experimentation and come to rely on…",
+      "id": "aa955a719cc030bcd946",
+      "published_at": "2026-12-30T22:04:53Z",
+      "publisher_url": "https://www.pymnts.com/",
+      "source": "pymnts.com",
+      "sources": [
+        "pymnts.com"
+      ],
+      "title": "Seasoned AI Users Trust ChatGPT and Gemini for Money Decisions",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbG5jOFA1SEVZX2FkeWhsNnRKVmN6MWlQZ1A1ejNraEJOa1lvU3ZYWmRMLUhSWVh0NTl0OGdJWUhIWjJGdi1pdjdtWWY3QkpZekpsMmhVaDR2VlNZQzQxQUp5T2M4a2lKa00yR21GZ0pwVzlkNVJLYlZIRlBiNjRtS3RqaWlFb2RURUgzMDZNdkpleGZpMnJxY013SS1HMlYyM2wwVTZVbi1IOUg0MnUwNXRwSmVQb3lTTlUySw"
+    },
+    {
+      "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "d79c87473a94b7b22acc",
+      "published_at": "2026-12-30T22:00:00Z",
+      "publisher_url": "https://www.nextgov.com/",
+      "source": "nextgov.com",
+      "sources": [
+        "nextgov.com"
+      ],
+      "title": "US officials detail cryptography most at risk from recent AI labs’ discoveries",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPa2pJTjhWcE5kWmRXbGtuYlBIby0tTm9OYXVnM3JweFo5eHV1ZEE3N3Bra2lacDBJMlA3NjlmTHR4QnFHelpKMjE2LW9nbVFNdEQ0VDFwQ3lWQUMyb2tsaFcwbk5hR0NVSzhiWXJfOHI2YTdSRi1vRG1GSUFxdlNuTUZSVjJZTTJlb0NFRGJWX2ZyZ2hWWmhJMVFPOWJPckV2UTRnYnNnSkIzUk53UWhKZGJ5WFhuenB5U2lUU1hpWVhOb3JSN1oyVFVGN1NtaWxVQUtYcmo2WF9BMWJramQ4"
+    },
+    {
+      "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "The Export Controls Modernization Act, which is set to become law on Friday, aims to stop top-end chips from reaching China and…",
+      "id": "1bbe5102cd72c55c050f",
+      "published_at": "2026-12-30T21:40:00Z",
+      "publisher_url": "https://www.cbsnews.com/",
+      "source": "cbsnews.com",
+      "sources": [
+        "cbsnews.com"
+      ],
+      "title": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know.",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcW9DUjNqSG0zRWVkV1YwVlV5UTJ2bm8xS0lsOVgtNkR5ZUp4ZmxWbTAxX05MV21RNVpCeEJOQk1xU1ZWTFBlaHpfMWY0QVR6WkZIUkFNV0JHc1BUWldJWkF5LXEwZzgzOTJHTXlhX1EwZl9wQ0J2T1R1RE9IeVFyMFFBaVY"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "New Jersey Gov. Mikie Sherrill announced a joint effort with four other governors to address the risks posed by artificial intelligence development.",
+      "id": "581fa5cb0880d62d7b14",
+      "published_at": "2026-12-30T21:37:28Z",
+      "publisher_url": "https://6abc.com/",
+      "source": "6abc.com",
+      "sources": [
+        "6abc.com"
+      ],
+      "title": "Gov. Mikie Sherrill, Gov. Josh Shapiro among 5 governors calling for coordinated AI rules",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdkY4ZlVZMW1mU0hEM3k0QjY1ZFlQSkFCS2VINjUwcVBGbUl0V01memF6TThBV3h3anlLWGhycnlJTDFDVFZaMlZpYWloVVdRWHEyQnhIX0hHeHZtOVhodnFZUE9INW1VRHlRSGVibndKVmdHSURGaVdqQUxIYWh5a0lYalRQd1pHWnZSTXMyMDdCOGx3OTd5QXNzWmZsa016OGtYV3FvVHM1cXlxUUln0gG0AUFVX3lxTE1jWkVLNFJWQzh6S19xSUsyMWtiMExzYUoydTByMW95MmdHbzJPa2x2U3dKRDJxNjE0Nnk5eHNDcEx6ZkJCYnk4WUlQNzhnamtPUFpyTFdfMTZvUHZyNWlPSGlWam5zYTZwMzEtRE5pNkc3X3F1bXpsTXJweUY0TXVQSDB1RmZqaDEzbXdzeFo1aWplX2VwSHp4ZHh3a3ZUcXJyUmVRM3d5M09IVFp1NlVMYmpuTw"
+    },
+    {
       "category": "Security & Policy",
       "enterprise_adoption": false,
       "excerpt": "NY and Illinois will require AI developers to report certain safety incidents, while other states regulate chatbot conversations and automated decisions",
@@ -28,6 +98,20 @@
       ],
       "title": "Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSmVabXExMGNVQ0drVjhEc24xV0oxRVpGTHlfajcwM2k0cUFkM3Y5WG9yU2NzYlNPVDRJcVE3bm5fTGNLOWpGaUtWcnFRR0ZCOXQ4RDJRQ2J2eXA2a3JWVC1uSUFxUC1rMms2WWNlSU9HVzNEeVlhNGlMZ3ZBYmRQNHZOQ3NWclpvZWJtaU5WNkM4U1o2TWwxU2xqYjVmbjktT3B5UWlPQ3dtLWIydmgxb0tlTF8tX2RQRHJqd2FSbFV6bFRSTnBvVjA5SWM1SkU3S0E"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "7e00291180f8d76ca331",
+      "published_at": "2026-12-30T21:09:00Z",
+      "publisher_url": "https://www.theguardian.com/",
+      "source": "The Guardian",
+      "sources": [
+        "The Guardian"
+      ],
+      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcWgwWGx2LWJ6MEI5X2NHMEkyMW9kWFZhUExqVmloWk42eUU3RHJqTU1CeTgtZXl4dmEweFpZZTFuYU9zdXRvRXpEeE5sRTBMVlhEX0lzd1FjbE51dVczc3hhbWFPRXR1eUN6Ql8yX1p4cFdvblNWTXRiYWxfbnFkS1JLdV8tLXpmR1dwTGhvMnhSeFU4YXVFNnBaR002ek5GaUhNNS13MmhRQ0hNVG1kWWM0VlF5clE1dEdXTzR2U3hFcUVCVF9RUUpadEw2LU1YNnhPMEpXQXJWYmJIVVpzRmxkWFY0RkpndGtRUDJNN0xKMTg"
     },
     {
       "category": "Security & Policy",
@@ -3154,123 +3238,11 @@
       ],
       "title": "Congress calls in AI CEOs",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcnAxZ0xBTHpiVmhvdDM0ZC1hbGtROXlPWWU5UTQtWFpzeUJaaVNWcUI5N0h0S2NjN2pDcDdWLVFoaXc0MEpVR2ZwX1IzY3p0bmpiM3M2eGE5RzFaalBwaFBkUWFwX0kxZ1Fidmk1VURmWmlLemRtY1BRUllhYmh4T3Z5MNIBiAFBVV95cUxQSDdHa0FCLTlPVi00a3FoWHpQNEppTjR5R2YwYXpVQm5uWVlnZlBzQVl3d1JVbW1NMmVMcTY0bVpBOVNWRVN4VWRvdUJjZDI4Wkd0dnpKSFlvYUVWekU1UVlZX2M5MkQ4b2xWczdmd1hDY3RDQXpYTkNoRWtLbDlSZ0JRWnNMOHpT"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "As if to prove that the Energy and Commerce Committee can act expeditiously, incoming chairman announced a Feb. 9 hearing",
-      "id": "2f0af64cfb02b229cbcf",
-      "published_at": "2026-12-29T22:24:49Z",
-      "publisher_url": "https://broadbandbreakfast.com/",
-      "source": "broadbandbreakfast.com",
-      "sources": [
-        "broadbandbreakfast.com"
-      ],
-      "title": "Turf War Among Democrats Regarding Joint Select Artificial Intelligence Committee",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanF0cGczelczeDRkX0pvNE1JbWhjMGtHdDZBUlJLazRNZ1JZTzl6OFBvMmNtVWx6VXU5bGdnLTV6YTFxY1M0MHBKVHdma0N4TVNVX2h2b2VLTEthQTkxX1NUMHJCUFJsbGNPeXBOLTBiaHdjUnU1QV9jMVpNSG5SRE9jZHc4Z0RXX3dsVVV3MXQyX2pfZmhXNGlOVWd3bUIzdGxmOHhFSjlKZ0VSckpWWVZFNA"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "b14abf4c3e5d03bbb506",
-      "published_at": "2026-12-29T22:24:29Z",
-      "publisher_url": "https://www.nytimes.com/",
-      "source": "The New York Times",
-      "sources": [
-        "The New York Times"
-      ],
-      "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "de642a447140d477cca4",
-      "published_at": "2026-12-29T22:14:31Z",
-      "publisher_url": "https://finance.yahoo.com/",
-      "source": "finance.yahoo.com",
-      "sources": [
-        "finance.yahoo.com"
-      ],
-      "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU29XRmE3b09nT3RtSjh4MGNQR1ZfSzA5ck5ZOXlEWGN5WFRXUWRmR1lMdVFPWmdDLTAtSnlTTEdHOTNEci1zam1sQWJmaGFpUkY0Q2R0R0JYOEhxeVVWZmZEdk1YSFBic3Yya09VUWZ2NGJOd005LXR5dVMzQS1sUy1OZGtoRjV3VzcyMVZwcHNZaFJERXpGcVFMWGNnLWt2UGdMZWdaRzF6LXhLemVmNXdSdEw"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "75bda9382798173937fe",
-      "published_at": "2026-12-29T22:13:28Z",
-      "publisher_url": "https://www.reuters.com/",
-      "source": "Reuters",
-      "sources": [
-        "Reuters"
-      ],
-      "title": "Google says hacker stole code of two Gemini AI models in data breach",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "7e00291180f8d76ca331",
-      "published_at": "2026-12-29T22:11:00Z",
-      "publisher_url": "https://www.theguardian.com/",
-      "source": "The Guardian",
-      "sources": [
-        "The Guardian"
-      ],
-      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcWgwWGx2LWJ6MEI5X2NHMEkyMW9kWFZhUExqVmloWk42eUU3RHJqTU1CeTgtZXl4dmEweFpZZTFuYU9zdXRvRXpEeE5sRTBMVlhEX0lzd1FjbE51dVczc3hhbWFPRXR1eUN6Ql8yX1p4cFdvblNWTXRiYWxfbnFkS1JLdV8tLXpmR1dwTGhvMnhSeFU4YXVFNnBaR002ek5GaUhNNS13MmhRQ0hNVG1kWWM0VlF5clE1dEdXTzR2U3hFcUVCVF9RUUpadEw2LU1YNnhPMEpXQXJWYmJIVVpzRmxkWFY0RkpndGtRUDJNN0xKMTg"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "e6ee6eb4eb61ff6d3ddf",
-      "published_at": "2026-12-29T22:10:12Z",
-      "publisher_url": "https://www.cnbc.com/",
-      "source": "CNBC",
-      "sources": [
-        "CNBC"
-      ],
-      "title": "What rising rates could mean for the AI trade and for markets in 2027",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDF2enFFN0xCeTh1NVBoTVFSZzhiUlBWcmZzZVlJQzlaakE4ME9QQ3ctTnR0QWR6LWY5VFFzWTJnX0ZZU2dScXA1V0N6N3NxcUstTDExU3p4MXN6dFNvaDU4TllvLXRSWEJqY0pfbWNPSU82M2RwSzJCVGRvcktESnRLQkxvTmx0UG5NLTRjZDJQMlV2a0V0V09UbDNjZGhlbmtLM3Vsb3p1RHNlazdic0hB"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "Anthropic collected device data from some Claude users without their knowledge. Here's what was gathered, who was affected and what experts say.",
-      "id": "2b86aafa2ad33f97a57f",
-      "published_at": "2026-12-29T22:09:00Z",
-      "publisher_url": "https://www.usatoday.com/",
-      "source": "usatoday.com",
-      "sources": [
-        "usatoday.com"
-      ],
-      "title": "Anthropic collected Claude user data. Should you worry?",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUdzc0tzak9fSFQ0RVN1QnBxUG9RN0YxT1hUMzVsUGtORzA5S2Zva2l2RVBnZ1Awc2wtQ0xIY3NfcFo4c0txZGtuR2FIVjdhM1M5SFZjTGhfWVdJQmpfVGprT1VfMC1wMXhfTzN3Vjc1S29fM0YyV191dTF6M3ZtcW5Rbk03c3liRDZIaGw0QS1xU2pMMURaXzN6X2RDM3pvTWdmaHNfSURWUWxrdUE"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "543445763e201d23a540",
-      "published_at": "2026-12-29T22:08:28Z",
-      "publisher_url": "https://www.jdsupra.com/",
-      "source": "jdsupra.com",
-      "sources": [
-        "jdsupra.com"
-      ],
-      "title": "The 3 Modes of AI Use and Which One to Avoid",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWU5veG9HbWRFWUFxNGdKZjdoVG1qVF9UdUFjTENMT0JfelJvWUtkcDhZdTdLVVI5dVZCXzJyZWluYXdEUTktRUpDUzFMOXNROHVXRWJOTHp6LUROeFhsZzdNLW85ZE5QamRXc1dLbmlGSWVCakw4N0JwMW1pdm1yRkR5bmVkZER5"
     }
   ],
   "preview_attempts": {
     "003a1334b6f2f39d7809": "2026-12-30T13:45:04Z",
-    "02c566341137225ac47f": "2026-12-30T18:09:46Z",
+    "02c566341137225ac47f": "2026-12-30T22:25:18Z",
     "0675195ad8015b6c8dce": "2026-12-30T07:49:51Z",
     "089dfb1b91dfd84235d0": "2026-12-30T10:45:09Z",
     "0b1516937b987f2d8d49": "2026-12-30T13:45:04Z",
@@ -3287,73 +3259,71 @@
     "1cf2637efad7c75ae110": "2026-12-30T05:45:06Z",
     "1fe850f1cb20e07913cb": "2026-12-30T05:45:06Z",
     "21bf55d2a6c1fc8566e2": "2026-12-30T21:45:03Z",
-    "22937e193e772546b0a6": "2026-12-30T18:09:46Z",
+    "22937e193e772546b0a6": "2026-12-30T22:25:18Z",
     "23377cbc152ceb11352a": "2026-12-30T19:44:59Z",
     "23a3a537d26c69f204c7": "2026-12-30T10:45:09Z",
     "243a4ab6a9d11729f18e": "2026-12-30T10:45:09Z",
     "2d4237a93ba053f19d73": "2026-12-30T13:45:04Z",
     "2da712819560f3cb9a28": "2026-12-30T10:45:09Z",
-    "2f11f18a835b1df26d09": "2026-12-30T18:09:46Z",
+    "2f11f18a835b1df26d09": "2026-12-30T22:25:18Z",
     "30452c9c0afedc6da54e": "2026-12-30T15:44:58Z",
     "3b0864ed14a078d81e6e": "2026-12-30T07:49:51Z",
-    "3b4e77be1612a0313543": "2026-12-30T18:09:46Z",
+    "3b4e77be1612a0313543": "2026-12-30T22:25:18Z",
     "3c0ddc227e0b61c9b927": "2026-12-30T08:32:25Z",
     "3e19982d4a82c7a83bf3": "2026-12-30T07:45:09Z",
     "3eb851447001a7ebb1af": "2026-12-30T07:45:09Z",
-    "3fcd930487bb6ad4d564": "2026-12-30T18:09:46Z",
+    "3fcd930487bb6ad4d564": "2026-12-30T22:25:18Z",
     "40ec2e729c73145261e3": "2026-12-30T10:45:09Z",
     "412ae19066a9d978b883": "2026-12-30T15:59:05Z",
     "44555be415a8984aac09": "2026-12-30T08:32:25Z",
     "489912f2c25e6721a4e0": "2026-12-30T07:45:09Z",
     "49a29fc9a0fd2a9b4741": "2026-12-30T19:44:59Z",
     "520924f58ba9cb5096ed": "2026-12-30T10:45:09Z",
-    "543445763e201d23a540": "2026-12-30T02:45:03Z",
     "557e6c6b3cf4ab67a4c9": "2026-12-30T16:28:08Z",
     "594858ffcb4e6849fd8a": "2026-12-30T07:49:51Z",
     "5bc3243a82582583e0dd": "2026-12-30T08:32:25Z",
     "5d7a7850841170d32d80": "2026-12-30T07:45:09Z",
     "5f6900fa631b9d9e9516": "2026-12-30T11:20:57Z",
-    "5f73dcbf1253d863bc87": "2026-12-30T18:09:46Z",
+    "5f73dcbf1253d863bc87": "2026-12-30T22:25:18Z",
     "60974180c80e874019ea": "2026-12-30T15:44:58Z",
     "6098d3b61930d9df03f6": "2026-12-30T11:20:57Z",
     "61181c3ff428b148675e": "2026-12-30T18:09:46Z",
-    "639a5a47c1d85efa3d73": "2026-12-30T18:09:46Z",
-    "63f8f9b5fe99d9934867": "2026-12-30T18:09:46Z",
+    "639a5a47c1d85efa3d73": "2026-12-30T22:25:18Z",
+    "63f8f9b5fe99d9934867": "2026-12-30T22:25:18Z",
     "643a687b9b04e1132886": "2026-12-30T05:45:06Z",
     "664a2b333d8400939a4a": "2026-12-30T16:28:08Z",
     "695d796becd76a071619": "2026-12-30T13:45:04Z",
     "6b0985d9f23bd203a59b": "2026-12-30T13:45:04Z",
     "6c1e1fd1230c5839b7f0": "2026-12-30T15:44:58Z",
     "6cfd5443119e49d0a445": "2026-12-30T19:44:59Z",
-    "6d209b4f422d2dcc4097": "2026-12-30T18:09:46Z",
-    "6e76bd188f10ed4114f3": "2026-12-30T18:09:46Z",
+    "6d209b4f422d2dcc4097": "2026-12-30T22:25:18Z",
+    "6e76bd188f10ed4114f3": "2026-12-30T22:25:18Z",
     "6f43aecce4a48ceaa729": "2026-12-30T05:45:06Z",
     "7520c1960c60d57ae1f8": "2026-12-30T08:32:25Z",
     "75b87d6c93734747725c": "2026-12-30T19:44:59Z",
-    "75bda9382798173937fe": "2026-12-30T18:09:46Z",
     "75fe5f2e131c54b4d559": "2026-12-30T19:44:59Z",
-    "76968c722b28fb4c3e1f": "2026-12-30T18:09:46Z",
+    "76968c722b28fb4c3e1f": "2026-12-30T22:25:18Z",
     "7ce228d09f7d9a1ac651": "2026-12-30T07:49:51Z",
     "7dd107ecffad88acda4b": "2026-12-30T19:44:59Z",
-    "7e00291180f8d76ca331": "2026-12-30T03:47:28Z",
+    "7e00291180f8d76ca331": "2026-12-30T22:25:18Z",
     "8402993b396d168d9ca4": "2026-12-30T16:28:08Z",
-    "84bdbcc94522a3718703": "2026-12-30T18:09:46Z",
+    "84bdbcc94522a3718703": "2026-12-30T22:25:18Z",
     "85969a682a1fd90f6cd4": "2026-12-30T19:44:59Z",
-    "87a111858a69173eed06": "2026-12-30T18:09:46Z",
+    "87a111858a69173eed06": "2026-12-30T22:25:18Z",
     "88459860e6570a76cf66": "2026-12-30T02:45:03Z",
     "89a79ea10feb7954137e": "2026-12-30T07:45:09Z",
     "8acb0f58b718222d390c": "2026-12-30T19:44:59Z",
     "8dc4bcbe3a2a1eca414a": "2026-12-30T19:44:59Z",
     "8f9386960c66b2fe8abd": "2026-12-30T07:45:09Z",
     "8fc7650626f111739fd9": "2026-12-30T18:09:46Z",
-    "903ed44a12b9f66200b5": "2026-12-30T18:09:46Z",
-    "914c7356399801105994": "2026-12-30T18:09:46Z",
+    "903ed44a12b9f66200b5": "2026-12-30T22:25:18Z",
+    "914c7356399801105994": "2026-12-30T22:25:18Z",
     "93a7cff3e5e49c2fd923": "2026-12-30T21:45:03Z",
     "9574a37ef1ad0baea5b1": "2026-12-30T10:45:09Z",
     "9b0896459225b24b694c": "2026-12-30T13:45:04Z",
     "9b47769de87993d3372c": "2026-12-30T10:45:09Z",
     "9b48f65b509d777b8c9b": "2026-12-30T10:45:09Z",
-    "9b5268625ee4c14e5098": "2026-12-30T18:09:46Z",
+    "9b5268625ee4c14e5098": "2026-12-30T22:25:18Z",
     "9f5a2a9304b70e5c13ca": "2026-12-30T07:45:09Z",
     "a52aee69d2c2bc9ae811": "2026-12-30T21:45:03Z",
     "a5d93ef0ba8b663fcefe": "2026-12-30T19:44:59Z",
@@ -3366,12 +3336,12 @@
     "b15cfd9163cbe1a7d23b": "2026-12-30T07:49:51Z",
     "b186e56427bae58e17d7": "2026-12-30T19:44:59Z",
     "b38034bada13f75c40b0": "2026-12-30T19:44:59Z",
-    "b7b4cd2ca790b7ebc5ea": "2026-12-30T18:09:46Z",
+    "b7b4cd2ca790b7ebc5ea": "2026-12-30T22:25:18Z",
     "b83908860e4df70eeb73": "2026-12-30T19:44:59Z",
     "b8ccbf09b4f1cd8270b9": "2026-12-30T15:44:58Z",
     "c1baf063c26e78e10f44": "2026-12-30T07:45:09Z",
-    "c4fe41efaf53302f4a6b": "2026-12-30T18:09:46Z",
-    "c64fb134efd415350fd7": "2026-12-30T18:09:46Z",
+    "c4fe41efaf53302f4a6b": "2026-12-30T22:25:18Z",
+    "c64fb134efd415350fd7": "2026-12-30T22:25:18Z",
     "c7c7924a5d9de6885594": "2026-12-30T19:44:59Z",
     "c899f86668db3823c553": "2026-12-30T07:45:09Z",
     "cb68940bb67e5db42f28": "2026-12-30T02:45:03Z",
@@ -3380,17 +3350,16 @@
     "ce3f34667fcbda35926d": "2026-12-30T19:44:59Z",
     "ce4b2836cf2691ecf1b7": "2026-12-30T15:44:58Z",
     "d1caec35a6206c7a4731": "2026-12-30T18:09:46Z",
-    "d1faa824e60416d5b102": "2026-12-30T18:09:46Z",
-    "d895a931347dfde0bfc6": "2026-12-30T18:09:46Z",
-    "de642a447140d477cca4": "2026-12-30T19:44:59Z",
-    "dfa4251451a3c2e8531e": "2026-12-30T18:09:46Z",
+    "d1faa824e60416d5b102": "2026-12-30T22:25:18Z",
+    "d79c87473a94b7b22acc": "2026-12-30T22:25:18Z",
+    "d895a931347dfde0bfc6": "2026-12-30T22:25:18Z",
+    "dfa4251451a3c2e8531e": "2026-12-30T22:25:18Z",
     "e029afb700361eda6b7d": "2026-12-30T21:45:03Z",
     "e1801d68089fd88ca77d": "2026-12-30T21:45:03Z",
-    "e1df670e504349c415c2": "2026-12-30T18:09:46Z",
+    "e1df670e504349c415c2": "2026-12-30T22:25:18Z",
     "e1e26d5cbe4a10b82578": "2026-12-30T07:45:09Z",
     "e4217c91296143df7413": "2026-12-30T15:44:58Z",
     "e6af3d631e18e24d2335": "2026-12-30T03:47:28Z",
-    "e6ee6eb4eb61ff6d3ddf": "2026-12-30T03:47:28Z",
     "eb07ecab3b35a45eb417": "2026-12-30T19:44:59Z",
     "eb19f24168929b6aaada": "2026-12-30T15:59:05Z",
     "ec10e4ef67ae9f70fb87": "2026-12-30T18:09:46Z",
