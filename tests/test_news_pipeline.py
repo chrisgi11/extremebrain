@@ -534,6 +534,29 @@ class NewsDeskTests(unittest.TestCase):
             self.assertEqual(n.parse_feed(rss, "Google News", NOW), [])
         self.assertIn("excluded_publisher=1", log.getvalue())
 
+    def test_excluded_natesilver_cannot_reappear_from_direct_google_or_cache(self):
+        for url in ("https://natesilver.net/article", "https://www.natesilver.net/article",
+                    "https://news.natesilver.net/article",
+                    "https://www.google.com/url?url=https%3A%2F%2Fnatesilver.net%2Farticle"):
+            self.assertEqual(n.canonical_result(url), (None, "excluded_publisher"))
+        direct = story(url="https://natesilver.net/article", source="natesilver.net")
+        opaque = self.google_story("natesilver", publisher_url="https://natesilver.net/", source="natesilver.net")
+        for blocked in (direct, opaque):
+            self.assertFalse(n.fresh(blocked, NOW))
+            self.assertEqual(n.curate([blocked], NOW), [])
+        self.assertEqual(n.preview_candidates([opaque], {}, NOW), [])
+        allowed = story(url="https://www.reuters.com/ai/article")
+        allowed["sources"].extend(["Nate Silver", "natesilver.net", "news.natesilver.net"])
+        self.assertEqual(n.merge([direct, opaque], [allowed], NOW)[0]["sources"], ["Reuters"])
+        self.assertEqual(len(n.merge([direct, opaque], [allowed], NOW)), 1)
+        rss = b"""<rss><channel><item><title>AI story</title>
+          <link>https://news.google.com/rss/articles/natesilver</link>
+          <pubDate>Mon, 28 Dec 2026 19:00:00 GMT</pubDate>
+          <source url="https://www.natesilver.net/">Nate Silver</source></item></channel></rss>"""
+        with redirect_stdout(StringIO()) as log:
+            self.assertEqual(n.parse_feed(rss, "Google News", NOW), [])
+        self.assertIn("excluded_publisher=1", log.getvalue())
+
     def test_excluded_wsj_cannot_reappear_from_direct_google_or_cache(self):
         self.assertNotIn("The Wall Street Journal", n.TRUSTED.values())
         self.assertNotIn("The Wall Street Journal", n.SOURCE_HOME)
