@@ -4,6 +4,34 @@
     {
       "category": "AI & Research",
       "enterprise_adoption": false,
+      "excerpt": "AI models have become exceptionally good and fast at hacking. How will this unfold over the next year?",
+      "id": "75d6feb56153a941fda4",
+      "published_at": "2026-12-30T07:01:10Z",
+      "publisher_url": "https://www.newscientist.com/",
+      "source": "newscientist.com",
+      "sources": [
+        "newscientist.com"
+      ],
+      "title": "AI super-hackers will make masses of small attacks possible in 2027",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUEJxVENNaXdyczgyRlhmRjdLQnBNbFdDZy1KZmh4R0FGSVVIVnU4MlRNcUhsS1RURjJWN1VubGJ6VTkyQmtlMkFqY3FTUThaR1ZGZDBkT0R4S1NTb3QxcEt5Rm9sS0RvMVJ0RTNJaXlGd2EzelFZdW9OakljeTR5ZkFkZ2tTZGxFNGlsRWZjS055UW9ET01sZnl3bUFrNkJHcXhlSkZyUmd5MVJ5empmblRn"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "AI agents write and modify code, access company data, and manage cloud infrastructure, leaving security teams struggling to track their actions, revoke…",
+      "id": "59b9202c9c74c766b75c",
+      "published_at": "2026-12-30T06:30:40Z",
+      "publisher_url": "https://www.helpnetsecurity.com/",
+      "source": "helpnetsecurity.com",
+      "sources": [
+        "helpnetsecurity.com"
+      ],
+      "title": "Companies gave AI agents power they’re struggling to take back",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzQyV0EtT1ZTbVZIa2Q1cS1VZklXNkpOV1dtTmExZHZLcG9DMUo2bkgtVXY1RldDRm4zZHN1ZEhEenVMdXZ1VnctZ3FzcEZfS0U1RWM0cHVuT3ZfOEtjVi0tWnhIUm4yaExzdVphNmtISDh5Q2FON2hQLXdOQU9sVDNkUWF0bzlHUC1BZTQzZ3A0dw"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
       "excerpt": "Depression is a complex mental health condition associated with differences in brain structure and communication between brain regions.",
       "id": "0fd95dcea97223b5bb95",
       "published_at": "2026-12-30T05:08:00Z",
@@ -42,34 +70,6 @@
       ],
       "title": "AI impersonation scams could be a major threat in 2027, tech expert warns",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbzdmWWNwd3psVmJHak52dG1mMmplUHAtdFdWTTk2UVZ3OEZfdVk3eVd1WVdTbm5ka1NYaFlaUUIwUlUwUFJIQ0FlZnBGQXJPZjRZbi1tNkJzd0hkckpfZ0JaSkpRQWh5bjlzTHkyU3pDWmttYTAwbUJaa3l2TWFlNXA0RnNYb3prajlHdzB4VEtfZHlQVE1sN2ZDNzFEZGxJTHfSAbYBQVVfeXFMTUp3bEtwQUhIcW4yR25DTXJ5WG9PRDNrMy1zbFY4a2RPY21XRnprVU04ZnRZRlQzbjV6VVFZc09mSE01dUFuVlptNjZWcnJVWUpRY1oweVlxSVdOVi1ZcU5ULUNoQjNnN3hqUnUtRVVweTFBOXlydVdRYUVVR2ExX2x0YmNvRzg3UkJvZGxCR2podDhhbTl2OVVjaTRGOW85RWVmV3NjOWlXa09YS2VhS0JsZEZ3VXc"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "AI models have become exceptionally good and fast at hacking. How will this unfold over the next year?",
-      "id": "75d6feb56153a941fda4",
-      "published_at": "2026-12-30T07:01:10Z",
-      "publisher_url": "https://www.newscientist.com/",
-      "source": "newscientist.com",
-      "sources": [
-        "newscientist.com"
-      ],
-      "title": "AI super-hackers will make masses of small attacks possible in 2027",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUEJxVENNaXdyczgyRlhmRjdLQnBNbFdDZy1KZmh4R0FGSVVIVnU4MlRNcUhsS1RURjJWN1VubGJ6VTkyQmtlMkFqY3FTUThaR1ZGZDBkT0R4S1NTb3QxcEt5Rm9sS0RvMVJ0RTNJaXlGd2EzelFZdW9OakljeTR5ZkFkZ2tTZGxFNGlsRWZjS055UW9ET01sZnl3bUFrNkJHcXhlSkZyUmd5MVJ5empmblRn"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "AI agents write and modify code, access company data, and manage cloud infrastructure, leaving security teams struggling to track their actions, revoke…",
-      "id": "59b9202c9c74c766b75c",
-      "published_at": "2026-12-30T06:30:40Z",
-      "publisher_url": "https://www.helpnetsecurity.com/",
-      "source": "helpnetsecurity.com",
-      "sources": [
-        "helpnetsecurity.com"
-      ],
-      "title": "Companies gave AI agents power they’re struggling to take back",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzQyV0EtT1ZTbVZIa2Q1cS1VZklXNkpOV1dtTmExZHZLcG9DMUo2bkgtVXY1RldDRm4zZHN1ZEhEenVMdXZ1VnctZ3FzcEZfS0U1RWM0cHVuT3ZfOEtjVi0tWnhIUm4yaExzdVphNmtISDh5Q2FON2hQLXdOQU9sVDNkUWF0bzlHUC1BZTQzZ3A0dw"
     },
     {
       "category": "AI & Research",
