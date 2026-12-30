@@ -4,6 +4,20 @@
     {
       "category": "AI & Research",
       "enterprise_adoption": false,
+      "excerpt": "Five of America's top tech CEOs are expected to testify before Congress as Democrats push for tougher AI regulations on consumer safety…",
+      "id": "67fe51e3eecfeb1a5866",
+      "published_at": "2026-12-30T17:45:00Z",
+      "publisher_url": "https://www.usatoday.com/",
+      "source": "usatoday.com",
+      "sources": [
+        "usatoday.com"
+      ],
+      "title": "Musk, Altman, Zuckerberg called before Congress on AI",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXU0azI4aVUyUDRxTUlDcEFJNUhPSFFUU1EyZTY3T3RkZnVONVNhWG9XTFJMRTNsdG56ZWJ1b1JUN2hNYnVkMDZjcHFBaGxHUXdqMTVndTdISV9EamdLZ1V3czRhRmdPSk1vUU9RUW9nN25SWmxfelJvdWpSbmZGRnhoN2ZBSFVTN3Vtcjg2ZjdWVHFIVEVMQjZuSzJoVFI0ZTZXeUtVeFJwMVVUN3c"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
       "excerpt": "In the first half of 2026, Google, Microsoft, Cloudflare, and other tech companies moved up their post-quantum encryption timetables, accelerating migration targets…",
       "id": "34c563e610943008a205",
       "published_at": "2026-12-30T17:38:04Z",
@@ -13,6 +27,34 @@
       ],
       "title": "Quantum-safe encryption deadlines move to 2027—some as early as March",
       "url": "https://www.computerworld.com/article/4265745/quantum-safe-encryption-deadlines-move-to-2027-some-as-early-as-march-2.html"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "American car buyers are reportedly turning to artificial intelligence (AI) agents to negotiate with dealers. As The Wall Street Journal (WSJ) reported…",
+      "id": "c8cad5f9a2a02e166e34",
+      "published_at": "2026-12-30T17:04:51Z",
+      "publisher_url": "https://www.pymnts.com/",
+      "source": "pymnts.com",
+      "sources": [
+        "pymnts.com"
+      ],
+      "title": "Car Dealers Learn AI Agents Drive Hard Bargains",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlRsTXFJRHRrZ1JCcjF5dU1EWWZ2T21WYi1kd2NjbVFJdkpfMmxfWnlsZ0ZMeTJsYWdvaEJBcXNWWUZ0SnZtdVpwdEQtbm9RUjV6SlF3WVFSN0lHeERsYXFRZ3VRaENXT2c2TVV1UXlDVDFybGF0OHJQakZSRlplZDdfZ2pZUzdiSUlvNFBZVXFNM3VuR3RSMVNiYW9YRnJfZDRWUGdzbFg"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "SpaceX and Tesla staff lost access to Claude in November, The New York Times reports, months after Anthropic agreed to rent computing…",
+      "id": "f0852503deb8a5c42284",
+      "published_at": "2026-12-30T16:08:40Z",
+      "publisher_url": "https://casrai.org/",
+      "source": "casrai.org",
+      "sources": [
+        "casrai.org"
+      ],
+      "title": "SpaceX covertly trained Grok on Anthropic’s AI, report says; its own terms ban using Grok that way",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWi1GcGlxWkFsZ1FXUG5qRUtjaHNtRFdNc0d6dzVMYy03WXRVOTl6QWs3VWJHMmtrSXlleWNvdVBiRlhsWU1iRHVKVUczaDN3OGQ4bHhRR2FoYTZMNGVpS3Q2VHk4VzJXXzBScXJFazZKU2Z3V0lsRjVZcG9XUG5SUDh6OEc3aGtVektF"
     },
     {
       "category": "AI & Research",
@@ -27,6 +69,20 @@
       ],
       "title": "FBI Wants to Know Whole Stole Google’s AI Models",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGZXNDZRUjV1MV9nU1g1bjFBallyY193MWdLRWZBbHZCdl9fejNxVGZFcmR1SjdmU1NtYTNXRGR4dFZaMm5NMmt5QTliWV8zVUhuR0dZcE1SOUxJU2xVbW5icDdqbWhlNmE4eEFsa0M1WFh3LTN0cS1URmNSR1pLcDNGVDBlSkNQNF90M01QMTE1Vnph"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "id": "dc7f56dddbe3e79bfd5f",
+      "published_at": "2026-12-30T15:32:19Z",
+      "publisher_url": "https://www.bbc.com/",
+      "source": "BBC",
+      "sources": [
+        "BBC"
+      ],
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zYUxrRDdOeEdSTWFyVWNNVk9YQzFLY3VtaVNlRlphNFNQVjhSRFZONWJSQ0NjWWRxV2JYR2V6eEdSdmlvYVFpaHFMSm5tRGdwYmIyQnhZbTI4c28"
     },
     {
       "category": "AI & Research",
@@ -55,20 +111,6 @@
       ],
       "title": "Meta AI chief apologizes for language including slur he used at a private event",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZUQ1bnhGVm1iZlBqYkhQejNTeWNYWXNweVRUV3dhRGs0eUIzLWlqX2FaSEVfcWtvSHNZbmZmRG5nOGg4OXFKV3V6Ym9IZU1BNEZGT3VKcDNoUmNqYl9uWXhRT2thMm5teVhMd255TFQ0Q3k5cXViTU9XamdmTXJIUTJqbGxRbzRxYi02eVBXU1RYc2hzZDdkbVZVXzhET1JBdDZtWlM2ZVc5WVHSAbABQVVfeXFMTjlmQ1FBbXA4QkZmcWY1WFJxaTBmVFQ0RUJ0LVV6ZlhqMTJTYTk0QXpUd1JrMnN4LW1RWDZEVlk4RjZJN1BuLVJDeC1kQTlJczR5YmRVYmVWOGpNamliNjhqLTB4ekZrTDlzV1FDMnJYY2JmeTMzNVByeUhEWG1hN1M3Y3RnT3d4Szd4SGJnbXU1WElXNWxaWWpsZERBWE1CM3oxR08yM2dvbmxtU1JhQ2I"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "Five of America's top tech CEOs are expected to testify before Congress as Democrats push for tougher AI regulations on consumer safety…",
-      "id": "67fe51e3eecfeb1a5866",
-      "published_at": "2026-12-30T17:45:00Z",
-      "publisher_url": "https://www.usatoday.com/",
-      "source": "usatoday.com",
-      "sources": [
-        "usatoday.com"
-      ],
-      "title": "Musk, Altman, Zuckerberg called before Congress on AI",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXU0azI4aVUyUDRxTUlDcEFJNUhPSFFUU1EyZTY3T3RkZnVONVNhWG9XTFJMRTNsdG56ZWJ1b1JUN2hNYnVkMDZjcHFBaGxHUXdqMTVndTdISV9EamdLZ1V3czRhRmdPSk1vUU9RUW9nN25SWmxfelJvdWpSbmZGRnhoN2ZBSFVTN3Vtcjg2ZjdWVHFIVEVMQjZuSzJoVFI0ZTZXeUtVeFJwMVVUN3c"
     },
     {
       "category": "AI & Research",
@@ -139,20 +181,6 @@
       ],
       "title": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models, Report Says",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "American car buyers are reportedly turning to artificial intelligence (AI) agents to negotiate with dealers. As The Wall Street Journal (WSJ) reported…",
-      "id": "c8cad5f9a2a02e166e34",
-      "published_at": "2026-12-30T17:04:51Z",
-      "publisher_url": "https://www.pymnts.com/",
-      "source": "pymnts.com",
-      "sources": [
-        "pymnts.com"
-      ],
-      "title": "Car Dealers Learn AI Agents Drive Hard Bargains",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlRsTXFJRHRrZ1JCcjF5dU1EWWZ2T21WYi1kd2NjbVFJdkpfMmxfWnlsZ0ZMeTJsYWdvaEJBcXNWWUZ0SnZtdVpwdEQtbm9RUjV6SlF3WVFSN0lHeERsYXFRZ3VRaENXT2c2TVV1UXlDVDFybGF0OHJQakZSRlplZDdfZ2pZUzdiSUlvNFBZVXFNM3VuR3RSMVNiYW9YRnJfZDRWUGdzbFg"
     },
     {
       "category": "AI & Research",
@@ -283,20 +311,6 @@
     {
       "category": "AI & Research",
       "enterprise_adoption": false,
-      "excerpt": "SpaceX and Tesla staff lost access to Claude in November, The New York Times reports, months after Anthropic agreed to rent computing…",
-      "id": "f0852503deb8a5c42284",
-      "published_at": "2026-12-30T16:08:40Z",
-      "publisher_url": "https://casrai.org/",
-      "source": "casrai.org",
-      "sources": [
-        "casrai.org"
-      ],
-      "title": "SpaceX covertly trained Grok on Anthropic’s AI, report says; its own terms ban using Grok that way",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWi1GcGlxWkFsZ1FXUG5qRUtjaHNtRFdNc0d6dzVMYy03WXRVOTl6QWs3VWJHMmtrSXlleWNvdVBiRlhsWU1iRHVKVUczaDN3OGQ4bHhRR2FoYTZMNGVpS3Q2VHk4VzJXXzBScXJFazZKU2Z3V0lsRjVZcG9XUG5SUDh6OEc3aGtVektF"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
       "excerpt": "",
       "id": "ff966d6655e985af17a1",
       "published_at": "2026-12-30T16:02:00Z",
@@ -377,20 +391,6 @@
       ],
       "title": "Voices: AI helped me become my family’s breadwinner. It can help other moms, too.",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMms2WXlrbG1xTEt3RDM1Zk9YZEdyOEk0NkZiTTc3WHVnZm1MR2sxbEdvYW40b0JTZHpDeTJTdzZaeUdRd2dYaHNyWFVjYWJfRFhZQTV4MHJRQTB1aV83Z1M5WTh6a3c1Qmx2endvWS1sLTh4MUg2TEd6NWlMci1IYkNYMURyTE43cXc"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-      "id": "dc7f56dddbe3e79bfd5f",
-      "published_at": "2026-12-30T15:32:19Z",
-      "publisher_url": "https://www.bbc.com/",
-      "source": "BBC",
-      "sources": [
-        "BBC"
-      ],
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zYUxrRDdOeEdSTWFyVWNNVk9YQzFLY3VtaVNlRlphNFNQVjhSRFZONWJSQ0NjWWRxV2JYR2V6eEdSdmlvYVFpaHFMSm5tRGdwYmIyQnhZbTI4c28"
     },
     {
       "category": "AI & Research",
