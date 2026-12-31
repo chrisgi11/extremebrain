@@ -43,7 +43,7 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qaTJHOWV4Z3JMMW5abTV4dHRBLTh3MWM2cXpzZlc0b2JiZm1XY1FXcmdySEpnak43ZU5WeWpRd09OMFFCTlB6bGl0eXRPT2VxczFNSGFCazdoMmtwUHpDRWg4VjRBNF8td21BZVR5WGszMFMtaXdMR0REZkluUQ"
     },
     {
-      "category": "Technology & Industry",
+      "category": "Security & Policy",
       "enterprise_adoption": true,
       "excerpt": "AI spending is set to keep surging in 2027, with more AI agents at work and bigger security threats.",
       "id": "d6c8d6f1a8aca12265dc",
@@ -3044,260 +3044,14 @@
       ],
       "title": "The AI Accidents Waiting to Happen",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXXzd4MnVRTnJBdWlLaG44MDFKV1NiQ0NfOTBDeER3cWUyejFyYWVFYmlCdWRPSFB1VGFyeUl2bEV0Zllpbi1GdW9kZGRoY0VLOGVaa3BqMWRrb20zTU9Uci03VGhEcjZmTXZ3aXgxaTZHbGtVQWJQbjNJZlM"
-    },
-    {
-      "category": "Technology & Industry",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "23377cbc152ceb11352a",
-      "published_at": "2026-12-30T08:39:03Z",
-      "publisher_url": "https://aa.com.tr/",
-      "source": "aa.com.tr",
-      "sources": [
-        "aa.com.tr"
-      ],
-      "title": "US chip export bills squeeze Southeast Asian data centers, Taiwan’s AI server industry",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeGhrVXNYVlgtVlR2a0lNZ0ZydldJNl82SHVvb3I4ZDJ2OUxKQmlWbnZoQmlqT1JWTXdBNEhjZl9XTnBOUzlpeFdYWWxNeDVDLVNYdS1kN0tJN0pMNGZWbEhFZkl5clRFa1F3NFVRQUFleU5JUXRkMGJlNkV4Qlk1WTMxaWV6elZfUDJLYlRIbWx5dEIxNDBqQTFBR2NLNHhMNGI1MjctY0VPajZSeW1YY05qX1YwQnZ3QWJVd3pBT2U"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "8c4e7951867cd3055525",
-      "published_at": "2026-12-30T08:38:28Z",
-      "publisher_url": "https://www.reuters.com/",
-      "source": "Reuters",
-      "sources": [
-        "Reuters"
-      ],
-      "title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0NmMFBDM1RTOXhBVzdDWF9tMXg4cUpyNEF5Z3ZyVnJxamt5TlRablhnbW5EZGU5SXNfWjg1OHJwTTF5eHNyVVdrY1VOa3JPNzZxUEVMTVhadzVvbnpDVWQwZlpnQWoxY2dLTkJVN1p1c3g5dDJ0bU5PRkM4TV9OQ3V4TDJxbG9KR0htVDNnejFzZ01iRzNRTVZFa2RvOHVaMjYtLTNSZjg5VHBzdEhuUnpGaWJMeE1uY3Jja250eC11cGNYLW04bFlXM0JaQQ"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "ae33465b9e191b4c15c6",
-      "published_at": "2026-12-30T08:16:15Z",
-      "publisher_url": "https://www.france24.com/",
-      "source": "france24.com",
-      "sources": [
-        "france24.com"
-      ],
-      "title": "Hacker copied code for two Gemini AI models, Google says",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbEpyQkxfdDBBdmFMb0I2TjBXdV81cFVMMmtjTndFczdTRExWUm1WNVMwaVB3VjFyV0VESWZva3IxM3RjemVpbUlFR1FCQXdMOUliZldjU0tLSV93QUxuaW56Nm9JaDkwWDMtY0ZDUVVxUXZQNEMwQmtHOHkyTDR2bGRtMmlicEcyNU12UEhxMWJUUjhReUxMV1ZHNXV6OWU1N2IzMmZB"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "089dfb1b91dfd84235d0",
-      "published_at": "2026-12-30T08:15:00Z",
-      "publisher_url": "https://www.arkansasonline.com/",
-      "source": "arkansasonline.com",
-      "sources": [
-        "arkansasonline.com"
-      ],
-      "title": "House panel summons AI chiefs",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaDZIV09OcGU3QUJLU1h6Q2FyRjNydUxod3VmN3VuNFpQRUVwYVB4dlRBU2syMTFOMHEwNWIyaUhmeWxrc09aS290TGxoSUUtZkdaWkJXQVFlVEZtWG9GZnZ6MWFIdnNWSGZJeEFEN3RRVGVKeWxiYlVpMElPZlpYSlc2Sko"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "f9154c5a9004b3aaabb0",
-      "published_at": "2026-12-30T08:01:28Z",
-      "publisher_url": "https://www.housingwire.com/",
-      "source": "housingwire.com",
-      "sources": [
-        "housingwire.com"
-      ],
-      "title": "Fannie Mae AI Deadline Focuses on Who Can Act",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3WGdRaXBDMDUtcW5rZXE1SWNTbGdjWFV2cGZRYVpsTkg1cUZqaERxSDNIeThFZGFNRXpLc0dDT2RGZHo4TG5lZF9pMHZBRC1faG5zdXY0dVhpeVRXdnNhM05Ybl8xdExJcVB3NzN3TDdlNDND"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "Code for Google’s Gemini 4 AI models was stolen in a cyber intrusion by a hacker on Christmas Eve and Christmas Day,…",
-      "id": "e7dc6f51833861f9d730",
-      "published_at": "2026-12-30T08:00:25Z",
-      "publisher_url": "https://wtop.com/",
-      "source": "wtop.com",
-      "sources": [
-        "6abc.com",
-        "Associated Press",
-        "abcnews.com",
-        "macrumors.com",
-        "pbs.org",
-        "wtop.com"
-      ],
-      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNVJfTUdfVWlVdGMwUXM5N2dGWm00d2Nla0ZYcEZfRGtNaTZ5bUE1ZnhuaUp6WGktUHpjQ3puZWJFUzRKemZiTU5MUXpvMWY5R1FJRUNvaE1oSmJLMHdmVkZ2VV9uRFVZSlpYZ3hyQ3FTSC1PcGlwT0dZWkRIb1V0WU5NNWROdHpKMEhYbUdoQkpiT2VQTFExeDYwd3pGZWc0"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "0c8f04cb31d6bb5957a0",
-      "published_at": "2026-12-30T08:00:00Z",
-      "publisher_url": "https://www.theguardian.com/",
-      "source": "The Guardian",
-      "sources": [
-        "The Guardian"
-      ],
-      "title": "AI agents could be tasked with running disinformation drives, experts warn",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQVc4blhhcVFzM2FGLVVCLW15TFMxVmtPT1VyWXNIS2FINHZfSzV4aktVREJuYi1vN29OZUJiN1RlNk1QLXhIWmtjTFROZ040SkVOWHRERl93RzJGZFdhM3hfdzVWSGFuX2MwYlZHeHpvT2d2bzh2aXRuamh2b3pjd2x4NS1JRzh3cXNzLXpUMk9UajBDR0RLRm52d0hKR1MyQl8zbEMyMUVrMUdBNFE"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "Google said on Tuesday that a hacker had stolen code from two of its AI models, marking the first time a major…",
-      "id": "59517b0c1869899be691",
-      "published_at": "2026-12-30T07:38:15Z",
-      "publisher_url": "https://www.euronews.com/",
-      "source": "euronews.com",
-      "sources": [
-        "euronews.com"
-      ],
-      "title": "Google says hacker stole code behind two of its Gemini AI models",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdjJpV3ZENmRLUE1NNWhNWENZbTVWOU1YSHY4NE02OFh2NWJGSlFwa1BqWHloekRSNXlNZmJDSWlvT1dDTWtqZFhwbXN6Y2pYX01FaXRMUTlGTU5IcmFjeHFIcXd1TC16UzlfQ2tZb1Zoc05ubzN2YVVtd1Z6ZEZYTmN4Z1JrVHk2SVdTUmxSbF9tOHNkVXZXWTQ5VHcyUzNQVFE"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "c899f86668db3823c553",
-      "published_at": "2026-12-30T07:36:18Z",
-      "publisher_url": "https://www.reuters.com/",
-      "source": "Reuters",
-      "sources": [
-        "Reuters"
-      ],
-      "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "2da712819560f3cb9a28",
-      "published_at": "2026-12-30T07:31:00Z",
-      "publisher_url": "https://www.theguardian.com/",
-      "source": "The Guardian",
-      "sources": [
-        "The Guardian"
-      ],
-      "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPblAwSXVWTGMtV1hadUNla3FVN1VFSlpSUGNyXzg5QzFUMzlpSEY0ZHBnbjlrMVlsTFNucjROUFRMOG5URUVTUTNtNGsyN3AtUUxsRU50eHB2Y3dMOW1OMTdYVkQwdHY2alZfRjhacTJmQWE3NlhJalpmZmxPRlhXTjZRY25wNUQ2ZjZaOUk5WDI0a283cEE"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "3c0ddc227e0b61c9b927",
-      "published_at": "2026-12-30T07:19:00Z",
-      "publisher_url": "https://www.calcalistech.com/",
-      "source": "calcalistech.com",
-      "sources": [
-        "calcalistech.com"
-      ],
-      "title": "Microsoft AI chief warns agents could earn their own money as automation threatens human jobs",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NeFd3NUxyUE1rc05hdjh1SHBJeG94QnAwVm5oRWtJeUk0alRmYkt4LVBvSTZYdEplMFdZVm1Zd0h0bkRqMTByRmJRVW93MzBhRjRXZTZITUZGbjNYUmN0LW1WMmFXNnM"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "7520c1960c60d57ae1f8",
-      "published_at": "2026-12-30T07:13:58Z",
-      "publisher_url": "https://www.abc.net.au/",
-      "source": "abc.net.au",
-      "sources": [
-        "abc.net.au"
-      ],
-      "title": "Google warned AI model, now raided by hackers, could cause 'harm at severe scale'",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX1kxYjYxWmlqak42LW1ld2FKNHlQTHNLdkN4VjB5Z3RwUG9hYmVQNGRZT2hxTzdXT2tFRHo3dWdtMUtnUGFMZmNzZm1QYU9wc1BKaWoySDI5bTRxZklsazEzZFRTY19wU21wbGhNTnhjdnFzN2dPV0lQSHYxU2VsRVN1WkdKTVpTdE14OVgtQkRzdUtqcm1xM0VQcDVDQVdDbTB4NQ"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "63f8f9b5fe99d9934867",
-      "published_at": "2026-12-30T07:08:00Z",
-      "publisher_url": "https://finance.yahoo.com/",
-      "source": "finance.yahoo.com",
-      "sources": [
-        "finance.yahoo.com"
-      ],
-      "title": "3 Cybersecurity Stocks Gaining Attention as AI Security Spending Comes Into Focus",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY0N6T2cyUFBzZ2FsTlpwV3hzTTNWX2s0Vk1mUzBsa082ajdyMnJqVUU4MndPM3Fxb1NINml0b2pueXIyQlYtNUJ5YnktV2oyc2FRakJJZlZQNC12eFlMMmtvN015MU9YZE5KQkVPVTNvSkFGWExydGszTWp6ZG5mUVk0bHRGbW85NU5hUFF0S01iTUtlTXc0QjFMOFIzX3V1LVVHQlBsSQ"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "e1df670e504349c415c2",
-      "published_at": "2026-12-30T07:00:52Z",
-      "publisher_url": "https://www.breakingviews.com/",
-      "source": "breakingviews.com",
-      "sources": [
-        "breakingviews.com"
-      ],
-      "title": "Rogue AI agents will start racking up costly bills",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSERjSlVISjdyTlVIcjNyZnNJWEpWaHI2bkdMOGpoOFVCT2FIOUl0UkN1VmJGaXpPRzI4NnRPNDRvTm1lcU5WaTlCcVVWZXpwRGxrd3lmdmtpa2RwNnkwMmhGdnV2Vi15ZHh3Ql9DMHA0bG5iQ2JVMlM2VzZCQnRveGVNQ1ctUjJ4ckRuZlF0VzJ0dHB2Y0hjcnE2NlZFQ0szTWN2YkZXTndpOThLZWxpOEtUV3o4QUU"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "44555be415a8984aac09",
-      "published_at": "2026-12-30T07:00:07Z",
-      "publisher_url": "https://www.scmp.com/",
-      "source": "scmp.com",
-      "sources": [
-        "scmp.com"
-      ],
-      "title": "China urges firms to unplug compromised networks as AI cyberattacks spread",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT3RVME16dFVQd29GaWVBLVZJbklnaDBFQ1lleW1qdkRvbGhfMFQ5MlEwZFExZW1rZ19uUWNmcDBhN3VlVTh5UjI4Z1RKS2JMMDZzLTdRcEVVMTd6TmhpeDhxamdvc1pPaXhPX0hfcWhjOHV0UDBhejBoZzRDdlE2X1pIbXhENXpsTUluY0c4aXBsVkRsWXBJMWJvSmVFS2gtZFBheW9fS1pPUkU1QTNOX3U0RlVmaTM1N0xPUGdLejTSAcABQVVfeXFMUEVrcDlXaWlIOV9nVHp3R29hZ1VRSU5mZEhZVVhtMnRzaXNuQUxxWHVHbjJGZ05qQ2NZUXRUdU5Tby1aa2FZRVVEel92d3d2N0NQVGZISU81ei1JcjBGeEpqV3ZCZXBMYk5Tak13Z0NxSUM0WTlPS2t4Z2IwVE12UEI3eTJEN0ZOcmx2ckFnWVRWTmxMdkdNQ3NYUUJtVmJPU3I4WmtyelFxeW1xWWNVeXlfT05La0RPdXBBZzhyVVZK"
-    },
-    {
-      "category": "Technology & Industry",
-      "enterprise_adoption": false,
-      "excerpt": "AI stocks ended 2026 on a weak note, but 2027 could be a huge year.",
-      "id": "63996d34230798cf5e27",
-      "published_at": "2026-12-30T07:00:02Z",
-      "publisher_url": "https://www.fool.com/",
-      "source": "fool.com",
-      "sources": [
-        "fool.com",
-        "nasdaq.com"
-      ],
-      "title": "5 AI Infrastructure Stocks With Massive Upside in 2027",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZzRkYmpyaHBFSmRLdHUzdnNJS3hJekE0VTI3YVNpek16bFh3V292UGlMbC00YmVkejRPSXlWU09jcmhvdGY4eUtZSXhCdExWVDNmUzJ5N09NWDVUM0dNbmdtb2lhWG9YRFhqcGliYi1Ba2JoRUhkQnhFTEljQU5Na09uVDJDR2prdGJZTktOdEJfRjZBYzFDcmhULUU4QQ"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "In audio obtained by the New York Times, Meta’s AI executive Alexandr Wang reportedly used a slur to disparage human intelligence in…",
-      "id": "5ffed4b3570a030e9af8",
-      "published_at": "2026-12-30T06:54:04Z",
-      "publisher_url": "https://www.cnn.com/",
-      "source": "cnn.com",
-      "sources": [
-        "cnn.com"
-      ],
-      "title": "Meta AI chief apologizes for using a slur to describe humans, says comments 'taken out of context'",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2J4eDhVMm0zZkFxMHJ2SXMwclN5MUktczJkYzlYQ2I1elRVWjlaR2FrZTVOXzVzam1wdUlpeEhoeEpYeHRXV3hxLVFUOUVONWVvcE93NDNDYzJ6cGNaU2cwZUcxZlhPclNJVHhUdHFlLTdtbHFIUXhCQWFUVVdPME9hODZZY3Y2UVpRVkQ3aU9qNjJqZUNXS2xXUGt4bFFNNm1kT05LS1h5YmREd0UxRlRBelhOVWcx"
     }
   ],
   "preview_attempts": {
     "003a1334b6f2f39d7809": "2026-12-30T13:45:04Z",
     "02695e1deabb9edbd068": "2026-12-31T06:43:38Z",
     "02c566341137225ac47f": "2026-12-30T22:25:18Z",
-    "089dfb1b91dfd84235d0": "2026-12-30T10:45:09Z",
     "0b1516937b987f2d8d49": "2026-12-30T13:45:04Z",
     "0b3c8309f75c38d397b1": "2026-12-31T06:43:38Z",
-    "0c8f04cb31d6bb5957a0": "2026-12-30T08:32:25Z",
     "0d341d12386bab288a37": "2026-12-31T06:43:38Z",
     "0d3f90d798fddca16ac4": "2026-12-31T06:43:38Z",
     "12a8561959acfcd41c05": "2026-12-30T13:45:04Z",
@@ -3306,21 +3060,17 @@
     "21bf55d2a6c1fc8566e2": "2026-12-31T06:43:38Z",
     "22937e193e772546b0a6": "2026-12-30T22:25:18Z",
     "231d2b7f627896e8e2b6": "2026-12-31T06:43:38Z",
-    "23377cbc152ceb11352a": "2026-12-31T04:45:03Z",
     "23a3a537d26c69f204c7": "2026-12-30T10:45:09Z",
     "243a4ab6a9d11729f18e": "2026-12-30T10:45:09Z",
-    "2667c30b33b7bc4a0b61": "2026-12-31T04:45:03Z",
+    "2667c30b33b7bc4a0b61": "2026-12-31T08:45:07Z",
     "2d4237a93ba053f19d73": "2026-12-30T13:45:04Z",
-    "2da712819560f3cb9a28": "2026-12-30T10:45:09Z",
     "30452c9c0afedc6da54e": "2026-12-30T15:44:58Z",
     "33587ad64b50676c812e": "2026-12-31T06:43:38Z",
     "3773fb3fad026bb85b2c": "2026-12-30T23:50:13Z",
     "3b4e77be1612a0313543": "2026-12-31T06:43:38Z",
-    "3c0ddc227e0b61c9b927": "2026-12-30T08:32:25Z",
     "40ec2e729c73145261e3": "2026-12-30T10:45:09Z",
     "412ae19066a9d978b883": "2026-12-30T15:59:05Z",
-    "424b19068ab3621f57f1": "2026-12-31T04:45:03Z",
-    "44555be415a8984aac09": "2026-12-30T08:32:25Z",
+    "424b19068ab3621f57f1": "2026-12-31T08:45:07Z",
     "4919ef7f8245bc5cf5f8": "2026-12-31T06:43:38Z",
     "49a29fc9a0fd2a9b4741": "2026-12-30T19:44:59Z",
     "4bb45e879dc2f4c055d9": "2026-12-31T04:45:03Z",
@@ -3334,10 +3084,9 @@
     "6098d3b61930d9df03f6": "2026-12-30T11:20:57Z",
     "61181c3ff428b148675e": "2026-12-30T18:09:46Z",
     "639a5a47c1d85efa3d73": "2026-12-30T22:25:18Z",
-    "63f8f9b5fe99d9934867": "2026-12-31T06:43:38Z",
     "65bd0d1817fde7384a4a": "2026-12-31T06:43:38Z",
     "664a2b333d8400939a4a": "2026-12-30T16:28:08Z",
-    "685a366d835718d52659": "2026-12-31T04:45:03Z",
+    "685a366d835718d52659": "2026-12-31T08:45:07Z",
     "68cfdf92d6fbe9e581df": "2026-12-31T06:43:38Z",
     "695d796becd76a071619": "2026-12-30T13:45:04Z",
     "6b0985d9f23bd203a59b": "2026-12-30T13:45:04Z",
@@ -3345,25 +3094,24 @@
     "6c1e1fd1230c5839b7f0": "2026-12-30T15:44:58Z",
     "6cfd5443119e49d0a445": "2026-12-30T23:50:13Z",
     "6d209b4f422d2dcc4097": "2026-12-30T22:25:18Z",
-    "6ff725b1c9301b24042e": "2026-12-31T04:45:03Z",
-    "7520c1960c60d57ae1f8": "2026-12-30T08:32:25Z",
+    "6ff725b1c9301b24042e": "2026-12-31T08:45:07Z",
     "75b87d6c93734747725c": "2026-12-30T23:50:13Z",
-    "75fe5f2e131c54b4d559": "2026-12-31T04:45:03Z",
+    "75fe5f2e131c54b4d559": "2026-12-31T08:45:07Z",
     "76968c722b28fb4c3e1f": "2026-12-31T06:43:38Z",
     "7ba14358ef06fde057bc": "2026-12-31T06:43:38Z",
-    "7dd107ecffad88acda4b": "2026-12-31T04:45:03Z",
+    "7dd107ecffad88acda4b": "2026-12-31T08:45:07Z",
     "7dfef56f9685fcfac42b": "2026-12-31T06:43:38Z",
     "7e00291180f8d76ca331": "2026-12-31T02:30:41Z",
-    "7e277ab43e8f5cdd6a0b": "2026-12-31T04:45:03Z",
-    "7ecb7eb784b990d075c9": "2026-12-31T04:45:03Z",
-    "8142205b5f6af56f0e17": "2026-12-31T04:45:03Z",
+    "7e277ab43e8f5cdd6a0b": "2026-12-31T08:45:07Z",
+    "7ecb7eb784b990d075c9": "2026-12-31T08:45:07Z",
+    "8142205b5f6af56f0e17": "2026-12-31T08:45:07Z",
     "8402993b396d168d9ca4": "2026-12-30T16:28:08Z",
     "84779cdd6efc5a9dec62": "2026-12-31T06:43:38Z",
     "84bdbcc94522a3718703": "2026-12-30T22:25:18Z",
     "85969a682a1fd90f6cd4": "2026-12-30T19:44:59Z",
     "87a111858a69173eed06": "2026-12-31T06:43:38Z",
-    "8acb0f58b718222d390c": "2026-12-31T04:45:03Z",
-    "8d9a6fb6790caf627ce7": "2026-12-31T04:45:03Z",
+    "8acb0f58b718222d390c": "2026-12-31T08:45:07Z",
+    "8d9a6fb6790caf627ce7": "2026-12-31T08:45:07Z",
     "8dc4bcbe3a2a1eca414a": "2026-12-30T23:50:13Z",
     "8fc7650626f111739fd9": "2026-12-30T18:09:46Z",
     "903ed44a12b9f66200b5": "2026-12-31T06:43:38Z",
@@ -3375,23 +3123,22 @@
     "9df9640a65a5d7a4cee4": "2026-12-31T04:45:03Z",
     "a3f95a0ee77dce36c472": "2026-12-31T06:43:38Z",
     "a52aee69d2c2bc9ae811": "2026-12-31T01:45:10Z",
-    "a796ad2aa11729edeadf": "2026-12-31T04:45:03Z",
+    "a796ad2aa11729edeadf": "2026-12-31T08:45:07Z",
     "a905f11264a29fd428a3": "2026-12-30T13:45:04Z",
     "aa65348801244655efc8": "2026-12-30T13:45:04Z",
-    "acfc8ddeccb24949b01a": "2026-12-31T04:45:03Z",
+    "acfc8ddeccb24949b01a": "2026-12-31T08:45:07Z",
     "ad075fd1cda14b3019cb": "2026-12-31T06:43:38Z",
-    "b0ea99aef2dad7545bf6": "2026-12-31T04:45:03Z",
-    "b38034bada13f75c40b0": "2026-12-31T04:45:03Z",
-    "b83908860e4df70eeb73": "2026-12-31T04:45:03Z",
+    "b0ea99aef2dad7545bf6": "2026-12-31T08:45:07Z",
+    "b38034bada13f75c40b0": "2026-12-31T08:45:07Z",
+    "b83908860e4df70eeb73": "2026-12-31T08:45:07Z",
     "b8ccbf09b4f1cd8270b9": "2026-12-30T15:44:58Z",
-    "c2ca621b156b003d4938": "2026-12-31T04:45:03Z",
+    "c2ca621b156b003d4938": "2026-12-31T08:45:07Z",
     "c4fe41efaf53302f4a6b": "2026-12-30T22:25:18Z",
     "c64fb134efd415350fd7": "2026-12-31T06:43:38Z",
-    "c7c7924a5d9de6885594": "2026-12-31T04:45:03Z",
+    "c7c7924a5d9de6885594": "2026-12-31T08:45:07Z",
     "c811ce3ad2169b44e186": "2026-12-30T23:50:13Z",
-    "c899f86668db3823c553": "2026-12-30T07:45:09Z",
-    "c8b26b186f6497eb64e5": "2026-12-31T04:45:03Z",
-    "ca39556cb7d76425e0ad": "2026-12-31T04:45:03Z",
+    "c8b26b186f6497eb64e5": "2026-12-31T08:45:07Z",
+    "ca39556cb7d76425e0ad": "2026-12-31T08:45:07Z",
     "cc2b1a57c9cb0f4200f6": "2026-12-31T06:43:38Z",
     "cc5e54d57b73c343be8e": "2026-12-30T10:45:09Z",
     "cce74d1f325b9836b7b3": "2026-12-31T06:43:38Z",
@@ -3405,7 +3152,6 @@
     "dfa4251451a3c2e8531e": "2026-12-31T06:43:38Z",
     "e029afb700361eda6b7d": "2026-12-30T21:45:03Z",
     "e1801d68089fd88ca77d": "2026-12-31T01:45:10Z",
-    "e1df670e504349c415c2": "2026-12-31T06:43:38Z",
     "e1e26d5cbe4a10b82578": "2026-12-30T07:45:09Z",
     "e4217c91296143df7413": "2026-12-30T15:44:58Z",
     "e688d91dd49ac9f869c9": "2026-12-31T06:43:38Z",
@@ -3414,13 +3160,12 @@
     "eb19f24168929b6aaada": "2026-12-30T15:59:05Z",
     "ec10e4ef67ae9f70fb87": "2026-12-30T18:09:46Z",
     "ef4aa22db79e74aa33db": "2026-12-30T23:50:13Z",
-    "f00d9641c9baf77a50e7": "2026-12-31T04:45:03Z",
+    "f00d9641c9baf77a50e7": "2026-12-31T08:45:07Z",
     "f28ebc26ad21eb6ec2b1": "2026-12-30T15:44:58Z",
-    "f330269db36a26500192": "2026-12-31T04:45:03Z",
+    "f330269db36a26500192": "2026-12-31T08:45:07Z",
     "f3837fd6a66960f4b87d": "2026-12-30T10:45:09Z",
     "f4c19d5fd535082777bf": "2026-12-30T13:45:04Z",
     "f8869140aac956f6a39d": "2026-12-30T23:50:13Z",
-    "f9154c5a9004b3aaabb0": "2026-12-30T08:32:25Z",
     "fa691980e1d41dbefc13": "2026-12-30T13:45:04Z",
     "fadc178524d5673cbac8": "2026-12-31T06:43:38Z",
     "fdb5c3075eead4e3a158": "2026-12-30T10:45:09Z",
