@@ -1,6 +1,48 @@
 {
   "items": [
     {
+      "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "2a07f6a50ef38ed307ed",
+      "published_at": "2026-12-31T18:57:48Z",
+      "publisher_url": "https://www.morganlewis.com/",
+      "source": "morganlewis.com",
+      "sources": [
+        "morganlewis.com"
+      ],
+      "title": "AI in Aviation: Contractual Risk, Passenger Data, and Biometric Technology",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ2tWMGkwUUg5NlloSFZUOHg3akxfV3gxYUxqQnJjenZfQjRsM0N3N3g5UWVfX1RYSDdxcER3dFcyZEhzcGxDSF96ei1Ob0Zoakt4SExQZ3ZvN0FJaWk3YzJySkYwM3l1ZUJ0eVlISXRKMXcxT29vT0M1aVdwTzQyc3Z1cjZERUZVV1hTYWhRdlBzTkxZRXBXdkNSMEFtSTRVanFsT0I4bXZTTDY0c0Rab05KUThUbmt0TnhuMUdoQ2prSDVTd0Q3OEJ5cEFyZ1Va"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "53c824396c62848ddc23",
+      "published_at": "2026-12-31T18:56:02Z",
+      "publisher_url": "https://www.equipmentworld.com/",
+      "source": "equipmentworld.com",
+      "sources": [
+        "equipmentworld.com"
+      ],
+      "title": "What do contractors want from AI on construction equipment?",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVFdyejVKOGZHYm5FQ0NEZHVBX2xDNDI5azkyLTNuOWJOZ0JsQXBUVldmU0oySG5YZ0FjRi1teGRkeHZHUVZXdjZwY2hYa1ZsS3pvd2xiYjh4S1gyaUlnVEd5UEZwN3JIcnB4SFUzUjZJZnMxcHhkb0N6Q3YweER4eFBaTWFJekpRWFhqdmw1XzdfcmU2VVNYb2pNQ3ZqQlZybkh4VjBhbjBhRmtQLVlzM0xId3d0TkpPMmdN"
+    },
+    {
+      "category": "Technology & Industry",
+      "enterprise_adoption": false,
+      "excerpt": "The chip giant may be mired in controversy right now, but it continues to push the envelope in AI.",
+      "id": "9ca78ce5d4a41e1b572b",
+      "published_at": "2026-12-31T18:35:02Z",
+      "publisher_url": "https://www.fool.com/",
+      "source": "fool.com",
+      "sources": [
+        "fool.com"
+      ],
+      "title": "Is Nvidia Still the Best AI Stock to Own?",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORjlUb1RYbUZNdHlQaWJKVWlDQzJNam4xZmRsX2NlYWJIQ3pDMmswY0pMbVUxbmZ1blZrQW1uMkNnbnhoYjBvWElPbjFTZDdDcUowTmJaWXJoVGVicDFCeVQ3R0hNZzdkT3g1MlFMck42MlJySEYwdC1LWHBTQ0UzS0ZmX0NUTXltMjRn"
+    },
+    {
       "category": "AI & Research",
       "enterprise_adoption": false,
       "excerpt": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down…",
@@ -13,6 +55,20 @@
       ],
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnpxRFVvTlI4VGRhRUtkLVZQMkluMWZHTmZXOV9Ob3hXYXM4X2dobjR1WmZKR21neFlvQ09VSnY2Sm16TWJTLWEzMG5ZV2c4alpXVnB1OVNkOTZ6WGRGZG8wSWtlRzgxdlRhT19NY1ZRZW1ob2VOOTREMmxPSmpuTy1fQmljMWZkcDBDZlJhWWNGQmIweVI2eV9BcXFZUi00ZUZzdjctOWl0MUM4V3Fz"
+    },
+    {
+      "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "The RAISE Act is similar to California’s SB 53 law, though it shortens incident report times and raises the fine ceiling considerably.…",
+      "id": "ba9ddff2facd188e7dec",
+      "published_at": "2026-12-31T18:05:08Z",
+      "publisher_url": "https://www.zdnet.com/",
+      "source": "zdnet.com",
+      "sources": [
+        "zdnet.com"
+      ],
+      "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONEZrckRfZjRMZ0RHYy1XTS04WkVUS185OUFrMUtwcy1PVzd4dnRIQUV2RDNqREttSkg4V3UyUXIycG4yQkJOVU1YRmZ3eGlBYmUyWEhlTjlfQU5BUjVBdEZzSXhqeWNmZmxoRFF4cG53SVVHeWNhOEx2blhnZGdNZnp5MHJINEU5Yl9rWkVZNThYbnc"
     },
     {
       "category": "AI & Research",
@@ -113,6 +169,20 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMnFLVkRTNW0yOE9wUEdTZ3FFUkFxX0NSUUFvckpheEZkLVJZNVgxSDgtSXBYekw0WFhaVWJScTEyRzZ0MHBYU1JRVW1Td0gwWkw1WE93b1pRY3V4R3JrLV9kX0cteFIyU1BZcGU0ZmU0a0xlU2xGYVpydDBqUjR6THpkcVp2d9IBiwFBVV95cUxPY2NxVzhLUlhVb0ZrSzRmaDdKclFWVVZnYXJ0cjVQQlduaUNmYUYyOHlUTk1NNmhtalBoSm1uX1ZhTGxjQTVzOHZiSjA0Zk11bFdQazVqN3J6SVoxUjRuUXV2UGFXNHl0S3V6WkF1OVJ6TUs5QnRuUEZscVlKNmNiemY4T3FTanhqN3Fj"
     },
     {
+      "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "163e680e6d9171a06b33",
+      "published_at": "2026-12-31T16:55:57Z",
+      "publisher_url": "https://seekingalpha.com/",
+      "source": "seekingalpha.com",
+      "sources": [
+        "seekingalpha.com"
+      ],
+      "title": "China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives (SMH)",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTWU2NjVrb29MbmhvN2M5RTdLMkZta2FvR0Z0MUc1Z0c5dTkxQWRicjkxS2NnVkdiV29FZDUtWWJ4S1JWckQxdEIxMHZsSmZCV3Jyb2MxSDYzd3BvX1pRX1RxOTFrekpYQ05CVGRhSEZ1bHBBSDhRc2g1VXdyQWxGT0h2MXR1VHBLVFJraFlPdXRRd0h0NFM4RXdkbHotaEp5aEdwUHZ2UmVSOS15SEVWMm4wdlI0ems"
+    },
+    {
       "category": "AI & Research",
       "enterprise_adoption": false,
       "excerpt": "",
@@ -141,8 +211,8 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN3NxMmNObndrYUxCMmRwVjluRFU3N1h4UGpwaWo1T3hRbElkRHZPMGszQld0cVB4d0xPNDY2cE5CMG56OTU3dUlBeFk1blRraDBkT1dtMEFvdk80YlN3TG5Md3hqYTBQOFA0QW9SckYzVFJWemtuTUxHb1RHTEJuZDRnZUdpRnRGdXIzLWlZZ3NucGlCWkU0T2V1emZ0eXB5d09HdHRTaHNQb2NKN293"
     },
     {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
+      "category": "Technology & Industry",
+      "enterprise_adoption": true,
       "excerpt": "Both companies depend on AI market demand to power their businesses, but only one is worth investing in right now.",
       "id": "aca6c20e661e960569a6",
       "published_at": "2026-12-31T16:45:45Z",
@@ -521,8 +591,8 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeW40ODgtVnFyd1JYRWk0bzF2UHF1VERpQklPaFIzUXhRZ1hLSnRkWXNyWXRuZk9heHV6M0VGR1JlZHkwZi10TXJJYzBTcHBtMW5uNWpjc2c5U2hUQTB6WmV1ekpsT2tqdHd2dVJIRzlaNnNJRVBRcWNmcDdxbm9ra21XZ2tEd0xjYktVeHlkOWtWc3hid1N6ZTJ5Y2t4WWJB0gGmAUFVX3lxTE41cjAzdUFydkhINEtoVXlTNkhXQ0dFbF9WbExIQXg1cmMxODl2UF9sX3BVNUt3eVhmTTFKb0ZQcVR1UGJsVHR5SzRyR1BjcnNQRmt6ZzY5LXV4Y29oQWM1ZFN5Nk9xdDBGVFFsUG9oZEk2c1h2OUR4RHJsUFNkNVJNaDNzczQwdzZFWFRXS3I5bUdqRFgxbEdRdnAyWXpPY2RYbkNfaVE"
     },
     {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
+      "category": "Technology & Industry",
+      "enterprise_adoption": true,
       "excerpt": "Orlando Health says its plans to begin restoring use of its electronic medical records system across the organization Thursday morning, after completing…",
       "id": "3930e387d0da09f16d0a",
       "published_at": "2026-12-31T15:18:00Z",
@@ -1896,6 +1966,20 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnk3enFUREFZZVVXT2ZxNnh5RHRFWXRabURXVDVDSThMN2h0b29NYlhMTzZPSVcyd3F2U0RmQkJweVZVVmZJQ084UWw4QUE4aEJZUWUtUFpYUUxfeTVsd0tZWUk3RlFIc3hSc01zWk5qeG1DSlVMN2pseWhldzN4V05CWnNTaGktS2RXbmpLOXR5aS1BbDdr"
     },
     {
+      "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "7dd107ecffad88acda4b",
+      "published_at": "2026-12-31T03:49:07Z",
+      "publisher_url": "https://www.reuters.com/",
+      "source": "Reuters",
+      "sources": [
+        "Reuters"
+      ],
+      "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc"
+    },
+    {
       "category": "AI & Research",
       "enterprise_adoption": false,
       "excerpt": "",
@@ -2921,118 +3005,6 @@
       ],
       "title": "China Challenges U.S. AI Dominance With New Global Organization",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQU5SRm5IcC0tVEZFOTZKckE3NlVWYWRtcFFtNFFacG5LcmZESXFSZU1RQ3EwTHRBN0ppUndzbUJhUmx4NWticThOSmRRQWpZRm51Uno2bDhEbkpTWENrR2tjM2VBVC1LbE5SdmRkVVVLb2pxWHRVTHdmcktnZkRDaHlaLUFkWWVsd2tuUWtCQzBFNm9hWW1TWkMxNHRhQ3NXSjZSb2FuVdIBrAFBVV95cUxPdGRPMFZpN3h0QWREbXZyUXppRzZEem4tOE1kTG95Q0c5RC1BczFMYkNSTVhTQ3ZfTkllRUV3eG9RTUZKZnFRb0FxeldMbmNXUWZVcHpNNHhVUUpKLVRqNjhlcWdyQzNHNnF0Ui13elRVaUNLaDlHVVZMeXA5VVhKd1BvdUVhNVJ2RVB1aFRfYXpoTDhVb3hHclU4d0xpSUtYM1pqZHU3MUpXX2Q3"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "Anthropic has yet to publicly comment on the allegations.",
-      "id": "bd3033e843f54636d916",
-      "published_at": "2026-12-30T18:56:55Z",
-      "publisher_url": "https://www.engadget.com/",
-      "source": "engadget.com",
-      "sources": [
-        "engadget.com"
-      ],
-      "title": "SpaceX Reportedly Used Anthropic's AI Models To Train Grok",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY0ZmMHVYSzcxRU5Xc0NxSmw0RkF5elBDXzQ0NUNEWTF0UlBPX0FibzFiZXZ2SlhyVmtucy1KMmd6ZXFnTnZpbnRJRXMyMHRUMFYwQkxyNjNxZnAtLTBRWmM4dFQ1THlUZFlSeUpRME55YmtKT3ZsVUNyZjBSeXFWbVdxZmQ1b3dvZEhqanFRMWJnQnJ0Wmc"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "Gemini, Google’s artificial intelligence assistant, has reached 1 billion users, the company reported earlier.",
-      "id": "db72aa5ead6f2c943089",
-      "published_at": "2026-12-30T18:56:33Z",
-      "publisher_url": "https://www.newsnationnow.com/",
-      "source": "newsnationnow.com",
-      "sources": [
-        "newsnationnow.com"
-      ],
-      "title": "Google says hacker stole code for its AI models",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWm9yX1NvdDI4QXQ3SE85ZF9pR0poTjl0X00wSXdBWVFBSkYzelBjalgyU3JaMEtpRUNRWW5TY3djMGFjWDNIMjlCQWV4dFpGVy1NSHVNMXhEeG1GckZmdWJUNUlaZ2xmQ3hOQ2h6RGVFQUc4QU50WWVrbUVwcU5tZl9PeGszbGgwZ0HSAY8BQVVfeXFMUFhtVXRFUVAwYzRKVDhKbEh3T3A5MVM5Y0ZkcW9pZUt4Y1ZRZ2p3T3hSU1NrZGZXY3JOcFJFb2JpUW41djVJVXFyVnhCdG5vRk9ZZUJEX3dRTm9WMXlMVHFQZHd0WXBYN0dSMjBOaTNBTFdoU0hqXzg1X241YnR5bENKYkhYZy1zOVBrVTM5Njg"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "21bf55d2a6c1fc8566e2",
-      "published_at": "2026-12-30T18:56:01Z",
-      "publisher_url": "https://www.transparencycoalition.ai/",
-      "source": "transparencycoalition.ai",
-      "sources": [
-        "transparencycoalition.ai"
-      ],
-      "title": "2026 Year in Review: 23 AI bills the Transparency Coalition helped become law",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQazQzMVZqUmdYQk94X0lJYW9Na3lpTTE5dlFOUk1lMWhOamY5Nkd0VU50VnJtenBRaC1mcTFOd2RDOS1FM0NKQ3VNcGFuVktlczY2eEtIVkZEZkRXM3B3dTN5eW9JTFdZbHRPVGtMNlRDSG42V3N0Y1NCYUpEMHExWWlBWjQtcE85Mmdid3lEbFd3V083YkZlMEQ2YUNPSk5qVVM3Z0d2VUxOUGZMR2ZpbnVNMnA"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "e029afb700361eda6b7d",
-      "published_at": "2026-12-30T18:50:59Z",
-      "publisher_url": "https://finance.yahoo.com/",
-      "source": "finance.yahoo.com",
-      "sources": [
-        "finance.yahoo.com"
-      ],
-      "title": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMks4NmpJbFZZMW5td0VfQVdXNmZONlNHeG1PZm9wV3U5Y05BaE9rcnA1Rm5qcE5YMkFVazZwblAzR2JqRHo1eUwtQy0xTWNVVUhfSjBMaXJfTFZZRVI1QmxwVDcwcVplX0xtWnV6MmhvT2pRUHJsOEgybkFfYkxLZlViNEE1eHo0enJlOEFJXzZZRzZTZHJoTjBHYnpjOGo2UXFmeFVfRXpsV29HbFc2Vm10elYzUktoQ2YwQWJFckhoLTFiaFhnYm1lVktoc0pSMGZxcGw5NW16aWxZdGppek1sVkZGNU5ITDlNNy02TGU3UjdBTXc"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "In a blog post, the company said a rogue actor 'exploited a vulnerability involving an employee credential' to access copies of code…",
-      "id": "b42966ec83262941fc87",
-      "published_at": "2026-12-30T18:46:58Z",
-      "publisher_url": "https://globalnews.ca/",
-      "source": "globalnews.ca",
-      "sources": [
-        "globalnews.ca"
-      ],
-      "title": "Google’s Gemini AI code stolen in hack experts say is ‘chilling’",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TUE92VmM3cW1XRTlrVFlIMGh3QTlyVVE4WWJRWnhzbnJncnFjOFRLejZFUmRiLWNXUDdqYlJjSzc5OWVmNjJtTDZLdDNzZ2tHQkRjNTVBaHpOWXBBZFNtODBFclNrd0ZhbWpReExlVDhidw"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "8dc4bcbe3a2a1eca414a",
-      "published_at": "2026-12-30T18:45:29Z",
-      "publisher_url": "https://www.reuters.com/",
-      "source": "Reuters",
-      "sources": [
-        "Reuters"
-      ],
-      "title": "US judge will not block Meta layoffs allegedly guided by AI tools",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUVBOWENwVnBXRDNrLVNNRlJodVEyd2t2UGQwYm5yRENockhkS0dWWTFoTlhiRzV3bGMzUlVBT2pkUWFPUnN4Qk5nRkMzaWdobDlhN0Fxc1g3QllGVnJzaEwyTmxiTGxmMFNlaDJYcGVDWXlRRVJlLW9RdWRRZEpibzhqWGRKTnViY0JqMmpwYk1tX3R6NEk2WURFNE44MFd2b1ZBWFJDSEtlbzFRMlh5aGF2cEhMblBEX0E"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "It’s the “moral crumple zone”: In one experiment, an AI agent sent out a bad report on its own, and the employee…",
-      "id": "0b043c5308daf9a1f58a",
-      "published_at": "2026-12-30T18:45:00Z",
-      "publisher_url": "https://fortune.com/",
-      "source": "fortune.com",
-      "sources": [
-        "fortune.com"
-      ],
-      "title": "The AI fear has moved from AI taking your job to an AI agent screwing up your assignment",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYXRkYjRtYkdBdDZJZzJMTHBqVk9JRTNyWUd3VFFsMUtDaElDcFdOQUdRM0VOSnpDbVh2RTJxdHdfMHFxb3NWTWoyRjlkVG4xbW1FWUh6ZU9IQlRaOXhXSFphYWFqN0dkQjZEQnlrQ3pUM3ZhcWpCakgzWTRxZ20yVnk1Y0JVdjl4WXg1YWk2TE5Qdw"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "7dd107ecffad88acda4b",
-      "published_at": "2026-12-30T18:43:15Z",
-      "publisher_url": "https://www.reuters.com/",
-      "source": "Reuters",
-      "sources": [
-        "Reuters"
-      ],
-      "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc"
     }
   ],
   "preview_attempts": {
@@ -3041,16 +3013,17 @@
     "0d3f90d798fddca16ac4": "2026-12-31T16:45:20Z",
     "105f5c47914ec369a775": "2026-12-31T16:45:20Z",
     "15e7fe4c8cc3c7c6415d": "2026-12-31T16:45:20Z",
+    "163e680e6d9171a06b33": "2026-12-31T18:58:53Z",
     "16bfc0fdae0d6b3fc121": "2026-12-31T10:37:03Z",
     "179468a3182c50391a5b": "2026-12-31T16:45:20Z",
     "19d0c7258df0867906c4": "2026-12-31T11:30:08Z",
-    "1c7f35a5132f456ffaca": "2026-12-31T14:56:47Z",
-    "20ea5c8b8de0e6041071": "2026-12-31T14:56:47Z",
-    "21bf55d2a6c1fc8566e2": "2026-12-31T16:45:20Z",
+    "1c7f35a5132f456ffaca": "2026-12-31T18:58:53Z",
+    "20ea5c8b8de0e6041071": "2026-12-31T18:58:53Z",
     "231d2b7f627896e8e2b6": "2026-12-31T16:45:20Z",
     "2605fface26041dff1d9": "2026-12-31T18:37:44Z",
     "2667c30b33b7bc4a0b61": "2026-12-31T08:45:07Z",
     "26e13727d84598462762": "2026-12-31T10:37:03Z",
+    "2a07f6a50ef38ed307ed": "2026-12-31T18:58:53Z",
     "2e1c7f5a3569cf6b9e19": "2026-12-31T10:37:03Z",
     "307755050c13bad69bf4": "2026-12-31T14:56:47Z",
     "3077d5f9b2c07bf70379": "2026-12-31T14:56:47Z",
@@ -3059,8 +3032,8 @@
     "36cf59c04a46589cfcf6": "2026-12-31T16:45:20Z",
     "3773fb3fad026bb85b2c": "2026-12-30T23:50:13Z",
     "37f5aa1351fced6f754f": "2026-12-31T16:45:20Z",
-    "3a8a2656510d1e37f889": "2026-12-31T14:56:47Z",
-    "3b4e77be1612a0313543": "2026-12-31T14:56:47Z",
+    "3a8a2656510d1e37f889": "2026-12-31T18:58:53Z",
+    "3b4e77be1612a0313543": "2026-12-31T18:58:53Z",
     "3b8c8f2a28b50c31823a": "2026-12-31T16:45:20Z",
     "424b19068ab3621f57f1": "2026-12-31T08:45:07Z",
     "440a907715515c146c7f": "2026-12-31T14:56:47Z",
@@ -3076,6 +3049,7 @@
     "4f7abcaa14cd6f015ad4": "2026-12-31T06:43:38Z",
     "4fd5bca3d5fb1f2f9c4f": "2026-12-31T16:45:20Z",
     "5290992958da5ee40344": "2026-12-31T01:45:10Z",
+    "53c824396c62848ddc23": "2026-12-31T18:58:53Z",
     "576c793e90088aec0cfa": "2026-12-31T14:56:47Z",
     "592cdb967610cf60a28c": "2026-12-31T14:56:47Z",
     "593c902bad0036e0c744": "2026-12-31T18:37:44Z",
@@ -3106,12 +3080,11 @@
     "84779cdd6efc5a9dec62": "2026-12-31T11:30:08Z",
     "8536d088b4776b4f8dc1": "2026-12-31T10:37:03Z",
     "8d9a6fb6790caf627ce7": "2026-12-31T08:45:07Z",
-    "8dc4bcbe3a2a1eca414a": "2026-12-30T23:50:13Z",
     "8f48428f8548c6bc4985": "2026-12-31T16:45:20Z",
-    "8f8158da27a522516a27": "2026-12-31T14:56:47Z",
+    "8f8158da27a522516a27": "2026-12-31T18:58:53Z",
     "8fe379464b52f6991ccb": "2026-12-31T14:56:47Z",
     "93a7cff3e5e49c2fd923": "2026-12-31T01:45:10Z",
-    "980775fbac6371425370": "2026-12-31T14:56:47Z",
+    "980775fbac6371425370": "2026-12-31T18:58:53Z",
     "98e739d40a401119a61b": "2026-12-31T16:45:20Z",
     "9a29a0d1ada604626ec5": "2026-12-31T14:56:47Z",
     "9dc75a423a9fcb5e4990": "2026-12-31T16:45:20Z",
@@ -3126,7 +3099,7 @@
     "ac92237f028fd1ab4306": "2026-12-31T16:45:20Z",
     "ad075fd1cda14b3019cb": "2026-12-31T06:43:38Z",
     "b0ea99aef2dad7545bf6": "2026-12-31T08:45:07Z",
-    "b3b6aa1f799927f12f30": "2026-12-31T14:56:47Z",
+    "b3b6aa1f799927f12f30": "2026-12-31T18:58:53Z",
     "bf33f5a633ebcf0f922b": "2026-12-31T14:56:47Z",
     "bf7e9443a484c1a5e512": "2026-12-31T10:37:03Z",
     "c0ae011f5b50f6aca026": "2026-12-31T16:45:20Z",
@@ -3141,13 +3114,12 @@
     "cce74d1f325b9836b7b3": "2026-12-31T06:43:38Z",
     "cefcf6914064499ae358": "2026-12-31T14:56:47Z",
     "d0ac45888a57b6c6a977": "2026-12-31T18:37:44Z",
-    "d1bcefeb0726cc0b9c18": "2026-12-31T14:56:47Z",
+    "d1bcefeb0726cc0b9c18": "2026-12-31T18:58:53Z",
     "d1e3cac13f51e4883ebe": "2026-12-31T11:30:08Z",
     "d4470f09b585789dbb1d": "2026-12-31T16:45:20Z",
     "d79c87473a94b7b22acc": "2026-12-31T16:45:20Z",
     "dbb305ba57f0da1547e6": "2026-12-31T16:45:20Z",
-    "dc2ccfaaa515fff9ca7a": "2026-12-31T14:56:47Z",
-    "e029afb700361eda6b7d": "2026-12-30T21:45:03Z",
+    "dc2ccfaaa515fff9ca7a": "2026-12-31T18:58:53Z",
     "e1801d68089fd88ca77d": "2026-12-31T01:45:10Z",
     "e50e68b2c98739eeaa07": "2026-12-31T14:56:47Z",
     "e688d91dd49ac9f869c9": "2026-12-31T11:30:08Z",
