@@ -1,4 +1,5 @@
 import sys
+from html import unescape
 import json
 import re
 import subprocess
@@ -21,13 +22,22 @@ def story(title="AI agents hit critical vulnerability", url="https://www.reuters
                 excerpt="A published feed excerpt describing a confirmed issue.", published_at=n.iso(at), category=n.category(title, ""))
 
 class NewsDeskTests(unittest.TestCase):
-    def test_story_read_more_without_email_share(self):
+    def test_story_read_more_and_email_share(self):
         article = story(title="AI & Gemini: what's next? — 2027", url="https://www.reuters.com/story?a=1&b=2")
-        html = n.render_article(article)
+        archive, codes = n.reserve_share_links([article], {})
+        code = codes[article["url"]]
+        html = n.render_article(article, share_code=code)
         self.assertIn('class="read-more" href="https://www.reuters.com/story?a=1&amp;b=2"', html)
         self.assertIn(article["excerpt"], html)
-        self.assertNotIn('class="share-link"', html)
-        self.assertNotIn('mailto:', html)
+        href = unescape(re.search(r'class="share-link" href="([^"]+)"', html).group(1))
+        parsed = urlsplit(href)
+        self.assertEqual(parsed.scheme, "mailto")
+        self.assertEqual(parsed.path, "")
+        self.assertEqual(parse_qs(parsed.query), {
+            "subject": ["Article from ExtremeBrain"],
+            "body": [article["title"] + "\r\n" + n.SHARE_BASE + code + "/"],
+        })
+        self.assertEqual(archive[code], article["url"])
 
     def test_static_fallback_edition_has_no_email_share(self):
         html = (n.ROOT / "index.html").read_text()
@@ -35,8 +45,30 @@ class NewsDeskTests(unittest.TestCase):
         self.assertTrue(articles)
         for article in articles:
             self.assertEqual(article.count('class="read-more"'), 1)
-        self.assertNotIn('share-link', html)
+        self.assertNotIn('class="share-link"', html)
         self.assertNotIn('mailto:', html)
+
+    def test_short_link_stability_collision_and_destination_validation(self):
+        item = story(url="https://www.reuters.com/story?a=1&b=2")
+        archive, codes = n.reserve_share_links([item], {})
+        code = codes[item["url"]]
+        self.assertEqual(len(code), 10)
+        self.assertEqual(n.reserve_share_links([item], archive), (archive, codes))
+        existing = {code: "https://www.reuters.com/previous"}
+        extended, extended_codes = n.reserve_share_links([item], existing)
+        self.assertEqual(extended[code], existing[code])
+        self.assertEqual(extended_codes[item["url"]], code + n.sha256(item["url"].encode()).hexdigest()[10:12])
+        for invalid in ["javascript:alert(1)", "https://127.0.0.1/a", "https://evil.com@reuters.com/a",
+                        "https://extremebrain.com/s/anything/", "https://www.wired.com/a"]:
+            self.assertEqual(n.reserve_share_links([story(url=invalid)], {}), ({}, {}))
+        with self.assertRaises(ValueError):
+            n.reserve_share_links([], {"../../path": item["url"]})
+
+    def test_google_news_short_link_keeps_published_article_destination(self):
+        item = self.google_story()
+        archive, codes = n.reserve_share_links([item], {})
+        self.assertEqual(archive[codes[item["url"]]], item["url"])
+        self.assertNotEqual(archive[codes[item["url"]]], item["publisher_url"])
 
     def google_story(self, key="one", **kwargs):
         item = story(title="Company deploys AI agents", url=f"https://news.google.com/rss/articles/{key}")
@@ -645,7 +677,7 @@ class NewsDeskTests(unittest.TestCase):
                 self.assertIn("About Us",html)
                 self.assertIn("Copyright &amp; Attribution",html)
                 self.assertIn("without advertising or subscriptions",html)
-                self.assertNotIn('mailto:', html)
+                self.assertIn('mailto:?', html)
                 self.assertIn('href="https://www.linkedin.com/company/extremebrain/" target="_blank" rel="noopener noreferrer"', html)
                 self.assertIn("content removal requests", html)
                 self.assertIn("Contact us on LinkedIn", html)
@@ -655,7 +687,7 @@ class NewsDeskTests(unittest.TestCase):
                 self.assertIn('target="_blank"',html)
                 self.assertEqual(html.count('<section class="column"'),3)
                 self.assertEqual(html.count('class="read-more"'),1)
-                self.assertNotIn('share-link', html)
+                self.assertEqual(html.count('class="share-link"'), 1)
                 self.assertTrue((root/"_site/assets/brain-in-a-jar.webp").exists())
                 self.assertTrue((root/"_site/assets/auto-refresh.js").exists())
                 self.assertIn('src="assets/auto-refresh.js"', html)
@@ -663,6 +695,14 @@ class NewsDeskTests(unittest.TestCase):
                 self.assertEqual(marker["edition"], n.iso(NOW))
                 self.assertIn(f'datetime="{marker["edition"]}">Dec 28, 2:00 PM CT</time>', html)
                 self.assertNotIn(">Updated ", html)
+                archive = n.load_json(root/"news/short-links.json", {})
+                code = next(iter(archive))
+                redirect = root/"_site"/"s"/code/"index.html"
+                self.assertIn('content="0; url=https://www.reuters.com/a"', redirect.read_text())
+                n.render([story(url="https://www.reuters.com/new")], NOW)
+                self.assertTrue(redirect.exists(), "Aged-out article lost its redirect")
+                self.assertEqual(n.load_json(root/"news/short-links.json", {})[code], story()["url"])
+
 
 
 
