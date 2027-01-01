@@ -1,6 +1,104 @@
 {
   "items": [
     {
+      "category": "Technology & Industry",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "371fd3d5f3fe2da73740",
+      "published_at": "2027-01-01T02:04:00Z",
+      "publisher_url": "https://siliconangle.com/",
+      "source": "siliconangle.com",
+      "sources": [
+        "siliconangle.com"
+      ],
+      "title": "The FAA secures the option to buy potential 10% stake in AI startup Air Space Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeExvTW55U243QjlvNlhoZ25IclV3RFNKb01SbExtQmpPZDQ5Ri1hN2x1R01XVzAxWEJUWVBJMy1fdGpHWG55VkxmSGpLeHRPTS1LdjJmVVotbUpkc0dZN2dubk5QZW9EWTBsZ3dXMHItS1BZODlqbC0yUm5lZlMtUVZEYVlHRVNpUk5xemNKSmgyUWpIRXh3OEttS25BX2RzUi1HVFd6UEpUc2RfNlVUV0FwR2dDSUR5SUp5SFc1RXJPWk5V"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "a5630b901f896fa2ae22",
+      "published_at": "2027-01-01T01:56:00Z",
+      "publisher_url": "https://siliconangle.com/",
+      "source": "siliconangle.com",
+      "sources": [
+        "siliconangle.com"
+      ],
+      "title": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbUotUlBod3FWSFhteF9uZjFsVXZlN3d4LWdfUWNCU0V2Wl9ucndDcUNWYjg2NnlTM3lXd0dfUG05c3VHMVdheHNfTEhibExHM2t2QThCSUltTXJQVWtWVjV1MDI4ZkhsMWhreFoxYk5DRFFlbDItSlRCVHptdFM3b3NmZE50WWxFdHJXc3lONUNxZk9w"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "47a20aa2ea113f0e7d8e",
+      "published_at": "2027-01-01T01:33:18Z",
+      "publisher_url": "https://www.gpsworld.com/",
+      "source": "gpsworld.com",
+      "sources": [
+        "gpsworld.com"
+      ],
+      "title": "Esri Brings Location Intelligence to AI Agents",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LWVRvcGxjQTB3YTNPeEtKdUhzMFVPUkwwdWtabWpjcUhBRUZnMTc3bXFrSi1PbGJhZ1l6azRONzRXZzM1MmNRNFZZZEJHWG0ySWNsRlExbkd4TkxZV3JwOEo4cWxZUnBYb3A5aEtjSS16LXBDbDdXY0JNQ28"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "Imagine serving a table of customers, only to realize they've left without paying.",
+      "id": "6b73323c55724d3c7735",
+      "published_at": "2027-01-01T01:31:10Z",
+      "publisher_url": "https://www.cbsnews.com/",
+      "source": "cbsnews.com",
+      "sources": [
+        "cbsnews.com"
+      ],
+      "title": "Denver restaurant owner says AI images suspected in dine-and-dash",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaUhMY0NWNUVhdmlkM21udmQwVFFpOFdfcnM0aHJod3dXWEJDQ0JOSTdudFVJNTB4U19KcnBBd1pLSXpBMVlUbC01MlFBc1RlVzllMTFvWk5rRm01dFRPRV8tbE9XMmxrU2luUkZPeTN6UWl5cFlJVXRmZzhacDZndkhB"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "0e37f83b7e377902f56e",
+      "published_at": "2027-01-01T01:24:16Z",
+      "publisher_url": "https://www.nytimes.com/",
+      "source": "The New York Times",
+      "sources": [
+        "The New York Times"
+      ],
+      "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kVklUZ212UmpWMDBONjdjTXRtb2FVdlZhS0FqRkhtQVo2MXl5TUtOVFItbWxZbFpkZUJHRVVFSDRQaHljekczc29Ia0t1ZzlaZE5EMU5BelgwRGlHUTFzNk5GV0tEY2l3dVkwM2VDaVhXNnlmU2lLUGJCM08"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "27b51edb77b3b6b0732f",
+      "published_at": "2027-01-01T01:15:21Z",
+      "publisher_url": "https://www.forbes.com/",
+      "source": "forbes.com",
+      "sources": [
+        "forbes.com"
+      ],
+      "title": "Will Hollywood Finally Surrender, More Widely Adopt AI Tools in 2027?",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNejFna05EWDBZLVBzLXltaEtVM20tak1NOFFDZzJMeEQzOTBCYksxdERlUmdZY2htRkdTY0NJXzE0eDNYM3VpN1FYdFdxdXAwcm9SOHlEYzZTWnFhdnlqVzBvQ0gtdmp6Zm9MX2lsWFNwZDU3ZkFLRVQ1dnVMYmxQdGE4eGtfVXZjclpfVTVoMTF3NjhaR25oY3JxTzBwUzlDcUhyQ2R3YndLQTlnX0JOOHRwdUVqQQ"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "f4a95c46e0b9598ff196",
+      "published_at": "2027-01-01T01:04:29Z",
+      "publisher_url": "https://www.ft.com/",
+      "source": "Financial Times",
+      "sources": [
+        "Financial Times"
+      ],
+      "title": "Why China is worried about AI’s encryption threat",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcU5QRHJoUnZ2N3RZeGxTSHlTcTZHZnFDZjYyVDJndU9fR2FObk04NDJGN1R4cm11R0RrTENIODVIMjY4RWpWZExZcjJJVldPZXlTZE5tWjFUVFZfWkxLTHpFUl8tZlAtbHlHOXdUQUFoVGJvUHdueUVqWFZhZTZ2ZnlqSnA"
+    },
+    {
       "category": "AI & Research",
       "enterprise_adoption": false,
       "excerpt": "",
@@ -18,6 +116,20 @@
       "category": "AI & Research",
       "enterprise_adoption": false,
       "excerpt": "",
+      "id": "0c202fbdd545284468d7",
+      "published_at": "2027-01-01T00:25:00Z",
+      "publisher_url": "https://siliconangle.com/",
+      "source": "siliconangle.com",
+      "sources": [
+        "siliconangle.com"
+      ],
+      "title": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT3ZLdHBISzRBNlBfcHlPZVREdmZkTnFwSW9rVEI0NzFWdS16UkY3Si1yNHpNSVZWeWlZVlhZaGQxWGJVTFU0MU1oclBkOV9QZ0x2RUp3VDY4b3ZwSWdYTDVsR1E0bnhiMlRCOEZhczVCTXVUQUlnbTdtN2RIVWpxYkp0akJ4VEJPMXdjajFTMDZQWVRFb2xKcXNVSFM5WUtXbXVXUWFzNVl2UTA"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
       "id": "b584a141f3fc450f0a9c",
       "published_at": "2027-01-01T00:24:46Z",
       "publisher_url": "https://www.forbes.com/",
@@ -27,6 +139,34 @@
       ],
       "title": "AI Labs Now Decide What Their Customers Are Allowed To Build",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSGNYbHdZQ3BXYmFuTmJCWk84dlUzdkFKblVHQmFlb2VXNGxmMEhGYVBiN2gwcmIxYXJldkZYbTBvdmlsaTV5M192WFNQVlZPLVM2N3hOOWtIYTdEWGNyc3hhVVVVbDFaWDIzVnd2TGtLamlsQW5pWVFUNWZYczFoZThZdGxVcFpoc1hRYjY2TTV1VURSbHBNMnF2ckc3Ykt5bW9HSUJuaVpqa0hsc1VEblBtSzY"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "4117fd0ea147508409fd",
+      "published_at": "2027-01-01T00:20:01Z",
+      "publisher_url": "https://shattered.io/",
+      "source": "shattered.io",
+      "sources": [
+        "shattered.io"
+      ],
+      "title": "IOI Opens MELD, PatientGen: 2 Healthcare AI Tools",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRk9XVEozTlRSWVE4Mmd1TzhuZFZiY3U2cTZfZE9LS2VEcmw2dzNZSlZ3Z3BJN0RPUHFTWEU0cS1ab3FMMmlGT0JQaGFLN2QwYi1peU85ZWpMOFpaYXRaMEh1TkxKYzNHWU96UVdyU1Y5MTg3dVBacmlQT1V6N0pLUjZUR3FrMXdSdklqeDZkYXpzQ0EtRktnZUJR"
+    },
+    {
+      "category": "Technology & Industry",
+      "enterprise_adoption": false,
+      "excerpt": "The Federal Aviation Administration (FAA) has signed a deal with Air Space Intelligence (ASI), the startup behind the agency’s AI-powered air traffic…",
+      "id": "a89a1fc926c006d369e3",
+      "published_at": "2027-01-01T00:20:00Z",
+      "publisher_url": "https://thehill.com/",
+      "source": "thehill.com",
+      "sources": [
+        "thehill.com"
+      ],
+      "title": "FAA says it landed ownership stake with AI startup Air Space Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlI4TGpTcXYxdzc1UjhHaTFBX3p5MHVlSl9waDdOZWN4c3kzWkdwZkl0QTRNZ3ZWY2E1LWJzcGpmR1BzczFFd0lLeWZ0OUdab2JPa2pjLU44XzRmX0ExSEI4aUJoT2Q2SzNKOHFLOWtoWXhyTkphckVaeFFkNlV0V2dB0gGHAUFVX3lxTE15eF8tTUFKTmRZdVowOUh0a3EwRU1Dc2RhaENhQlZNVVBvZExBNDFrQi1PRmxSbVgzbHFoTl96RFVtVUNCVTJtd1prNTVkMFRMdlg5UlZham5aYWZBMkFiXzNlckpMSmNHTncxdmRTNFBIdTlpZmE2NXEzemtfdTAwaXcteGxVRQ"
     },
     {
       "category": "AI & Research",
@@ -2948,145 +3088,21 @@
       ],
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPZlNrQnRJczhXenFfa0ZUbFJPeHVoM3VKVGtJUWpCamEtYk8zbl9ITzBEazdKdnExSjJ3VFp3Y1o5MnhLM1BMOHdkN3NBU2dvaU9FcXd0UUg3T0JBZVdmd2VNNTh4aDBxNWo5Y252U3FkTzlJbTIwbjFiVUg0eWs"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "ad075fd1cda14b3019cb",
-      "published_at": "2026-12-31T02:07:00Z",
-      "publisher_url": "https://news.wttw.com/",
-      "source": "news.wttw.com",
-      "sources": [
-        "news.wttw.com"
-      ],
-      "title": "AI, Artemis II, Cancer Vaccines and Climate Change: Looking at Science in 2026",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTDVqU0lkVjFlT1hRSDVtVEdrb0pXd1RLREdLM2dzdGk3NkJtbEhMbVpVd3J1SHNTTHNVVjMxdThfM24ydGoyZl8xWThKZnc1elB5ZW1XakE2SnZJYUxEV29nMzcyS3dWeEdKRDJWQ3duOHlxZ3NnMldrQm03S2lUaXVNSUhxVHZ1SklwZWNzdVpqS0toYW8tYlJ3OUhwaktlb0NqSQ"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "9df9640a65a5d7a4cee4",
-      "published_at": "2026-12-31T01:57:15Z",
-      "publisher_url": "https://www.axios.com/",
-      "source": "Axios",
-      "sources": [
-        "Axios"
-      ],
-      "title": "The NSA's latest warning suggests some encryption attacks may be within reach",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ILVY4cDItcjVFd0JYRG0ydC10TnVyUndLY0k0VDdVbi1UYWw3bjFsWmFtS0p2MUF2N3F1ZndNSl9BWEI5LXlqeWYyeGRuSkNTSS1MckJFb0Y5LV8xcHZLV1MyXzF3blgxLWoyNzNBUndTTDNSWnZSaElKTQ"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "b0ea99aef2dad7545bf6",
-      "published_at": "2026-12-31T01:30:00Z",
-      "publisher_url": "https://finance.yahoo.com/",
-      "source": "finance.yahoo.com",
-      "sources": [
-        "finance.yahoo.com"
-      ],
-      "title": "Americans Are Spending Billions on AI Subscriptions — But Most Still Aren't Paying for ChatGPT, Gemini or Claude",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ1dHdUpxSVc1TjZYLXdwZ0twcUNyT25uY1hyMjc3NGFRMmdQQmVMaHY2Z0poNVNOWE9uUEQ5amUybE9Jb2RaeklyWFBqZmdUSUVVei1WQTZYRzJPS3ZQYzR4SzZKb3FlU3ByNnM3SHIyU055Ym96VGg0NTItMGF3RnY4MTRVM0szMk41YjFxS3JDdnJPVHFsNXdpMGNDTkJuWjVsZlJIb2JZSE9P"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "f00d9641c9baf77a50e7",
-      "published_at": "2026-12-31T01:29:00Z",
-      "publisher_url": "https://gizmodo.com/",
-      "source": "gizmodo.com",
-      "sources": [
-        "gizmodo.com"
-      ],
-      "title": "Two of Google’s Most Powerful AI Models Were Stolen Over Christmas",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQazQzcTZ4N2ktTUxURGFzZEhNakdIRVZFM2VPbE16X3UzRWV1T2FuQkhFRmtxUGNmYjZGUWs1dFYxOTFNR2QxbHVZODQ5NGVwd2w0OVh2TzRwc1VlM0o2WDNYMThBSzhNaVBHcWVRWU5DZnE0V1Y5OUhaYkF3MXR6SGRqdzJTc2k0QkktUUs2U0tpMFowME1RT2loc1Y"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "Numa created HaloPSA tickets without logging in weeks before Halo2Shell went public, but Lupovis found no evidence the operator knew of the…",
-      "id": "d5bba6f86b5501285368",
-      "published_at": "2026-12-31T01:14:00Z",
-      "publisher_url": "https://thehackernews.com/",
-      "source": "thehackernews.com",
-      "sources": [
-        "thehackernews.com"
-      ],
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wUjQ5VVRVc2ZVZGlOWEIxNTh6SkhxVUpBT25jYUl1bXZTQ3dNX2I4ZUpEbzRtNlE3S0VRRWNFdDJxUV9KSHVKQ0k0QVNBOEZKemUxVXc3NGRNYnQ4bzhqNWpUeEZrWVk0Ulg1Z2lCVnc3dlZkYVo2T1kwR3lqQQ"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "ea4796edaf99b2b2ff62",
-      "published_at": "2026-12-31T01:04:29Z",
-      "publisher_url": "https://beverlypress.com/",
-      "source": "beverlypress.com",
-      "sources": [
-        "beverlypress.com"
-      ],
-      "title": "Cedars-Sinai explores next frontier of AI in medicine",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUzl3SFU4Sl9TbC1XZWZUNjNXUW5HWWZRYkZQSlpiZ2pJN3pGVXlKOTZoLWdabGhwMS1oQ1AzUWZMNmoyUzc1S0tMd2pXVGR6cU1IU3BuakE1ZVlZVE1KX0ZMZERxS3VxM2V6a3M1ZzZQS3U1TUd3LTFObWR1VU94dnZheVlpSDd1NXhhOGpNdE8"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "After a year marked by cyberattacks, widespread disruptions and growing digital security threats, law enforcement experts are warning that 2027 could bring…",
-      "id": "979103f39f8f5e3210c8",
-      "published_at": "2026-12-31T01:02:16Z",
-      "publisher_url": "https://abc7chicago.com/",
-      "source": "abc7chicago.com",
-      "sources": [
-        "abc7chicago.com"
-      ],
-      "title": "After 2026, year marked by growing digital security threats from AI, cyberattack threats expected to intensify in 2027: expert",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONXdmMXBIaDlaY0VMRXBnMVVnQmlFcjVrMEhRYlNQeFZpb1IwYTB3RlVtbkhYOHMtU045b25vZlZ2T2Nwb1c5RUEzY2Rzd0JONEF4LWdFTEdyQUZwTk5EdzVhR3h0RTZvNTVQSFNlM19FdDJRbjdtR29xLXVxdlJDb2dVVUN5Y29zSHZSVDdMY3ctYS1tWEJfcGY1bFgxY2FwZG1yVllnOFNUUG1jclJ4cTNDZHZHYllISzV5aXB6Uk14M29IMlMxWTNVU1RoZTjSAdQBQVVfeXFMTVI3UVhTQ2VvblhKMzNHZEozMFdOM3FwVWRVN2J2VXNqME0wVmZ4OVh6RS1DSVZzU0JSbE84Rk15RHB2WF9Ia3V3Uk9CZ2hKQUtKaWJqR2IwVXVVRlNxT0VRd292VUdfZkFPaEhCRFlXd3ZQSXN2QTdVRFotUmhlS084Z2U1NnFTYThGVFJuYUs0di05TmdoeFdpRjgwUGwzOGlmMFZQT3h5UGFZazlIZTc0dHl3dE83RFpaRkhBUmhEeFJkRG0wWnROcDRvZkxyc3kzaEM"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "5290992958da5ee40344",
-      "published_at": "2026-12-31T01:01:45Z",
-      "publisher_url": "https://abc7chicago.com/",
-      "source": "abc7chicago.com",
-      "sources": [
-        "abc7chicago.com"
-      ],
-      "title": "Cyberattack threats expected to intensify in 2027, expert warns",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONXdmMXBIaDlaY0VMRXBnMVVnQmlFcjVrMEhRYlNQeFZpb1IwYTB3RlVtbkhYOHMtU045b25vZlZ2T2Nwb1c5RUEzY2Rzd0JONEF4LWdFTEdyQUZwTk5EdzVhR3h0RTZvNTVQSFNlM19FdDJRbjdtR29xLXVxdlJDb2dVVUN5Y29zSHZSVDdMY3ctYS1tWEJfcGY1bFgxY2FwZG1yVllnOFNUUG1jclJ4cTNDZHZHYllISzV5aXB6Uk14M29IMlMxWTNVU1RoZTg"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "Broadcom reported roughly $45 billion in annual free cash flow, while Dell Technologies' revenue rose about 72% to roughly $179 billion as…",
-      "id": "707d427c5a6a364686d3",
-      "published_at": "2026-12-31T01:00:00Z",
-      "publisher_url": "https://www.fool.com/",
-      "source": "fool.com",
-      "sources": [
-        "fool.com"
-      ],
-      "title": "Broadcom vs. Dell Technologies: Which AI-Driven Stock Is a Better Buy for 2027?",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa0lRc09vY2diWjhnODFWNi1MMV9NUW5Rd1gwZTI4eWNwR0ZvNnhpZEFiRWxHUmtEMU5JYzhKTUJEeWFvUHNBbDkweWdxZTFUcXRseUpvOGNBZC15WnBhS1otNWNvS29zdWlnR0YtTm9lSW54NXFwbHp0cXByVGp3NmVGME1sV1FqcERqX01uMER2V0JSTE04bEZWNnRzMzlxV2I3c0JGcXBQNjl6MlFHTmhtQWZkRkYxSXY2OXRBT1h0M0l1NjQ4TQ"
     }
   ],
   "preview_attempts": {
     "0119d5c61168ef1caa8f": "2026-12-31T14:56:47Z",
     "075dbc0abc12b80cde3b": "2027-01-01T00:54:51Z",
     "0a2b22afaebe51c02dc0": "2026-12-31T23:44:59Z",
+    "0c202fbdd545284468d7": "2027-01-01T02:13:59Z",
+    "0e37f83b7e377902f56e": "2027-01-01T02:13:59Z",
     "0f2f99470a288ce5b775": "2027-01-01T00:54:51Z",
     "105f5c47914ec369a775": "2026-12-31T16:45:20Z",
     "15e7fe4c8cc3c7c6415d": "2026-12-31T16:45:20Z",
     "163e680e6d9171a06b33": "2026-12-31T23:44:59Z",
     "167af22286d95d17dfb8": "2026-12-31T23:44:59Z",
     "16bfc0fdae0d6b3fc121": "2026-12-31T10:37:03Z",
-    "179468a3182c50391a5b": "2026-12-31T21:26:14Z",
+    "179468a3182c50391a5b": "2027-01-01T02:13:59Z",
     "19d0c7258df0867906c4": "2026-12-31T11:30:08Z",
     "1c7f35a5132f456ffaca": "2026-12-31T18:58:53Z",
     "20ea5c8b8de0e6041071": "2026-12-31T23:44:59Z",
@@ -3094,24 +3110,28 @@
     "2667c30b33b7bc4a0b61": "2026-12-31T08:45:07Z",
     "26e13727d84598462762": "2026-12-31T10:37:03Z",
     "273ef540758d51e63fe2": "2027-01-01T00:54:51Z",
+    "27b51edb77b3b6b0732f": "2027-01-01T02:13:59Z",
     "2a07f6a50ef38ed307ed": "2026-12-31T23:44:59Z",
     "2e1c7f5a3569cf6b9e19": "2026-12-31T10:37:03Z",
     "307755050c13bad69bf4": "2026-12-31T14:56:47Z",
     "3077d5f9b2c07bf70379": "2026-12-31T14:56:47Z",
-    "33587ad64b50676c812e": "2026-12-31T21:26:14Z",
+    "33587ad64b50676c812e": "2027-01-01T02:13:59Z",
     "34b974628b7d1f494e9e": "2026-12-31T18:37:44Z",
     "36cf59c04a46589cfcf6": "2026-12-31T16:45:20Z",
-    "37f5aa1351fced6f754f": "2026-12-31T21:26:14Z",
+    "371fd3d5f3fe2da73740": "2027-01-01T02:13:59Z",
+    "37f5aa1351fced6f754f": "2027-01-01T02:13:59Z",
     "39d0be151634cd20d10a": "2026-12-31T23:44:59Z",
     "3a8a2656510d1e37f889": "2026-12-31T23:44:59Z",
     "3b4e77be1612a0313543": "2026-12-31T23:44:59Z",
-    "3b8c8f2a28b50c31823a": "2026-12-31T21:26:14Z",
+    "3b8c8f2a28b50c31823a": "2027-01-01T02:13:59Z",
     "3e0542b4f8c777ff574e": "2027-01-01T00:19:15Z",
+    "4117fd0ea147508409fd": "2027-01-01T02:13:59Z",
     "440a907715515c146c7f": "2026-12-31T14:56:47Z",
-    "4600865f4a48ac8e489d": "2026-12-31T21:26:14Z",
+    "4600865f4a48ac8e489d": "2027-01-01T02:13:59Z",
     "467552e79877d3b66403": "2026-12-31T14:56:47Z",
-    "47332eedad8b1d9adc76": "2026-12-31T21:26:14Z",
+    "47332eedad8b1d9adc76": "2027-01-01T02:13:59Z",
     "479a1b3b4c259487b675": "2026-12-31T18:37:44Z",
+    "47a20aa2ea113f0e7d8e": "2027-01-01T02:13:59Z",
     "480f5d524a6708b7c2d2": "2026-12-31T23:44:59Z",
     "4919ef7f8245bc5cf5f8": "2026-12-31T11:30:08Z",
     "4993563798da631e1aa9": "2026-12-31T11:30:08Z",
@@ -3122,7 +3142,6 @@
     "4edcf5cf326a3759145e": "2026-12-31T18:37:44Z",
     "4f0ddaedc5e349a833db": "2027-01-01T00:19:15Z",
     "4fd5bca3d5fb1f2f9c4f": "2026-12-31T16:45:20Z",
-    "5290992958da5ee40344": "2026-12-31T01:45:10Z",
     "53c824396c62848ddc23": "2026-12-31T23:44:59Z",
     "55f682f2cbbff9582d9e": "2027-01-01T00:54:51Z",
     "576c793e90088aec0cfa": "2026-12-31T14:56:47Z",
@@ -3131,13 +3150,13 @@
     "5a8921f122b70f2853b0": "2026-12-31T14:56:47Z",
     "5b6c1b3db1f81cd64745": "2026-12-31T23:44:59Z",
     "5b993e8b709296a28d46": "2027-01-01T00:19:15Z",
-    "5f0bbcaed938b28352b2": "2026-12-31T21:26:14Z",
+    "5f0bbcaed938b28352b2": "2027-01-01T02:13:59Z",
     "61723e06ca01884ca288": "2027-01-01T00:54:51Z",
-    "623a3a4f54bacbc93c4c": "2026-12-31T21:26:14Z",
+    "623a3a4f54bacbc93c4c": "2027-01-01T02:13:59Z",
     "649fa78b984df5d5c82f": "2026-12-31T16:45:20Z",
     "65965fa23a590de14a99": "2027-01-01T00:54:51Z",
     "66b76c50d083fb634e36": "2027-01-01T00:54:51Z",
-    "673f3d12fd101d9d4686": "2026-12-31T21:26:14Z",
+    "673f3d12fd101d9d4686": "2027-01-01T02:13:59Z",
     "6bd6152e975ce9a825b3": "2026-12-31T23:44:59Z",
     "6e2470185df3e302574d": "2026-12-31T20:44:51Z",
     "718f0d7ed09dc0a9c683": "2026-12-31T18:37:44Z",
@@ -3146,7 +3165,7 @@
     "7adaad1e17e79bfc7fe9": "2026-12-31T14:56:47Z",
     "7ba14358ef06fde057bc": "2026-12-31T11:30:08Z",
     "7bba8ab83b11ca2963cf": "2026-12-31T23:44:59Z",
-    "7cd8c7a710c2fc1d8fc0": "2026-12-31T21:26:14Z",
+    "7cd8c7a710c2fc1d8fc0": "2027-01-01T02:13:59Z",
     "7dd107ecffad88acda4b": "2026-12-31T23:44:59Z",
     "7dfef56f9685fcfac42b": "2026-12-31T06:43:38Z",
     "7e2256dd7190a57fda27": "2026-12-31T16:45:20Z",
@@ -3167,19 +3186,17 @@
     "980775fbac6371425370": "2026-12-31T23:44:59Z",
     "9a29a0d1ada604626ec5": "2026-12-31T14:56:47Z",
     "9dc75a423a9fcb5e4990": "2026-12-31T16:45:20Z",
-    "9df9640a65a5d7a4cee4": "2026-12-31T04:45:03Z",
     "a06034d4089e15083ff2": "2026-12-31T11:30:08Z",
     "a081364bc89c865603e6": "2026-12-31T14:56:47Z",
     "a12ba8846cfbe2852565": "2027-01-01T00:54:51Z",
     "a1e427ae78fdeab4fea8": "2026-12-31T18:37:44Z",
     "a3f95a0ee77dce36c472": "2026-12-31T06:43:38Z",
-    "ab39b206d51315b70b6d": "2026-12-31T21:26:14Z",
+    "a5630b901f896fa2ae22": "2027-01-01T02:13:59Z",
+    "ab39b206d51315b70b6d": "2027-01-01T02:13:59Z",
     "abc16fc8600e9fe0fba5": "2026-12-31T16:45:20Z",
-    "abc648c5ea51cc729539": "2026-12-31T21:26:14Z",
-    "ac92237f028fd1ab4306": "2026-12-31T21:26:14Z",
-    "ad075fd1cda14b3019cb": "2026-12-31T06:43:38Z",
+    "abc648c5ea51cc729539": "2027-01-01T02:13:59Z",
+    "ac92237f028fd1ab4306": "2027-01-01T02:13:59Z",
     "af1bba0205364632f1bf": "2026-12-31T20:44:51Z",
-    "b0ea99aef2dad7545bf6": "2026-12-31T08:45:07Z",
     "b3b6aa1f799927f12f30": "2026-12-31T23:44:59Z",
     "b584a141f3fc450f0a9c": "2027-01-01T00:54:51Z",
     "b5e912a04f188db3fb87": "2026-12-31T23:44:59Z",
@@ -3199,7 +3216,7 @@
     "d1bcefeb0726cc0b9c18": "2026-12-31T23:44:59Z",
     "d1e3cac13f51e4883ebe": "2026-12-31T11:30:08Z",
     "d4470f09b585789dbb1d": "2026-12-31T16:45:20Z",
-    "d799fcfd640661d9db26": "2026-12-31T21:26:14Z",
+    "d799fcfd640661d9db26": "2027-01-01T02:13:59Z",
     "dbb305ba57f0da1547e6": "2026-12-31T16:45:20Z",
     "dc2ccfaaa515fff9ca7a": "2026-12-31T23:44:59Z",
     "e41be4bb4b393b8ca6b6": "2027-01-01T00:54:51Z",
@@ -3209,9 +3226,8 @@
     "e7f0e9dbd7717c90aa8f": "2026-12-31T18:37:44Z",
     "e881f457ea827bba7215": "2026-12-31T14:56:47Z",
     "e9f9154159311bd8a504": "2026-12-31T23:44:59Z",
-    "ea4796edaf99b2b2ff62": "2026-12-31T06:43:38Z",
     "eaff8b30394953b5c006": "2026-12-31T10:37:03Z",
-    "f00d9641c9baf77a50e7": "2026-12-31T08:45:07Z",
+    "f4a95c46e0b9598ff196": "2027-01-01T02:13:59Z",
     "f7a13d64f0a47bd1ca65": "2026-12-31T10:37:03Z",
     "f8e02d2b20eee6f6c47b": "2026-12-31T10:37:03Z",
     "fad3b0a8a3d2363b4755": "2026-12-31T23:44:59Z",
