@@ -804,7 +804,7 @@ def share_mailto(title, code):
     title = " ".join(title.split())
     short_url = SHARE_BASE + code + "/"
     return "mailto:?" + urlencode(
-        {"subject": "Article from ExtremeBrain", "body": title + "\r\n" + short_url},
+        {"subject": "Article from ExtremeBrain", "body": title + "\r\n\r\n" + short_url},
         quote_via=quote)
 
 def render_redirects(archive):

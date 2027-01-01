@@ -35,7 +35,7 @@ class NewsDeskTests(unittest.TestCase):
         self.assertEqual(parsed.path, "")
         self.assertEqual(parse_qs(parsed.query), {
             "subject": ["Article from ExtremeBrain"],
-            "body": [article["title"] + "\r\n" + n.SHARE_BASE + code + "/"],
+            "body": [article["title"] + "\r\n\r\n" + n.SHARE_BASE + code + "/"],
         })
         self.assertEqual(archive[code], article["url"])
 
