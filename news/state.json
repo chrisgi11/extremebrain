@@ -4,6 +4,20 @@
       "category": "Security & Policy",
       "enterprise_adoption": false,
       "excerpt": "",
+      "id": "a1fad3d56c8a24d125c3",
+      "published_at": "2027-01-01T07:47:00Z",
+      "publisher_url": "https://www.bloomberg.com/",
+      "source": "Bloomberg",
+      "sources": [
+        "Bloomberg"
+      ],
+      "title": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFBscll1TzJqanVPRVdNTWE4ZkMtRHhRWFc2U0hUQ0d4R2tjcWo3NEthQm1xRmRyU0stNUtwY3R6TnBNeHlmTk40R3daUjdwWG03dENEZDlCWmQzOWZoQVZfRXgwTHkzUEFJWXVTTzFZUWtNbjNVeC1xR2dxaXhCZ2p5cDhjemFLVzRGVDdrRVVpMVdnYVJ4S29QZjl5akhBRk84SHNiOVNTWnZ5X1hJdGxYOXRkLVJn"
+    },
+    {
+      "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "",
       "id": "bf7d42976e7ab30d9150",
       "published_at": "2027-01-01T07:03:00Z",
       "publisher_url": "https://apnews.com/",
@@ -16,6 +30,20 @@
       ],
       "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "Artificial intelligence is forcing governments around the world to confront a question that goes well beyond technological competitiveness: What does the state",
+      "id": "f7ea8808918ef2ed25fb",
+      "published_at": "2027-01-01T07:00:01Z",
+      "publisher_url": "https://www.koreaherald.com/",
+      "source": "koreaherald.com",
+      "sources": [
+        "koreaherald.com"
+      ],
+      "title": "What is the state for in the age of AI?",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91LXFtRG1wb3lqWkc3V0ZjeWxSdmNsR1U0N3o3RjBXRTBHSFVON3VOODVLMDZVVTNza09oSEdFUVc5ZHBGZzZVdjRSTHlIYWRibnh2S184SQ"
     },
     {
       "category": "AI & Research",
@@ -226,6 +254,20 @@
       ],
       "title": "AI could weaken internet encryption",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVTlEZHlRd2dsWk16TUZHUUxBdlpfc0xiTU5PS3p1OElJcm93eS1pZVFyMDJsdzJRcXpqWWx4X1ZwSXgwN18xaVItdy1KVFJZbUtROTFESWlWWFdmQTRMNkcyd1NSc2JtQ09seXVGRmRwOTA1aC1VRjVCNFFYbGF1MHFxaVdwaDRSV3FxTTc0QmlkdFRSeUtQTlFycU1VZ3JqbTFRcTN3Q3FBZzNQSUhr"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "987fc6a65d08c9b0378d",
+      "published_at": "2027-01-01T04:22:00Z",
+      "publisher_url": "https://www.investing.com/",
+      "source": "investing.com",
+      "sources": [
+        "investing.com"
+      ],
+      "title": "Anthropic says Claude ‘unintentionally’ sent user data to third party",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOEhKdURQSVQwYzdqSVVtLWFuakp0UmVqRkR1cG0tNkZ3M0R6ejJKaExvbUVsZUE2dWlHS1lkOWU0dkxDMzdKTW1qeUhCQVlNZTVjUTIxVkRPOURQLThQRVFXWjlPdEVKaVExbjBxeWlWOTFZUW9UczJjeDVUaS1SeVhqOWNLY19pNGlnQnJnTkhsemFrV2NWQlZSekVzX0llODVFYkUtcHdCSHpYY3pWdjRSdnlPX1ljSGRnaG1vVHFQUQ"
     },
     {
       "category": "AI & Research",
@@ -3078,20 +3120,6 @@
       ],
       "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc3hvb0ZUY0R2YlFxVE14UEozMlF3b2N1bjZkcGFncGxEdm5pQlZ3Z1VtT25BODNsNjRhNEdzNGFSQlJQQ2NtZC1FU0V2NkZmMGVTM0JIMXM3V0ViaExwNURwb2JpbmVnSWVvT0hDUnVXV0JiRzAxRDJyN1A3aHhKTmVlR3NhaEFOdFpqdjg2MXZpaGJyS3RId1R2MNIBoAFBVV95cUxPc3lpQndER0xPdXc4LUFWNTNUYjlPMHZfR3hveUZYbnYzVFhKT1F4ZnR6Z1o0VFVIYzJPS3RZdWRFWkxaWkNWYXlFUE0zWngxellPUThtY2g3VU5HMzNVWENIb2tOZmFtRGZON0ZQS2RhSE5tMkFXWHYwZTdoSDFJY3BYMWV6a3Rnd2VXX0hIcmpJbE1IM1N0cFJ0ZW80MkdK"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "AI-detection tools are flagging numerous short stories and poems, prompting divisions within literary circles.",
-      "id": "b142aac71aba71974323",
-      "published_at": "2026-12-31T07:55:58Z",
-      "publisher_url": "https://www.aljazeera.com/",
-      "source": "aljazeera.com",
-      "sources": [
-        "aljazeera.com"
-      ],
-      "title": "Upheaval in literary world as online sleuths hunt for AI-generated works",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORk5hZmRrOUZNaDhxOWtCZ25HLW84cHJJV0pXdjlldVc4MEVyUkpPVjdlRkw2T0Rla0loR0NfT1ZCVk1JNzRzQzRZNGZVZDdkSmpWMXp4bjhqR1JJSlAzLWhwTDd4NjBxR1RzcXE1dDY3SGswTGpGcUdUdm1VbHVDRjQta0oyajF2Y3VVU1ZJbl9Yak5tdVlJTDQ2bFRDdDVUdHRqcUNsYXpyVy1ZM1JVTXhMUi1sUy000gG-AUFVX3lxTE4zTmhVWFZibWR3NmtkbDNIU3hRLUZ6Ni1TOER5LU10SmhvbkVua09ENTd2MzIyd2xwZzYwM0d5OEt6TG9tcldUZHUyRDBDejFmVGVXRVZabHFkYVNJMjJIY253M3lGclloSk5DY09RZ1ZhVnB5UzlHVF9TTUtiSUpHZHg5b0Z0YllidVFDclZJem1QZmF4RFNabE9UYkJIelBnVmlnaTByS0hoUkdkeUphdlQ5bDN0bUR4ZWpZY0E"
     }
   ],
   "preview_attempts": {
@@ -3186,6 +3214,7 @@
     "8f8158da27a522516a27": "2027-01-01T07:45:10Z",
     "8fe379464b52f6991ccb": "2026-12-31T14:56:47Z",
     "980775fbac6371425370": "2027-01-01T07:45:10Z",
+    "987fc6a65d08c9b0378d": "2027-01-01T08:05:17Z",
     "9a29a0d1ada604626ec5": "2026-12-31T14:56:47Z",
     "9dc75a423a9fcb5e4990": "2026-12-31T16:45:20Z",
     "9f4c9d8950d8d18cf050": "2027-01-01T07:45:10Z",
@@ -3193,6 +3222,7 @@
     "a081364bc89c865603e6": "2026-12-31T14:56:47Z",
     "a12ba8846cfbe2852565": "2027-01-01T05:44:55Z",
     "a1e427ae78fdeab4fea8": "2026-12-31T18:37:44Z",
+    "a1fad3d56c8a24d125c3": "2027-01-01T08:05:17Z",
     "a2c39a9d47784c369155": "2027-01-01T05:44:55Z",
     "a5630b901f896fa2ae22": "2027-01-01T07:45:10Z",
     "ab39b206d51315b70b6d": "2027-01-01T02:13:59Z",
