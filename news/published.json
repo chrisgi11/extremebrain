@@ -4,6 +4,34 @@
     {
       "category": "AI & Research",
       "enterprise_adoption": false,
+      "excerpt": "Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and shopping inspiration. But on Hugging Face, its…",
+      "id": "e19c5823951ec1574541",
+      "published_at": "2027-01-01T08:00:10Z",
+      "publisher_url": "https://www.scmp.com/",
+      "source": "scmp.com",
+      "sources": [
+        "scmp.com"
+      ],
+      "title": "China’s lifestyle app Rednote quietly makes AI push with Dots models",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSWRza2JWcHh4NzZxa0FUeXBLZmJ4Z0NUckVBenc1dF80QTZ1YUxxQVFwTlJSbjFDMjNrN01fMnd5TTlpdW9vbVVDS0ppQk5oR0Fab1NHUkxjaUlOTGlYRVdVV0I3eGd2enVOeFRydUh1ZDVJLUU5MWdNWFNER3FSRjdJSW44c01Qc3A2RS1YLWtOSzF6TnNDclJDYVZHaUM3dGgwZ0NQSTNxdmdwRjZSRmktSmFVcEnSAbcBQVVfeXFMTjV2SmVWd0tJOUU4UWVSZmpoMmYwRmhOdnRsekE3OE9xQkNmbEhDOTJ3NGZrcGVDOEszNjlfeXcta2RLemxGeUVGNTMySGlvZUZKaTZBUXBSVk4tRmFMNUt5aFRqVWFERDlXVWJULVBDc1YzMkNfWVQwRmI3MS1jdkpZRkx6bVdtMklfM1RYcU1QckRWTWszUFo5ZnNKRDhCMC04azRyRWI4ODRmbzhpa21wRHpHLXNR"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "80275b9a021e01e99aa5",
+      "published_at": "2027-01-01T09:41:00Z",
+      "publisher_url": "https://www.businessinsider.com/",
+      "source": "Business Insider",
+      "sources": [
+        "Business Insider"
+      ],
+      "title": "I let ChatGPT decide where I hiked and slept on a 2-week road trip. I ended up trusting it too much.",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ2lodXVvbl81M09fdEFFMmdqNzJIY3hOdUlueUgzcVJmb2piRmxWOWh2UmZFTWJRbVozTjA0Zk5ZS3l6c05aSUhzd1RVUzNual9UV0JHbTFzZEx6dWJrcnNjMGtyV3pZMmZ2OUlIVXV2Q21wQVlfOEtHSXV1ZmIzTkdzMzZJVXY0ZVZOU1RPU1VVU0xpa2t4dXRQWUhibl9hZmEyZHpoQQ"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
       "excerpt": "Artificial intelligence is forcing governments around the world to confront a question that goes well beyond technological competitiveness: What does the state",
       "id": "f7ea8808918ef2ed25fb",
       "published_at": "2027-01-01T07:00:01Z",
@@ -14,6 +42,62 @@
       ],
       "title": "What is the state for in the age of AI?",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91LXFtRG1wb3lqWkc3V0ZjeWxSdmNsR1U0N3o3RjBXRTBHSFVON3VOODVLMDZVVTNza09oSEdFUVc5ZHBGZzZVdjRSTHlIYWRibnh2S184SQ"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "400219711fdc31e22638",
+      "published_at": "2027-01-01T09:12:44Z",
+      "publisher_url": "https://www.npr.org/",
+      "source": "npr.org",
+      "sources": [
+        "npr.org"
+      ],
+      "title": "How is AI adoption impacting jobs?",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWG1Cem03aEswOUJiSTg3U2N1bnhEaUVuSVd3Tl9tQ1pIa2ptVjR6eThfRzcyYWxteEF5RFhDQWt3c0RzS3RUdkh2REdobDBpcktvR0U1Q3pBcERpMjFpdTZqZHF6TENoMGNTSXRIMFRkaDZ2akh0SWthWkloS1NMdE1iQ1M"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "We were supposed to get a full-length \"historically accurate\" and anti-woke version of 'The Odyssey.' This is what we lost in 2026.",
+      "id": "5cb998a6346712843a4e",
+      "published_at": "2027-01-01T09:00:36Z",
+      "publisher_url": "https://www.hollywoodreporter.com/",
+      "source": "hollywoodreporter.com",
+      "sources": [
+        "hollywoodreporter.com"
+      ],
+      "title": "Elon Musk Misses His Own Deadline to Release a Full-Length AI ‘Odyssey’ Movie",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOW1FQWxobFRDenlJelkySVNvM1J2d2t5WnRtclYtTlEtTUViQ3FlZXRXMy12bE5ST2dESkIwZkhBRUhXcDBQTW1xMHFLMVRLOXhURGxEQkR3N2NKWm5YcXFybHItLXBzRWw0dlZxU1haVHZ2WkN3UGEyMW9fMmhfeWhqbFR1a2VtLWQ4VXpQdTBhYk9KcERDelJ6bXVXbDV2U0h1cV9fNkFTZGJoZWtEVg"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "9d0e1fd246597ef50586",
+      "published_at": "2027-01-01T09:00:00Z",
+      "publisher_url": "https://teen.gwnews.com/",
+      "source": "teen.gwnews.com",
+      "sources": [
+        "teen.gwnews.com"
+      ],
+      "title": "When Artificial Intelligence Enters the Marketplace",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVFZBbVpTVFlqUlI3UXpGemVKSFp1Q1ZrZ0dvRy13Z0pqZm5YeWR5NzFnZU53YjJ3ejNjc0hYVWtfYk1Ta2drdkRZY1JOemNFejdVYkpvanlnSnViTWpQN2pXOUNSTnFQNnRrY1lNZG42Y0pEWGZ3V2tOLWNnYmhPX0loVFNqVU5NVllpUA"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "Mercury and the Sun move through your big-ideas zone this January, Gemini, so changing your mind becomes a sign of growth.",
+      "id": "f27c20f9c2d637d43004",
+      "published_at": "2027-01-01T06:00:00Z",
+      "publisher_url": "https://www.vice.com/",
+      "source": "vice.com",
+      "sources": [
+        "vice.com"
+      ],
+      "title": "Gemini, January 2027: Your Monthly Horoscope",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTE4wRmZTU3NtWVJRQzZhbTB4SERYaW1aSHUwOUtqQjRlMXNkOXk3ZFRBQkkyRWZrbWliY1kyMWJicU1oRjRJcGhyelpGcG1uRnBCZFdObXRvOWEyM2lfOWNFWV96T1BCSnlEMlZnRzc5NzMzWkJ0emRkZ2Ffay1ZZw"
     },
     {
       "category": "AI & Research",
@@ -56,20 +140,6 @@
       ],
       "title": "F@#$ the AI Bubble",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUGVOT3ZnSHIzY2VYMXVucUdTb0t5ZW9yQUpYOFF5Mld1dml3SmQ5aXlvbkpJc091ZzNfN2ZFWHRTNEJ4Z1Zmam1BOUhHYTNvNm5oaDVKTVpWc0M2dUZlQjY4bEVMZDV0UXZ5OTJvY21WMGp3QUthWDdRUTR6SnhwZU9OdTQxeWVWZVYxaFJR"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and shopping inspiration. But on Hugging Face, its…",
-      "id": "e19c5823951ec1574541",
-      "published_at": "2027-01-01T08:00:10Z",
-      "publisher_url": "https://www.scmp.com/",
-      "source": "scmp.com",
-      "sources": [
-        "scmp.com"
-      ],
-      "title": "China’s lifestyle app Rednote quietly makes AI push with Dots models",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSWRza2JWcHh4NzZxa0FUeXBLZmJ4Z0NUckVBenc1dF80QTZ1YUxxQVFwTlJSbjFDMjNrN01fMnd5TTlpdW9vbVVDS0ppQk5oR0Fab1NHUkxjaUlOTGlYRVdVV0I3eGd2enVOeFRydUh1ZDVJLUU5MWdNWFNER3FSRjdJSW44c01Qc3A2RS1YLWtOSzF6TnNDclJDYVZHaUM3dGgwZ0NQSTNxdmdwRjZSRmktSmFVcEnSAbcBQVVfeXFMTjV2SmVWd0tJOUU4UWVSZmpoMmYwRmhOdnRsekE3OE9xQkNmbEhDOTJ3NGZrcGVDOEszNjlfeXcta2RLemxGeUVGNTMySGlvZUZKaTZBUXBSVk4tRmFMNUt5aFRqVWFERDlXVWJULVBDc1YzMkNfWVQwRmI3MS1jdkpZRkx6bVdtMklfM1RYcU1QckRWTWszUFo5ZnNKRDhCMC04azRyRWI4ODRmbzhpa21wRHpHLXNR"
     },
     {
       "category": "AI & Research",
@@ -168,20 +238,6 @@
       ],
       "title": "Best AI for Studying: Claude vs ChatGPT, $0 to $20",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbTJWbjkyUlprTDcxMFFwa0I0c2E2ZDFlR0xWNGMxQ2hBQm54NUVBZm91ZFBkSnktVW1KeUhzVDJNb1JBM1NST2JTaHphTGxHOVhLY1FuZHJKNllmb2ZpdmszS1JOa1ZTTVc0SmktaXRQYWl1SFFXSU9wcE4ya0NfdUFTcTNfY0dtUFBj"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "Mercury and the Sun move through your big-ideas zone this January, Gemini, so changing your mind becomes a sign of growth.",
-      "id": "f27c20f9c2d637d43004",
-      "published_at": "2027-01-01T06:00:00Z",
-      "publisher_url": "https://www.vice.com/",
-      "source": "vice.com",
-      "sources": [
-        "vice.com"
-      ],
-      "title": "Gemini, January 2027: Your Monthly Horoscope",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTE4wRmZTU3NtWVJRQzZhbTB4SERYaW1aSHUwOUtqQjRlMXNkOXk3ZFRBQkkyRWZrbWliY1kyMWJicU1oRjRJcGhyelpGcG1uRnBCZFdObXRvOWEyM2lfOWNFWV96T1BCSnlEMlZnRzc5NzMzWkJ0emRkZ2Ffay1ZZw"
     },
     {
       "category": "AI & Research",
@@ -506,60 +562,18 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSGNYbHdZQ3BXYmFuTmJCWk84dlUzdkFKblVHQmFlb2VXNGxmMEhGYVBiN2gwcmIxYXJldkZYbTBvdmlsaTV5M192WFNQVlZPLVM2N3hOOWtIYTdEWGNyc3hhVVVVbDFaWDIzVnd2TGtLamlsQW5pWVFUNWZYczFoZThZdGxVcFpoc1hRYjY2TTV1VURSbHBNMnF2ckc3Ykt5bW9HSUJuaVpqa0hsc1VEblBtSzY"
     },
     {
-      "category": "AI & Research",
+      "category": "Security & Policy",
       "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "4117fd0ea147508409fd",
-      "published_at": "2027-01-01T00:20:01Z",
-      "publisher_url": "https://shattered.io/",
-      "source": "shattered.io",
+      "excerpt": "In a relatively quiet week for the U.S. frontier labs, Chinese open-weight developers filled the gap. Four shipped models during Christmas week,…",
+      "id": "62b287b5043a66287ff0",
+      "published_at": "2027-01-01T09:07:10Z",
+      "publisher_url": "https://www.pymnts.com/",
+      "source": "pymnts.com",
       "sources": [
-        "shattered.io"
+        "pymnts.com"
       ],
-      "title": "IOI Opens MELD, PatientGen: 2 Healthcare AI Tools",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRk9XVEozTlRSWVE4Mmd1TzhuZFZiY3U2cTZfZE9LS2VEcmw2dzNZSlZ3Z3BJN0RPUHFTWEU0cS1ab3FMMmlGT0JQaGFLN2QwYi1peU85ZWpMOFpaYXRaMEh1TkxKYzNHWU96UVdyU1Y5MTg3dVBacmlQT1V6N0pLUjZUR3FrMXdSdklqeDZkYXpzQ0EtRktnZUJR"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "bcac3873bf7fe80ced95",
-      "published_at": "2027-01-01T00:05:03Z",
-      "publisher_url": "https://www.reuters.com/",
-      "source": "Reuters",
-      "sources": [
-        "Reuters"
-      ],
-      "title": "Sovereign funds cut US investments as Asia and AI attract more capital",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnRtOUMwSzJHNVBoLUU0ZVVzdUt6c0psNmpGVGNBTjdJbDRqajNWWlVrc2NJMTFYT3VxTTBCSndFT1NXZkU4a0ZhbDNySjVfcTlNRWZvNm5nOTFsV004M3N3MzlzNnFiVUpScXU2VG9YN3oyX29JTDdKdGh5TU1abzZ1ZXVYd1BkTUlwV3Y2Z1BJTzlacGVwalFBVnNDVE81bEsxdzExeGlGcXZSMmpFeQ"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "61723e06ca01884ca288",
-      "published_at": "2026-12-31T23:54:04Z",
-      "publisher_url": "https://www.upi.com/",
-      "source": "upi.com",
-      "sources": [
-        "upi.com"
-      ],
-      "title": "Japan's power shortages pose challenge to SK's AI expansion",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdy1KYkJlQmNLc29FWGV6VDhPUXhPZ250d1dlTndtNEd1VjE2N3Z3dXJkaFpHZnluSmUtbGw4eGkzYVpuZGU0Tm9YRXU3dEpySjRDRzMwTms0NFAxNkFrTTJ5VlNvTnV0MFV6RDdMTmlPTEdNVjZqTlRORS1qcklvMWlYZEhZSWV5R3ZDMjdnRi1LZ2hpdG95eVVRYUpaQVdad0JKatIBqgFBVV95cUxQOFlYS05rcDhPbTdMRldhaHRUZXBBX1NuUHlHM29nNW83TkhCWG5yWjh6Zmg1RjJaTFRmSHVoUldLSkhyLUlabkxYZmE4aFl5eGVMa0FmdHdwWW55UlA5MjZQdzVJZHhPZ3ZEYWdVdjUxSmd6dXN6VklBMzEzVHNiSVMzdEdaY2NoOXZvemZDTS05WFl4dnkzUDJEOEpkOWJ5ZE9ydTdaWGlDZw"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "Last December I ended this post with “More AI agents. More automation. More leverage.” I got the first one wrong. Our agent…",
-      "id": "da7052251e5352c8a4cf",
-      "published_at": "2026-12-31T21:12:30Z",
-      "publisher_url": "https://www.saastr.com/",
-      "source": "saastr.com",
-      "sources": [
-        "saastr.com"
-      ],
-      "title": "A Big Year for SaaStr AI: What We Got Done in 2026. Revenue Up 60%, 30 Agents Cut to 21, and 81% New Sponsors",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0ZpUV9QcFJXQk1MalRDMEl4bkFYTGZkS3hDRDBQMEtBVnk1NFI3dFJZWjNYbnM0dXo5dFp3aTBOX3pCSUdWa1RoaWRocmtZRmphOXdkeS1CWkl3TS1jMExqNVdoTlNpZFQyYUNLbjYyTDNybG1HVUd4ZlVfX3llcXZmSFVNMENUdjJWQ2FZM1Y3enJxVHg1aV9naFBBYU1iZmlxbFpUVG9qaVZyN3prZm5KNm1iSUlHYURjU2R1Vm9BOHgtYXc"
+      "title": "New AI Tools Could Cut Bank Costs and Speed Up Security Fixes",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU3owMTJXcWpEUm5ILTdrN1YwM3hlZ2dpRmY1dFR6Y2N4UExzMktPVDVudTBIRVp1Z2tvblp4MUhnUEtPYVU3dlU4UmM3cGRBaDJHdFFRUl9DMVJUZm02RVJfeXk5M0FRS000WWc2bllJcXV2VUQ2M1RDZzNPbVZ3aUI3cy1va18tbW1CTmJJT2w1NFlTNjUyRUpSSDI0bi1yZ0JhSVE5MDE0N0RrcjR0RzF2ZnpyZTVNS3Y4"
     },
     {
       "category": "Security & Policy",
@@ -574,6 +588,20 @@
       ],
       "title": "US Agencies Identify Cryptographic Algorithms at Risk From AI Advances, Urge Faster Migration",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcExaMDlvaDFBelRwdXV4VHZ4bmVpLWhvWG5FRXFuSGEwUnZ6Vll5cDRyWG5kUUdiOG41a3lBTllsZm1UZ0lWQm9EeENKSEdOSk83RlhYbVBwWTVqV19fU2Zac2FiSG82b2JWTGQwVkJxUV9pX2RFVV9LOW80VlVQemZEM3Yza0RQbGFMLWlDSVF0ZnV0NEtFdWtVSEZPbGlMLU5kVV9FSmZ6OHBwaF9INnowWHQ3ZEwzT1ViVUVLbHNCTml1WHMxSTVwQ3RwbXpUNVRYWnhsQ0V2YmxY"
+    },
+    {
+      "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of…",
+      "id": "c140d150c752e3693424",
+      "published_at": "2027-01-01T08:01:11Z",
+      "publisher_url": "https://the-decoder.com/",
+      "source": "the-decoder.com",
+      "sources": [
+        "the-decoder.com"
+      ],
+      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMkhjWUtDN1Iyd3JhUjB4LXRVTVMzVWZFQU5rT3BLMkpzR1BUb1pLRjZROElRWVVhVU5NNllfUWhhMnRqdFF3aTJFTk1EbUhMcUdkV21UZFVoS2xEcDAyX2pmQ2szSDdyNmtfMjVsNmZBMkFmcTZpbFdJa1FMR3dDb0ttQjlxWHd4Ylp0NkpwNkpJOHNid3pldVBFNVg1ZzBsVVRzSTJrc3BzSVRE"
     },
     {
       "category": "Security & Policy",
@@ -1028,34 +1056,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObEljWUJ2TGRJMmE0cWY2ZUhyNzliYzBJbEJ6ZmNwQU9ZZVpucTZYWGpBQ0h3U0tZdVYzdEtvVU9TYmp1UGY3TWkxMHE2R2doWnF3dEVLbk9LNG5RMVJFd1EzNjJxZkg2aXZkLWE3aHQ5TVdSa3NobmpYT1A5dEt0VGVqTXVEN19XcDgwTTFsOFhKdmNqZkp2dlVQeDVoWGR6T201RHhTd04zc3B1RzFEOTVGWVpjSGpDRVFBcFlFS3cyZw"
     },
     {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "20ea5c8b8de0e6041071",
-      "published_at": "2026-12-31T09:47:34Z",
-      "publisher_url": "https://www.npr.org/",
-      "source": "npr.org",
-      "sources": [
-        "npr.org"
-      ],
-      "title": "Maryland governor discusses call from 5 Democratic governors for AI safety regulation",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaHp0NzNkSzJaczdwenpBOVpfeXh2NDBiVHl2RDZSWDFER0NfbTU1ajduLUowaXBlellraldWWnQ3dDJEVjA1NklJTHdzaG5OWVhJUmhZTXBXN3BtWUIwdGR0ZDg5Q3ExdU5fclNITF9na0lPZ2l2Ukl0TkRFYmdjMl9KdHlka3ZXWlFRRFZnOG1MMW05Y0NkQjlHVHdCSzY4em1FM1ZrQjZqNmR5ZEJMbl83TUJjbXhSR3ZlR1ZjU19JLS1ZRzlCN0hR"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "8f8158da27a522516a27",
-      "published_at": "2026-12-31T09:17:36Z",
-      "publisher_url": "https://finance.yahoo.com/",
-      "source": "finance.yahoo.com",
-      "sources": [
-        "finance.yahoo.com"
-      ],
-      "title": "New Chip Curbs And Gemini AI Hack Keep Tech Investors On Alert As 2026 Closes",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNXzFualE2czRXU25yT29qbkRGWG1taGk0bkVOV0w2akIzR21IaWpDcld1dk1YYVJvTEhPeW9QM3ZqNGhTczdwSDlKU0paOTQ3MGNEWU93bFdHWmNCUnZMTW5FWW9tRnRpSHNpZjR3X095M0JoMG84djhUb3lsZVdrcFE4TXFNUFZQWjZ2QmlORjUyTGs"
-    },
-    {
       "category": "Technology & Industry",
       "enterprise_adoption": true,
       "excerpt": "",
@@ -1379,35 +1379,6 @@
       ],
       "title": "Worried about cyberattacks, data centers, and AI? So is the Fed.",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLVhvdlVLWEdPOXZMdlUtM01tekIyMnRrSlhPVVFrR081YW1RODFwb3FnY3lfU0F2SGdnczFoaHItbVJfSFFycUxQdFl0V3I1cGx3OTQ1aTFWaHBMUm9lNnZTbzZVd0JCaTJPcjNlLU5PbUhKUUprTmhNT18yekZhY3owMm1fN2pCX2hFZlc4N1NPNlpqZFhpRFFTb243RzNwZmxPM2Ytaw"
-    },
-    {
-      "category": "Technology & Industry",
-      "enterprise_adoption": true,
-      "excerpt": "The technology many investors feared most could be strengthening this internet giant’s most important business.",
-      "id": "3e1a90d27ceda2568cb4",
-      "published_at": "2026-12-31T09:45:02Z",
-      "publisher_url": "https://www.fool.com/",
-      "source": "fool.com",
-      "sources": [
-        "fool.com",
-        "nasdaq.com"
-      ],
-      "title": "AI Was Supposed to Shrink Google Search. Instead, Query Growth Hit a 5-Year High.",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWWZxNlhWNW1CaENMcHBMaHI5TUEzUWE3NUlYV3FqdU5zeWp5b0RwdmJNNHI5c0pmdHRnaVZwOVAwVldkamJrbEZUNm5Zalo1dHpkaUFlcVNqR2ozTk05bFRfWkhtVmlqMGg2eURPU1lLODFWZWdKX2huRlNuLXF2a3NRdnRpRzRCZmhibTlaR3N2YS1RaTNlWk9PQVU2aERfRkdwelVZZVlYTmxjb1JhZFBjQlVpVE1nbkg2b1VR"
-    },
-    {
-      "category": "Technology & Industry",
-      "enterprise_adoption": true,
-      "excerpt": "Anthropic has urged AI companies to increase investment in cybersecurity, even if it means slowing down model development.",
-      "id": "932af52b2c9c51b0c359",
-      "published_at": "2026-12-31T08:58:53Z",
-      "publisher_url": "https://www.euronews.com/",
-      "source": "euronews.com",
-      "sources": [
-        "euronews.com"
-      ],
-      "title": "Anthropic blocks attempted cyberattack following Google AI code theft",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXFQQU1VZk9faDF4TDU5eUdEdXlHbmw1R1pVQkZKM19CSUhrNDBNTE91SWo5cEFCNkpaNzRDQkJhSlAyVS1iYXgzcklNUF9lMEpjbjNnenhPa1A4WnNiY3BuMHg1UFRVbi1JMFJFNWo4OWdHVzI5eVg3cnVTaVk2d21oNFptemJGOUVTUlRuSlFDaWotc3dlWVpMQXNScWpaVEsxSUx4ZVQ"
     },
     {
       "category": "Technology & Industry",
