@@ -1,6 +1,48 @@
 {
   "items": [
     {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "Perhaps the relationships were genuine but this text is not.",
+      "id": "edfb2b0cc6645169d0be",
+      "published_at": "2027-01-01T03:04:36Z",
+      "publisher_url": "https://reason.com/",
+      "source": "reason.com",
+      "sources": [
+        "reason.com"
+      ],
+      "title": "Tingting Liu's LinkedIn Post is 100% AI",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONDFXcmQ3TjY3N2FCbDBrNHhVQ0QxdnBVMS1jZ1MwNnVIdWFwV1pCX09nMWYwbVo4cnFwOWVjWjlCU0tBX0Q4Z3dLMlFTVnJaQlotWXd0VXdqU2lzMnhsMzJEZ1h0eEFaYWozWUc0VTFhRmlzLUlJTjMtODNXMnNyXw"
+    },
+    {
+      "category": "Technology & Industry",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "efa4393b0c8d608d8d68",
+      "published_at": "2027-01-01T03:04:00Z",
+      "publisher_url": "https://siliconangle.com/",
+      "source": "siliconangle.com",
+      "sources": [
+        "siliconangle.com"
+      ],
+      "title": "The FCC just approved Starcloud’s plan to put 88,000 AI data center satellites into orbit",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQXVkQjE5Nms4bFFXN2xXSnRibDlFU1oxN3RwdURVTjJMODFDQlhzQXBoMFNqQ1BFSHViNE1QM0YxX0luczY0c1hMNENScjZhMFF6TkpFUnhWNHduZzEtUUpnM0FrN2gtSW5jRHNCVWlPTk8yUEczb1R1ZmNPRnZBXzkza19YNG1mejlfcENGYVNvc0tKc1JsRzgyR251eTRGaVJickNOaHhQSllReWZQSWhIN3lzajFuTjBlX2xlUFZ2dw"
+    },
+    {
+      "category": "Technology & Industry",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "9f4c9d8950d8d18cf050",
+      "published_at": "2027-01-01T03:00:00Z",
+      "publisher_url": "https://www.bizjournals.com/",
+      "source": "bizjournals.com",
+      "sources": [
+        "bizjournals.com"
+      ],
+      "title": "Viewpoint: There is no kill switch for AI. Business leaders must rethink cybersecurity",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMmt1N0t6UTE0alBFbUdQeHVoZHFfMFRXS1VITHZScTZQTVR3bnFTR054a0JIMHcyRmlBOTZua1A2dUdpZFJxWW9FZlg1cEdRVHhMWG1ZSjhRVGd4Y1FnWk41dGM0TlJRbmdfWEQtZVk5V2JGbzhMWURxcmw5QkFCX0QxLVQ1eFhEUHN2ZHZoczF5Z1BmazY2cjVhVDY0VXotcXhfV0VMTQ"
+    },
+    {
       "category": "Technology & Industry",
       "enterprise_adoption": false,
       "excerpt": "",
@@ -346,7 +388,8 @@
       "publisher_url": "https://www.fool.com/",
       "source": "fool.com",
       "sources": [
-        "fool.com"
+        "fool.com",
+        "nasdaq.com"
       ],
       "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcTUzd2t4QXl5NnU3aVlxSEY0Qzg0NVBjb25Jel9ZVWJvV01NdVF5UHdIN3dGYWg4VEhQdFVsaFVsbVhfenh2M1R0MFhmcGRMSFN3Z3l5Mk1PME9sZjc5R3lJUlRNdVFTU1RtUzNmREJpTlIyMVZ4ZnhsenRaRXduRWhSQVdrNjhmUVM3b0RQUG1iVWZfZ2xjSFlNN1ljSnZGbGNYTmlDRnRtTDNSV3p5UWRLVFBEcG04UWlfUHVxUlRmOWJxMlRiUkR1WjBwajhr"
@@ -1543,6 +1586,20 @@
       ],
       "title": "After AI cyberattack, Orlando Health's medical record system moves toward recovery",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb2lxNW1mZ25kM2x0U1ZEYjFFalh3WEJCYlZsX25LWG9JRzhJTk5ET0dmMF8yYk9qYTdYc3FCR25UTDlQbGZyWllvUzd2b1hZOW51b1BDSHk4QUFGRWZxVWhDQnNLSW5IVEZIRXFNbDJNaWs2a1hYMnNPRDAwRHFzNEVkSnkyTWREREZuTjU3bG90N28tVWQ0a1RhWWt6TjBPS1VpUWc5M0pvdnpTZVdzbC1jdEJlOFpwMmtBb0FHYzgxUmt1VGVydGNQWS0"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "de9dc9fb7e463849faed",
+      "published_at": "2026-12-31T15:14:04Z",
+      "publisher_url": "https://finance.yahoo.com/",
+      "source": "finance.yahoo.com",
+      "sources": [
+        "finance.yahoo.com"
+      ],
+      "title": "Cybersecurity Stocks Rally as Google and Anthropic Face AI Hacking Threats",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX3drckozeG1CMHVlc2lUbU1zbjY0azEyaHZsMlZna1NRblQtNUNQZlhTWDFSaFpJaEJLSncwbkRnWkdtdFlEa1g1TENNOGdRT3pmeVpWVUo0MFBQRzYzYmFTTVU4Q1FjaW9fSkhNeWE3WnlJRW1nVUJ1T2FUNFlaRmM4dE80U0lYMmZISTJsdDJGZEZLRHNrZGJZYmNJdFpVZ0owQXBsOFlIQm8"
     },
     {
       "category": "AI & Research",
@@ -2934,184 +2991,29 @@
       ],
       "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "8142205b5f6af56f0e17",
-      "published_at": "2026-12-31T03:34:38Z",
-      "publisher_url": "https://www.forbes.com/",
-      "source": "forbes.com",
-      "sources": [
-        "forbes.com"
-      ],
-      "title": "What Should AI Companies Do To Serve Humanity?",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ19CLTRGM2pPcHY0ajAzUmFxZ0JqMjc3UHNmU0lOZVg2T1NnWHNjcEFqQlBtU2hzWFZza0tpTmF3NzU0bGtiWlZvYnpFdFlacTNzbE5GM3owMnFHWGcyMHNDMVhBTnNPSTUtczdWZDhpVEw0YmNRMmhydG4wYll0TWZURzU0c20zYk9rTmtwTjZkVmVrOWNxYXJ1ZU8"
-    },
-    {
-      "category": "Technology & Industry",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "ca39556cb7d76425e0ad",
-      "published_at": "2026-12-31T03:31:16Z",
-      "publisher_url": "https://finance.yahoo.com/",
-      "source": "finance.yahoo.com",
-      "sources": [
-        "finance.yahoo.com"
-      ],
-      "title": "Micron Stock And Other AI Chip Names Outside China Investors Should Watch",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZUxEeDhCUU5qVmNuY0puTDRNUk9oNlZ3Z3U0STA0UDV6bDVzUmZmdm5MZkxjbWkxMnFVdG5JejNzTGNpUE94WVdyeVVGTUN5LTM1ZHdMWEx5R2JFQUdkcTY1d1NGQl9HREFnc2xWZnFCanNOWFkzaGczanJnX2pISUpxbFotUFo3OHBrUXVjVjgxdXVT"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "a3f95a0ee77dce36c472",
-      "published_at": "2026-12-31T03:23:41Z",
-      "publisher_url": "https://news.sky.com/",
-      "source": "news.sky.com",
-      "sources": [
-        "news.sky.com"
-      ],
-      "title": "Microsoft boss reveals his 15 AI predictions for next year",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYkZ5YVVPeU1hN0dhNEFxMjR0MV9RXzRuMmtnTGF3Ukh1TzZUY1cxam5KWlR3ZWxzcXJKRHRTTEViR21kRzNwRXA1V3ltWFdETE9vWXVwMzhQYVFaRGloRUtsZjhWa1QtLVFaM2NtZ0trTFg1ZVBBWlJsRjM2SWw4bHBMaTc2U0dVbWFOazBXa1lMcWxST05tYmNvLUdOcW9KSE1IUUM2VmtnV2pV"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "8d9a6fb6790caf627ce7",
-      "published_at": "2026-12-31T03:16:31Z",
-      "publisher_url": "https://www.forbes.com/",
-      "source": "forbes.com",
-      "sources": [
-        "forbes.com"
-      ],
-      "title": "12 Predictions For 2027, The Year AI Has To Pay Its Bills",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcHp4aWNMc1pWTTY2cmNybzZaTkg4OXhPakVaZ3UyZWVSSHE0UG9HdW5oakFmdmtZTlhXT2ZMQjUwaW9zR3VTWjZ1dThubW1oTFNMeVRkeFpaVUtlUEFWck5pOWtzS1hRSncycThzbUQ1ZUNKaXM5Z1d0X2prblhNR1gtTmJlY2JIdmVMNVd3bnpsVk5Hd2laYU9GakNuS1RXSEk3NWF6aXZaNmRQcUMw"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "Generative AI in the Political Science Classroom: Bringing Politics Back In By Johanna Rodehau-Noack, Fordham University Large language models (LLMs) have disrupted…",
-      "id": "ec526d87e4951df93442",
-      "published_at": "2026-12-31T03:06:46Z",
-      "publisher_url": "https://politicalsciencenow.com/",
-      "source": "politicalsciencenow.com",
-      "sources": [
-        "politicalsciencenow.com"
-      ],
-      "title": "Generative AI in the Political Science Classroom: Bringing Politics Back In -",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcDlGSGRNYUNmYTk2THVrY0Y3aUwyT2t3LXVCY05RRTFTWWw2NzdzR01FVG1mMGVweTlJaTUzZFFfYWJQVzEycjJtU3VMdDBKMGFqWlFoU3ZISnVXSlRZa3ZIcmhfT0FxVjJjUlVaMXNUUlpzY2E5TlVDSU1qdEViWVo5SGJIbVI5ZFJ4WG41NHpXcElsOHRKTURBbTZNZFlQelBfTHl5MkVtQ1k"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "2667c30b33b7bc4a0b61",
-      "published_at": "2026-12-31T03:00:46Z",
-      "publisher_url": "https://www.cnbc.com/",
-      "source": "CNBC",
-      "sources": [
-        "CNBC"
-      ],
-      "title": "Asia needs to diversify beyond the AI boom: Milken Institute's Curtis Chin",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYlVEM29CQWhwbjZMTTNhWWd5dFo2WnFJYi1fX0U2c2ZHbEpIdmhnTWhTd0gySDVfZHk0UFh0Yms2X3dpQl80aXBRcGI2TGlzblVEWnR0X0ZqVDdWOG5xbC1YbUYxc05PengycG9aTGpVNTFDdmZ3bWhDdVdhTktZTlpyS2Q1amx5WktSWlo3NGlVU09aNkxKaWNqSzhLdw"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "A year ago, I wrote about my New Year’s resolution — to figure out how to make AI my friend, not my…",
-      "id": "0d5a51a57e9c476cf8df",
-      "published_at": "2026-12-31T02:52:10Z",
-      "publisher_url": "https://nhjournal.com/",
-      "source": "nhjournal.com",
-      "sources": [
-        "nhjournal.com"
-      ],
-      "title": "EBSTEIN: My New Year’s Resolution Was to Befriend AI. Here’s What Happened.",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOXBQNlotSHAxcmZxZk5HNlhnRmd1Qk9nR2xJWlZWN2pXTW9HcUUxS0ZNcVZjdlg0QTVscUR1LU9PUUtKc29TQzlHU05NUEVrUXByZGRqUklYRHBtMUlwYmJYZVdHbklyQVp0U3MwZDd2X0lXUUV1eWplYlF4UzRVNHpiUFJLTHFfcDNfLWlR"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "Officials hadn't named the encryption algorithms in question in a warning earlier this month, raising the hair on some experts' necks.",
-      "id": "17d26618158bc5704179",
-      "published_at": "2026-12-31T02:48:24Z",
-      "publisher_url": "https://gizmodo.com/",
-      "source": "gizmodo.com",
-      "sources": [
-        "gizmodo.com"
-      ],
-      "title": "NSA Discloses AI-Fueled Encryption Discoveries Affect Widely Used P-256 Algorithm, Others",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNm1OZEJtRmdZbFlXdzJ2M0ZwZW9EN1dvd0JvUlk5cmdfT2xGdnB3RGZUX0cxQWpHSWJDcmVPaGlGUGxMS3hmZHNrU09DTGNWa29GeE1WdWQwXy1rMkhKRnlEaC1ObzFLUi1RQjJxOEhiWVR0WUJ3Y1ZZSVYwRnpZakxLRVlZeFFXUG1DVmlpSGoySDNfTG5nekhxaG9lb3E3WmE1RGE0QjctT1pqRXczTGpiZjlSOTh5d3Mw"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "7dfef56f9685fcfac42b",
-      "published_at": "2026-12-31T02:38:38Z",
-      "publisher_url": "https://www.ynetnews.com/",
-      "source": "ynetnews.com",
-      "sources": [
-        "ynetnews.com"
-      ],
-      "title": "Iran releases AI video depicting Trump's assassination",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHMkNId3VZWXlpVW43S3JjRThQSS1naFJaTk1vcW1abjdVdFEwalhTS01oYi1LRE90YzJiZ2RMbFBCcmpGdGM2czJuUzg3WkxMcjZKRVFB"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "3b4e77be1612a0313543",
-      "published_at": "2026-12-31T02:30:00Z",
-      "publisher_url": "https://www.theguardian.com/",
-      "source": "The Guardian",
-      "sources": [
-        "The Guardian"
-      ],
-      "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTkJkTzVOWVBRTG85MjlKTlhMQXFpM0JhYldvYlJGQUJJUFVjUVNUX1dNdnUxYVM5UlhtTmx3Z19aUkhheENQVTVDTVc1dGd3VUlpS1I2Y3l0Y05WazFtSnY5ZUdzRmtmZXdXVjdpcW05U1V4aHFMYzlmWk55MVg1WHRCU2lMWnZtb2xvOVVOVV9aaWlJekhwSmg4djk5RFRGdG5rSWQ3djF0aDloUThSa2pJZlppaDFPMlVyTV8xVFM0QlB2S3hXalNSc0ZDZVlaa041aFBRNDlUV1RXRmN3OXNR"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "NIST will disallow new P-256 and Ed25519 signatures and P-256 key establishment after 2027, eight years earlier than planned.",
-      "id": "487ee858405fa0ddfa10",
-      "published_at": "2026-12-31T02:17:00Z",
-      "publisher_url": "https://thehackernews.com/",
-      "source": "thehackernews.com",
-      "sources": [
-        "thehackernews.com"
-      ],
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPZlNrQnRJczhXenFfa0ZUbFJPeHVoM3VKVGtJUWpCamEtYk8zbl9ITzBEazdKdnExSjJ3VFp3Y1o5MnhLM1BMOHdkN3NBU2dvaU9FcXd0UUg3T0JBZVdmd2VNNTh4aDBxNWo5Y252U3FkTzlJbTIwbjFiVUg0eWs"
     }
   ],
   "preview_attempts": {
     "0119d5c61168ef1caa8f": "2026-12-31T14:56:47Z",
     "075dbc0abc12b80cde3b": "2027-01-01T00:54:51Z",
-    "0a2b22afaebe51c02dc0": "2026-12-31T23:44:59Z",
+    "0a2b22afaebe51c02dc0": "2027-01-01T03:45:09Z",
     "0c202fbdd545284468d7": "2027-01-01T02:13:59Z",
     "0e37f83b7e377902f56e": "2027-01-01T02:13:59Z",
     "0f2f99470a288ce5b775": "2027-01-01T00:54:51Z",
     "105f5c47914ec369a775": "2026-12-31T16:45:20Z",
     "15e7fe4c8cc3c7c6415d": "2026-12-31T16:45:20Z",
-    "163e680e6d9171a06b33": "2026-12-31T23:44:59Z",
-    "167af22286d95d17dfb8": "2026-12-31T23:44:59Z",
+    "163e680e6d9171a06b33": "2027-01-01T03:45:09Z",
+    "167af22286d95d17dfb8": "2027-01-01T03:45:09Z",
     "16bfc0fdae0d6b3fc121": "2026-12-31T10:37:03Z",
     "179468a3182c50391a5b": "2027-01-01T02:13:59Z",
     "19d0c7258df0867906c4": "2026-12-31T11:30:08Z",
     "1c7f35a5132f456ffaca": "2026-12-31T18:58:53Z",
-    "20ea5c8b8de0e6041071": "2026-12-31T23:44:59Z",
+    "20ea5c8b8de0e6041071": "2027-01-01T03:45:09Z",
     "2605fface26041dff1d9": "2026-12-31T18:37:44Z",
-    "2667c30b33b7bc4a0b61": "2026-12-31T08:45:07Z",
     "26e13727d84598462762": "2026-12-31T10:37:03Z",
     "273ef540758d51e63fe2": "2027-01-01T00:54:51Z",
     "27b51edb77b3b6b0732f": "2027-01-01T02:13:59Z",
-    "2a07f6a50ef38ed307ed": "2026-12-31T23:44:59Z",
+    "2a07f6a50ef38ed307ed": "2027-01-01T03:45:09Z",
     "2e1c7f5a3569cf6b9e19": "2026-12-31T10:37:03Z",
     "307755050c13bad69bf4": "2026-12-31T14:56:47Z",
     "3077d5f9b2c07bf70379": "2026-12-31T14:56:47Z",
@@ -3120,9 +3022,8 @@
     "36cf59c04a46589cfcf6": "2026-12-31T16:45:20Z",
     "371fd3d5f3fe2da73740": "2027-01-01T02:13:59Z",
     "37f5aa1351fced6f754f": "2027-01-01T02:13:59Z",
-    "39d0be151634cd20d10a": "2026-12-31T23:44:59Z",
-    "3a8a2656510d1e37f889": "2026-12-31T23:44:59Z",
-    "3b4e77be1612a0313543": "2026-12-31T23:44:59Z",
+    "39d0be151634cd20d10a": "2027-01-01T03:45:09Z",
+    "3a8a2656510d1e37f889": "2027-01-01T03:45:09Z",
     "3b8c8f2a28b50c31823a": "2027-01-01T02:13:59Z",
     "3e0542b4f8c777ff574e": "2027-01-01T00:19:15Z",
     "4117fd0ea147508409fd": "2027-01-01T02:13:59Z",
@@ -3132,7 +3033,7 @@
     "47332eedad8b1d9adc76": "2027-01-01T02:13:59Z",
     "479a1b3b4c259487b675": "2026-12-31T18:37:44Z",
     "47a20aa2ea113f0e7d8e": "2027-01-01T02:13:59Z",
-    "480f5d524a6708b7c2d2": "2026-12-31T23:44:59Z",
+    "480f5d524a6708b7c2d2": "2027-01-01T03:45:09Z",
     "4919ef7f8245bc5cf5f8": "2026-12-31T11:30:08Z",
     "4993563798da631e1aa9": "2026-12-31T11:30:08Z",
     "4b0e362589c20a081c9f": "2026-12-31T11:30:08Z",
@@ -3148,7 +3049,7 @@
     "592cdb967610cf60a28c": "2026-12-31T14:56:47Z",
     "593c902bad0036e0c744": "2026-12-31T18:37:44Z",
     "5a8921f122b70f2853b0": "2026-12-31T14:56:47Z",
-    "5b6c1b3db1f81cd64745": "2026-12-31T23:44:59Z",
+    "5b6c1b3db1f81cd64745": "2027-01-01T03:45:09Z",
     "5b993e8b709296a28d46": "2027-01-01T00:19:15Z",
     "5f0bbcaed938b28352b2": "2027-01-01T02:13:59Z",
     "61723e06ca01884ca288": "2027-01-01T00:54:51Z",
@@ -3157,80 +3058,77 @@
     "65965fa23a590de14a99": "2027-01-01T00:54:51Z",
     "66b76c50d083fb634e36": "2027-01-01T00:54:51Z",
     "673f3d12fd101d9d4686": "2027-01-01T02:13:59Z",
-    "6bd6152e975ce9a825b3": "2026-12-31T23:44:59Z",
+    "6bd6152e975ce9a825b3": "2027-01-01T03:45:09Z",
     "6e2470185df3e302574d": "2026-12-31T20:44:51Z",
     "718f0d7ed09dc0a9c683": "2026-12-31T18:37:44Z",
     "76a3e610004d6537927e": "2027-01-01T00:54:51Z",
     "773af7774e3dde617ec1": "2026-12-31T14:56:47Z",
     "7adaad1e17e79bfc7fe9": "2026-12-31T14:56:47Z",
     "7ba14358ef06fde057bc": "2026-12-31T11:30:08Z",
-    "7bba8ab83b11ca2963cf": "2026-12-31T23:44:59Z",
+    "7bba8ab83b11ca2963cf": "2027-01-01T03:45:09Z",
     "7cd8c7a710c2fc1d8fc0": "2027-01-01T02:13:59Z",
-    "7dd107ecffad88acda4b": "2026-12-31T23:44:59Z",
-    "7dfef56f9685fcfac42b": "2026-12-31T06:43:38Z",
+    "7dd107ecffad88acda4b": "2027-01-01T03:45:09Z",
     "7e2256dd7190a57fda27": "2026-12-31T16:45:20Z",
     "7ecb7eb784b990d075c9": "2026-12-31T08:45:07Z",
     "7eecd9fab57ce773d4ad": "2027-01-01T00:54:51Z",
-    "80adb74ffd2db01ad20a": "2026-12-31T23:44:59Z",
-    "8142205b5f6af56f0e17": "2026-12-31T13:44:56Z",
+    "80adb74ffd2db01ad20a": "2027-01-01T03:45:09Z",
     "8300cca0f982554ce28c": "2026-12-31T14:56:47Z",
     "840d5f2148f32b9545fb": "2026-12-31T20:44:51Z",
     "84779cdd6efc5a9dec62": "2026-12-31T11:30:08Z",
     "84e0fe9e7ebf2061bef2": "2026-12-31T20:44:51Z",
     "8536d088b4776b4f8dc1": "2026-12-31T10:37:03Z",
-    "8d9a6fb6790caf627ce7": "2026-12-31T08:45:07Z",
-    "8dffde2cf2a3c275f11f": "2026-12-31T23:44:59Z",
+    "8dffde2cf2a3c275f11f": "2027-01-01T03:45:09Z",
     "8f48428f8548c6bc4985": "2026-12-31T16:45:20Z",
-    "8f8158da27a522516a27": "2026-12-31T23:44:59Z",
+    "8f8158da27a522516a27": "2027-01-01T03:45:09Z",
     "8fe379464b52f6991ccb": "2026-12-31T14:56:47Z",
-    "980775fbac6371425370": "2026-12-31T23:44:59Z",
+    "980775fbac6371425370": "2027-01-01T03:45:09Z",
     "9a29a0d1ada604626ec5": "2026-12-31T14:56:47Z",
     "9dc75a423a9fcb5e4990": "2026-12-31T16:45:20Z",
+    "9f4c9d8950d8d18cf050": "2027-01-01T03:45:09Z",
     "a06034d4089e15083ff2": "2026-12-31T11:30:08Z",
     "a081364bc89c865603e6": "2026-12-31T14:56:47Z",
     "a12ba8846cfbe2852565": "2027-01-01T00:54:51Z",
     "a1e427ae78fdeab4fea8": "2026-12-31T18:37:44Z",
-    "a3f95a0ee77dce36c472": "2026-12-31T06:43:38Z",
     "a5630b901f896fa2ae22": "2027-01-01T02:13:59Z",
     "ab39b206d51315b70b6d": "2027-01-01T02:13:59Z",
     "abc16fc8600e9fe0fba5": "2026-12-31T16:45:20Z",
     "abc648c5ea51cc729539": "2027-01-01T02:13:59Z",
     "ac92237f028fd1ab4306": "2027-01-01T02:13:59Z",
     "af1bba0205364632f1bf": "2026-12-31T20:44:51Z",
-    "b3b6aa1f799927f12f30": "2026-12-31T23:44:59Z",
+    "b3b6aa1f799927f12f30": "2027-01-01T03:45:09Z",
     "b584a141f3fc450f0a9c": "2027-01-01T00:54:51Z",
-    "b5e912a04f188db3fb87": "2026-12-31T23:44:59Z",
-    "bb65f229d19477dec919": "2026-12-31T23:44:59Z",
+    "b5e912a04f188db3fb87": "2027-01-01T03:45:09Z",
+    "bb65f229d19477dec919": "2027-01-01T03:45:09Z",
     "bcac3873bf7fe80ced95": "2027-01-01T00:19:15Z",
     "bf33f5a633ebcf0f922b": "2026-12-31T14:56:47Z",
     "bf7e9443a484c1a5e512": "2026-12-31T10:37:03Z",
-    "c0751bd78e55dbbb4a0a": "2026-12-31T23:44:59Z",
+    "c0751bd78e55dbbb4a0a": "2027-01-01T03:45:09Z",
     "c0ae011f5b50f6aca026": "2026-12-31T16:45:20Z",
     "c1b7da1fa73eb54ef201": "2026-12-31T16:45:20Z",
     "c4e2f90f533f72d542b2": "2026-12-31T16:45:20Z",
     "c5d0653406199c7ee716": "2026-12-31T16:45:20Z",
-    "ca39556cb7d76425e0ad": "2026-12-31T23:44:59Z",
     "ce14129d5a2215952321": "2026-12-31T23:44:59Z",
     "cefcf6914064499ae358": "2026-12-31T14:56:47Z",
     "d0ac45888a57b6c6a977": "2026-12-31T18:37:44Z",
-    "d1bcefeb0726cc0b9c18": "2026-12-31T23:44:59Z",
+    "d1bcefeb0726cc0b9c18": "2027-01-01T03:45:09Z",
     "d1e3cac13f51e4883ebe": "2026-12-31T11:30:08Z",
     "d4470f09b585789dbb1d": "2026-12-31T16:45:20Z",
     "d799fcfd640661d9db26": "2027-01-01T02:13:59Z",
     "dbb305ba57f0da1547e6": "2026-12-31T16:45:20Z",
-    "dc2ccfaaa515fff9ca7a": "2026-12-31T23:44:59Z",
+    "dc2ccfaaa515fff9ca7a": "2027-01-01T03:45:09Z",
     "e41be4bb4b393b8ca6b6": "2027-01-01T00:54:51Z",
     "e50e68b2c98739eeaa07": "2026-12-31T14:56:47Z",
     "e688d91dd49ac9f869c9": "2026-12-31T11:30:08Z",
     "e7789d8b0b39be59e344": "2026-12-31T14:56:47Z",
     "e7f0e9dbd7717c90aa8f": "2026-12-31T18:37:44Z",
     "e881f457ea827bba7215": "2026-12-31T14:56:47Z",
-    "e9f9154159311bd8a504": "2026-12-31T23:44:59Z",
+    "e9f9154159311bd8a504": "2027-01-01T03:45:09Z",
     "eaff8b30394953b5c006": "2026-12-31T10:37:03Z",
+    "efa4393b0c8d608d8d68": "2027-01-01T03:45:09Z",
     "f4a95c46e0b9598ff196": "2027-01-01T02:13:59Z",
     "f7a13d64f0a47bd1ca65": "2026-12-31T10:37:03Z",
     "f8e02d2b20eee6f6c47b": "2026-12-31T10:37:03Z",
-    "fad3b0a8a3d2363b4755": "2026-12-31T23:44:59Z",
+    "fad3b0a8a3d2363b4755": "2027-01-01T03:45:09Z",
     "fd650ed8861de9e1cd64": "2026-12-31T11:30:08Z"
   }
 }
