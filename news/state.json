@@ -3,6 +3,76 @@
     {
       "category": "AI & Research",
       "enterprise_adoption": false,
+      "excerpt": "Five Democratic governors are calling for stronger guardrails on AI, arguing states must step up if Washington doesn’t. Govs. Mikie Sherrill (N.J.),…",
+      "id": "6e5a4963228296fc564b",
+      "published_at": "2027-01-01T23:28:00Z",
+      "publisher_url": "https://thehill.com/",
+      "source": "thehill.com",
+      "sources": [
+        "thehill.com"
+      ],
+      "title": "Five Democratic governors call for checks on AI development in op-ed",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcVlCRFJXdHdTWjY2bnJ0b1FDMC01QVZaendjaFFCTm4xdjUwaGhlb1JEN2hfR25GUlByajdvQk9GbE1zY2ZBQzVtanI2allMSFdfV2lsY3ZEWF8wSThFSEVGa3JMc2w4ejRSbHZvYmo5N0FGYVI0QnZyaTFxUEJkbFlxSktvaU5FN0hmSmtrLXMtQdIBlwFBVV95cUxPM0dNRXJ4OG01dEVaQ0NGZ3p4U0pRZklpdnV3R0tuNWQ5SF9HNEpwT1pQdmlzSTNuZWk1bVdEeEdPOE5ERUVCY0F1Y21xTFgtMUlncGJjSHBTZXlvaFhBS2RNWUNHYlQxZ2N0ZmltVUtNb0NZN2NHaDd6VVlIcWlvcGcyamhrNmxFcnhpY1hDVE1wRjkzMFY0"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "Clients remain wary of fully automated support, so TTEC is using AI to train and speed up its own agents instead.",
+      "id": "42fc7dd52d14b8566ce0",
+      "published_at": "2027-01-01T23:24:06Z",
+      "publisher_url": "https://www.fool.com/",
+      "source": "fool.com",
+      "sources": [
+        "fool.com"
+      ],
+      "title": "TTEC Uses AI to Support Agents, Not Replace Them",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHhlZnJNWEpkemU3bFBfZ3d1M3oteGtUc1AwamVEQmM2Q2h4emtMVEo5aDBxRmdKZ1hXNDU5YkFuOVZXdGgzek9EUlZUOXJ0Rk9PZE53b05KLXk4ZjQzRTA0UUxwQzJvbmlsYjhibjUwWDNpOXFDelVLYUFEdFJyZTUteGl2WkV1bEVoUVpaWm9kQUpuQ3ZyNmxyaFhUMlZuWDBIYWplR0k"
+    },
+    {
+      "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "23c09ec16f0ef2330d24",
+      "published_at": "2027-01-01T23:00:00Z",
+      "publisher_url": "https://eastasiaforum.org/",
+      "source": "eastasiaforum.org",
+      "sources": [
+        "eastasiaforum.org"
+      ],
+      "title": "Japan’s AI-education reforms risk leaving current university students behind",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWWtmbVpMOTRpQlhYYkZtT09vdVcyengyak03bS12ckNGWmpmWVFBZ0xPUXpUeXlSVGhQYUNZcTJUcmVNQ1JpdWJtZ2w1cjYwQ2ZqaF9OSkQzM2xRQ2xnNFRVcWV6Z1NBUjVsMDlRQVRxcDJDYVRISFQ2cklWYUJjeTc3c3BQQTRFcUtNeVZzbURNME1hTE5ZRkE5SlN1QXdUbUVzOWJCbHlWdEI1TEYza1VDWQ"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "It's the start of a new year, which means some new laws are now in effect in New York state.",
+      "id": "f34f76f6fe5d302fe296",
+      "published_at": "2027-01-01T22:43:07Z",
+      "publisher_url": "https://www.cbsnews.com/",
+      "source": "cbsnews.com",
+      "sources": [
+        "cbsnews.com"
+      ],
+      "title": "New 2027 laws in New York address artificial intelligence, social media, insurance and more",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CTXdfOUgyMEQ4Z20xRGJmNVFtYWtmRWVfUWFfS1V0TUI3V2YxREtRckZlS1FycTBHZUN5WjUxR0tZU3NvdElXdlFyOGJaY3NNczcwV0k5ZEx0ckwxc0Q3Vmp5bDJyQmQwSWxLVg"
+    },
+    {
+      "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX are on New York’s new AI registry. Their individual incident reports won’t be made public.",
+      "id": "e2dbbdb673a440e5b29b",
+      "published_at": "2027-01-01T22:37:00Z",
+      "publisher_url": "https://fortune.com/",
+      "source": "fortune.com",
+      "sources": [
+        "fortune.com"
+      ],
+      "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONnpTZXl0cjdEUEhBajlLSXJ5SWxSS1NCQ0FmWEZzQU0yZUpabld1QjFsckdMM2hzWkFIS0p0cjFMUmJzNXlDMm9yRlNtMTU4WEF0aUxNWUdCbzRnRU9xYkNhdHI4N3ozSElxekJSc19KZV9RN0lLTWdVQ2t3MzJSVWx0Ui1tSExQZUpJZ1Rn"
+    },
+    {
+      "category": "Security & Policy",
+      "enterprise_adoption": true,
       "excerpt": "As more businesses embrace artificial intelligence, Omaha experts explain how the technology could reshape job security, productivity and employer expectations",
       "id": "1639afd7947bae73221a",
       "published_at": "2027-01-01T21:48:01Z",
@@ -111,6 +181,20 @@
       ],
       "title": "Crypto Hacks Hit $9 Billion As AI Makes Small Projects Prey",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYU12VU9abEo4RDJiY0FVRi1taXAzU0xUQU9DakY3WHNWNFVsb21JTlhPYVg0YXVXS2lkSWwxNnpFQTFEMzBlcnVydG0tRTJUaDVzTUtlWnNSMm5xU1pMdF8tX0hUVG5iMWgyeThYbS12V05kTVZ0ZTVnVnpmeE1WYUw0b2NxYklRcXJtOTBLSGlTdnNGc3U3emhlUFZtWlUtQXpmbDR3STJwbmtpMnp0b3R5SkU2cEk"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "5f2063cd8fc99fb18568",
+      "published_at": "2027-01-01T20:42:28Z",
+      "publisher_url": "https://www.pressdemocrat.com/",
+      "source": "pressdemocrat.com",
+      "sources": [
+        "pressdemocrat.com"
+      ],
+      "title": "PD Editorial: Update public art rules to keep out AI slop",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSzJKTTBLby0wSG45dWE2OHFzaGRlczlnOU5CcDZxYVNhU0UzTmNRYlF2ejBub2R4eHBOTHBmVnRIY0VKRXdSa05kV1pwN3owVHg1eTktWEtVVnlzYV9tTmhMMk1ST3ltRm84ODE0ZGpDLWVSTzlMU2FPZHJGU0JOTi11MmlBdXdBOFdOVHNJSURSNjVGXzZRcURVNkNfbWM"
     },
     {
       "category": "AI & Research",
@@ -683,6 +767,7 @@
       "source": "nbcphiladelphia.com",
       "sources": [
         "abc11.com",
+        "abc7.com",
         "abc7chicago.com",
         "abc7ny.com",
         "nbcphiladelphia.com"
@@ -2897,6 +2982,20 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnRtOUMwSzJHNVBoLUU0ZVVzdUt6c0psNmpGVGNBTjdJbDRqajNWWlVrc2NJMTFYT3VxTTBCSndFT1NXZkU4a0ZhbDNySjVfcTlNRWZvNm5nOTFsV004M3N3MzlzNnFiVUpScXU2VG9YN3oyX29JTDdKdGh5TU1abzZ1ZXVYd1BkTUlwV3Y2Z1BJTzlacGVwalFBVnNDVE81bEsxdzExeGlGcXZSMmpFeQ"
     },
     {
+      "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "96b5f94c6290366bf41f",
+      "published_at": "2026-12-31T23:55:39Z",
+      "publisher_url": "https://www.pbs.org/",
+      "source": "pbs.org",
+      "sources": [
+        "pbs.org"
+      ],
+      "title": "NSA issues rare public warning on AI's threat to digital security",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmdNSTRmNG9VU1YyN0I3dUVZTUV6VHBYdlpLTzFDMVp2YnR2V1JDMWMwaURlTl9aOTlMaFV6X2k4QU83ZEt5LXd6ZHdaTnd5VEZSQUhXR01pbjdYbGJRZEhnY0pKSTk3bG1kcWVSaTVNc0FsdVRFQ3dOSmV3VG44cXdrSk9oZm1OVjRoblR1M2xPZUhKMWFIVjdOMkdfLWFsT1ZBQkNQNnY2eWFvVVE"
+    },
+    {
       "category": "AI & Research",
       "enterprise_adoption": false,
       "excerpt": "",
@@ -2923,91 +3022,6 @@
       ],
       "title": "The Real Problem Isn’t AI Itself: Another Staffer Responds to YS Christmas Video",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR2FqMm5qcjJFdnhRcTdoYlpMUE1ReU1aTFpDbmlYcDE2M0Fjdkd5dTlqczdNR0tITUdwQmZBdmZMaTdyaG9MZmZUU2lVVGYyZUN6a3Y3TDVITmZFZms5WU01YU1XZ2xlUGd6d2VkLWdpYjNqeWk0dng4Q0xaTmVxbG9rNEpQeHlZWEpTSHR6WHZFX2JWaURZNEYwWEF5MEJpZjd5LXY5eVFqTXdlUDJYelRJVHM"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "bb65f229d19477dec919",
-      "published_at": "2026-12-31T23:25:20Z",
-      "publisher_url": "https://www.thirteen.org/",
-      "source": "thirteen.org",
-      "sources": [
-        "pbs.org",
-        "thirteen.org"
-      ],
-      "title": "NSA issues warning on AI's threat to digital security",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZdDF5Q3ZING9rVHJBNVVRdHlWR0JtTEp1cjNjTEpkUk5xSXZzelpqMGFOX3JjX2dZdmY1SktfLXd5RDJyYjhuclVDVm5OOFp2STlvbENfeHVtTGl3amlIXzFLTGY5d3dEWlBIRXU1T0xOdHN3cm1oVDhn"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "80adb74ffd2db01ad20a",
-      "published_at": "2026-12-31T23:16:19Z",
-      "publisher_url": "https://www.forbes.com/",
-      "source": "forbes.com",
-      "sources": [
-        "forbes.com"
-      ],
-      "title": "How AI Is Being Used To Help Sex. Here Are Precautions To Take",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMnZhandvbXo0MHdPUmIyOWRYSVNNYnlNbDJ4cVB0UkFsT3k3YW1ubl8wX1Jqb0drMHB6SUh2REFldEZ4alY0dHYyU3d5NVBhNWxtZGxXVDBtazVvM05CYXFBTXRlNTQ2d1RCMnhhclV1S1R1SFJ6VklwdHJ6dnlFZ1IzcmQ5ZWJNaWYwSGhlZUZYNHVIRGNiMTVXYzZYRnI5SFRFbERwX1NOUkRFbEU4VQ"
-    },
-    {
-      "category": "Technology & Industry",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "e41be4bb4b393b8ca6b6",
-      "published_at": "2026-12-31T23:13:31Z",
-      "publisher_url": "https://finance.yahoo.com/",
-      "source": "finance.yahoo.com",
-      "sources": [
-        "finance.yahoo.com"
-      ],
-      "title": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTjZxelJhUTVxSkZfZFFQOTJ3WW5hc1pNOVZMdVhUbUtVRElheXpEb1JCS3E4dWN2WXdBVThwZlJyNE05emRBalNOTnFXclVYLUxiN2YwNTBkMFhnMnh2VzJ6YkdOUThJNGFPMHFqc1JRMzRGRk5KZkdHU011LUZpSEZ3V1VqaC15S29uVlFRWENvM2RiUnJPYkN1cHk"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "Claude Giroux scored twice and the Ottawa Senators beat the Pittsburgh Penguins 6-3 on Thursday",
-      "id": "bcd8a24217a06dee5b6c",
-      "published_at": "2026-12-31T23:02:27Z",
-      "publisher_url": "https://abcnews.com/",
-      "source": "abcnews.com",
-      "sources": [
-        "abcnews.com"
-      ],
-      "title": "Claude Giroux scores twice as the Senators beat the Penguins 6-3",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcjBPWHdkYmxRVEtma2lMd2xfODZFMTh2ZUJsTkZvanZnUUNsQTA1d2tYNmFaMFFXWjZXaHF6LWFoMy1OZW9oSGZhdUZHX1hpdUd3c1dXa25qX2doOTkxb3VUYUl2TjBZV054QmVSWk9BaVQzd3ZuNkExdkNXMWd0RS1oWENBXzJaUHBoWlBkTkxnWktoajdGc1dR0gGfAUFVX3lxTE9BbktfMTA2Uy1WRnQyOTc4RlNTUnNtczJmUU9IQ3dBSV9aSGo4b3F3OWRkRUMtbnZVVlFvdHVncTJOOHpISUlMWGkwc3h2Yjl2YjExb01yZUNJR041c3loYzYtZTBvTFhiQWJVdnBpREJweGxTRVJuWGtadUxPejFqeHhEbXZkTUR2WlBEM3RQX1RTYTZWMGhvN2g5X3gwbw"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "c0751bd78e55dbbb4a0a",
-      "published_at": "2026-12-31T22:56:21Z",
-      "publisher_url": "https://www.nhl.com/",
-      "source": "nhl.com",
-      "sources": [
-        "nhl.com"
-      ],
-      "title": "Claude Giroux Postgame Media Availability vs PIT",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc2ZFWWV4NW5STXNLQmQtTWNTXzJjT1o0RHV1MzZsSXpGUTFnc09udWhGX0ZiX09CbUNaaVk5eWNpVlBhREF6dlNmLVprbU0zZmw0bWlZbHk0TGNJQnZ4aXlaWWVsWmVvOWhJczBnc3NIN0R3c1hVRFNPejZrTEthQTlFUnF0UjNKQXNnTGVCZVVlVDJHNXg1QnNHNE0tdw"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "8dffde2cf2a3c275f11f",
-      "published_at": "2026-12-31T22:43:34Z",
-      "publisher_url": "https://www.wvnews.com/",
-      "source": "wvnews.com",
-      "sources": [
-        "wvnews.com"
-      ],
-      "title": "Opinon: Is AI coming for your Bitcoins and maybe your bank accounts?",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZnptbjdncy1NNEEtN1c0OFZzTzBSZE5WTjJfY0RaVVp0dVpfeU9TcWRuQnVGME5sazNBbzVDeUZQdVRfSlMtanNIcWZRX041WDJ0U1ZXRUJVR2pFSk5ja3QwcC1tSEVKZTh2b0ZxUzdhVXNHT3RHZFZvNEdBTmhLNTRuR3F6d0ttR1YydmJtNmtmRW8"
     }
   ],
   "preview_attempts": {
@@ -3031,6 +3045,7 @@
     "20c0c909c4152a8b52f2": "2027-01-01T11:45:11Z",
     "20ce95d9e4c8ad1658aa": "2027-01-01T17:40:46Z",
     "20d0815d75c3666342d1": "2027-01-01T20:44:54Z",
+    "23c09ec16f0ef2330d24": "2027-01-01T23:50:54Z",
     "25e856476974e8b6aa7d": "2027-01-01T13:45:06Z",
     "27b51edb77b3b6b0732f": "2027-01-01T07:45:10Z",
     "29816c9e02a6131e9cff": "2027-01-01T11:45:11Z",
@@ -3063,6 +3078,7 @@
     "5aebded6f0c030dc6adc": "2027-01-01T20:44:54Z",
     "5c4632834b806d131be2": "2027-01-01T09:54:33Z",
     "5dd26b72384e1022c7be": "2027-01-01T20:44:54Z",
+    "5f2063cd8fc99fb18568": "2027-01-01T23:50:54Z",
     "603d0bea3354e453e1b5": "2027-01-01T15:45:09Z",
     "61723e06ca01884ca288": "2027-01-01T05:44:55Z",
     "629ba57d635706994bbe": "2027-01-01T07:45:10Z",
@@ -3079,14 +3095,13 @@
     "7bfd5dc78131a64e6460": "2027-01-01T08:52:50Z",
     "7dbc5dafe4987a7d6a90": "2027-01-01T20:44:54Z",
     "80275b9a021e01e99aa5": "2027-01-01T09:54:33Z",
-    "80adb74ffd2db01ad20a": "2027-01-01T07:45:10Z",
     "8182ec10b2ed94eede19": "2027-01-01T17:40:46Z",
     "88cae1ad9ff35cfa208f": "2027-01-01T20:44:54Z",
     "8d306bfeb3070bd4cad9": "2027-01-01T20:44:54Z",
     "8d46d2e88d61eb0f0666": "2027-01-01T11:45:11Z",
-    "8dffde2cf2a3c275f11f": "2027-01-01T07:45:10Z",
     "8e2a110b983b38ff3cf8": "2027-01-01T16:36:57Z",
     "901d623d25fa1257fc0c": "2027-01-01T22:40:36Z",
+    "96b5f94c6290366bf41f": "2027-01-01T23:50:54Z",
     "9807a5c9e4f025bf010f": "2027-01-01T11:45:11Z",
     "987fc6a65d08c9b0378d": "2027-01-01T08:05:17Z",
     "9b8f26916260574ad58c": "2027-01-01T20:44:54Z",
@@ -3110,13 +3125,11 @@
     "b584a141f3fc450f0a9c": "2027-01-01T09:54:33Z",
     "b8acdcf785dca8e5bde8": "2027-01-01T22:40:36Z",
     "baea191e57efc91ec9c1": "2027-01-01T13:45:06Z",
-    "bb65f229d19477dec919": "2027-01-01T20:44:54Z",
     "bcac3873bf7fe80ced95": "2027-01-01T05:44:55Z",
     "bd762b929b934535e797": "2027-01-01T20:44:54Z",
     "beaa8911d7a59c65e281": "2027-01-01T11:45:11Z",
     "bf7d42976e7ab30d9150": "2027-01-01T20:44:54Z",
     "c0432eb1b5302ffc5695": "2027-01-01T11:45:11Z",
-    "c0751bd78e55dbbb4a0a": "2027-01-01T07:45:10Z",
     "c106614433516983028f": "2027-01-01T13:45:06Z",
     "c30053a4be6068983c4a": "2027-01-01T11:45:11Z",
     "c7cdbedf0a783311a372": "2027-01-01T13:45:06Z",
@@ -3126,7 +3139,6 @@
     "d6f2c23223b86427c077": "2027-01-01T11:45:11Z",
     "db8c502b4cee2fd5ab6b": "2027-01-01T20:44:54Z",
     "e2e77bae59b12f715d88": "2027-01-01T20:44:54Z",
-    "e41be4bb4b393b8ca6b6": "2027-01-01T20:44:54Z",
     "e59e7c54249692a2d2f6": "2027-01-01T13:45:06Z",
     "e69c3efc1f76d5c68313": "2027-01-01T20:44:54Z",
     "e7fc9974f26ef45be8f9": "2027-01-01T11:45:11Z",
