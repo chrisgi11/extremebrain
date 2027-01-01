@@ -800,11 +800,13 @@ def reserve_share_links(items, archive):
             raise ValueError("Short-link hash collision; refusing to overwrite")
     return result, by_url
 
-def share_mailto(title, code):
+def share_mailto(title, source, code):
     title = " ".join(title.split())
+    source = " ".join(source.split())
+    headline = f"{title} ({source})" if source else title
     short_url = SHARE_BASE + code + "/"
     return "mailto:?" + urlencode(
-        {"subject": "Article from ExtremeBrain", "body": title + "\r\n\r\n" + short_url},
+        {"subject": "Article from ExtremeBrain", "body": headline + "\r\n\r\n" + short_url},
         quote_via=quote)
 
 def render_redirects(archive):
@@ -841,7 +843,7 @@ def render_article(item, lead=False, editorial=None, share_code=None):
         description = f'          <p>{esc(preview)}</p>\n'
     share = ""
     if share_code:
-        share = (f'<a class="share-link" href="{esc(share_mailto(item["title"], share_code))}" '
+        share = (f'<a class="share-link" href="{esc(share_mailto(item["title"], item["source"], share_code))}" '
                  f'aria-label="{esc("Share via email: " + item["title"])}">Share</a>')
     return (f'        <article class="story{" lead" if lead else ""}">\n'
             f'          <div class="eyebrow">{esc(tag)}</div>\n'
