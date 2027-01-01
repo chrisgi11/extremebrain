@@ -15,7 +15,7 @@ import re
 import shutil
 import subprocess
 import sys
-from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit, urljoin
+from urllib.parse import parse_qsl, quote, urlencode, urlsplit, urlunsplit, urljoin
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 from zoneinfo import ZoneInfo
@@ -755,7 +755,76 @@ def editorial_summaries():
         result[url] = (text, credit)
     return result
 
-def render_article(item, lead=False, editorial=None):
+SHARE_BASE = "https://extremebrain.com/s/"
+
+def safe_share_destination(url):
+    """Only fixed, public HTTPS destinations; never redirect from request parameters."""
+    try:
+        if not isinstance(url, str) or re.search(r"[\x00-\x20\x7f\\]", url):
+            return False
+        p = urlsplit(url)
+        return (p.scheme == "https" and bool(public_host(p.hostname))
+                and not domain_matches(p.hostname, {"extremebrain.com"})
+                and p.username is None and p.password is None
+                and p.port in (None, 443))
+    except (TypeError, ValueError, AttributeError, UnicodeError):
+        return False
+
+def reserve_share_links(items, archive):
+    """Extend the append-only code -> article URL registry, retaining old assignments."""
+    if not isinstance(archive, dict):
+        raise ValueError("Invalid short-link registry")
+    result = dict(archive)
+    by_url = {}
+    for code, url in result.items():
+        if (not re.fullmatch(r"[0-9a-f]{10,64}", code)
+                or not safe_share_destination(url) or url in by_url):
+            raise ValueError("Invalid or duplicate short-link registry entry")
+        by_url[url] = code
+    for item in sorted(items, key=lambda a: a["url"]):
+        url = item["url"]
+        if url in by_url:
+            continue
+        if (not safe_share_destination(url) or not source_home(item)
+                or not (canonical(url) == url or google_news_article(url) == url)):
+            # Sharing is optional: an ineligible destination cannot hold up news.
+            continue
+        digest = sha256(url.encode("utf-8")).hexdigest()
+        for length in range(10, 65, 2):
+            code = digest[:length]
+            if code not in result:
+                result[code] = url
+                by_url[url] = code
+                break
+        else:
+            raise ValueError("Short-link hash collision; refusing to overwrite")
+    return result, by_url
+
+def share_mailto(title, code):
+    title = " ".join(title.split())
+    short_url = SHARE_BASE + code + "/"
+    return "mailto:?" + urlencode(
+        {"subject": "Article from ExtremeBrain", "body": title + "\r\n" + short_url},
+        quote_via=quote)
+
+def render_redirects(archive):
+    for code, url in archive.items():
+        # Reserve_share_links already validated these immutable entries.
+        destination = escape(url, quote=True)
+        page = SITE / "s" / code / "index.html"
+        page.parent.mkdir(parents=True, exist_ok=True)
+        page.write_text(
+            '<!doctype html>\n<html lang="en"><head><meta charset="utf-8">\n'
+            '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+            '<meta name="robots" content="noindex, follow">\n'
+            '<title>ExtremeBrain — Article link</title>\n'
+            f'<meta http-equiv="refresh" content="0; url={destination}">\n'
+            '</head><body><p>Opening your article. '
+            f'<a href="{destination}">Continue to the article</a> '
+            'or <a href="https://extremebrain.com/">visit ExtremeBrain</a>.</p>'
+            '</body></html>\n', encoding="utf-8")
+
+def render_article(item, lead=False, editorial=None, share_code=None):
     esc = lambda t: escape(t, quote=True)
     tag = ("Lead story" if lead else "Developing" if urgent(item)
            else "Enterprise AI" if item["category"] == CATEGORIES[2] and is_enterprise(item)
@@ -770,12 +839,16 @@ def render_article(item, lead=False, editorial=None):
         description = f'          <p>{esc(summary)} <span class="summary-credit">— {esc(credit)}</span></p>\n'
     elif preview := bounded_preview(item.get("excerpt", "")):
         description = f'          <p>{esc(preview)}</p>\n'
+    share = ""
+    if share_code:
+        share = (f'<a class="share-link" href="{esc(share_mailto(item["title"], share_code))}" '
+                 f'aria-label="{esc("Share via email: " + item["title"])}">Share</a>')
     return (f'        <article class="story{" lead" if lead else ""}">\n'
             f'          <div class="eyebrow">{esc(tag)}</div>\n'
             f'          <h3><a href="{esc(item["url"])}" target="_blank" rel="noopener noreferrer">{esc(item["title"])}</a></h3>\n'
             f'{description}'
             f'          <div class="story-footer"><span class="source">{source_label} <span class="source-separator">·</span> {esc(display_date(item["published_at"], item.get("date_precision", "time")))}</span>'
-            f'<a class="read-more" href="{esc(item["url"])}" target="_blank" rel="noopener noreferrer" aria-label="{esc("Read more: "+item["title"]+" (opens in a new tab)")}">Read More… <span aria-hidden="true">↗</span></a></div>\n'
+            f'<a class="read-more" href="{esc(item["url"])}" target="_blank" rel="noopener noreferrer" aria-label="{esc("Read more: "+item["title"]+" (opens in a new tab)")}">Read More… <span aria-hidden="true">↗</span></a>{share}</div>\n'
             '        </article>')
 
 def render(items, now):
@@ -784,13 +857,15 @@ def render(items, now):
     if template.count(start) != 1 or template.count(end) != 1:
         raise ValueError("Newspaper template markers missing")
     summaries = editorial_summaries()
+    registry_path = ROOT / "news" / "short-links.json"
+    archive, by_url = reserve_share_links(items, load_json(registry_path, {}))
     cols = ['  <div class="paper-grid">']
     for i, cat in enumerate(CATEGORIES):
         group = [a for a in items if a["category"] == cat]
         cols.append(f'      <section class="column" aria-labelledby="section-{i+1}">\n        <h2 class="section-title" id="section-{i+1}">{escape(cat)}</h2>')
         if not group:
             cols.append('        <p class="source">No qualifying stories in the past 24 hours.</p>')
-        for j, item in enumerate(group): cols.append(render_article(item, i == 0 and j == 0, summaries.get(item["url"])))
+        for j, item in enumerate(group): cols.append(render_article(item, i == 0 and j == 0, summaries.get(item["url"]), by_url.get(item["url"])))
         cols.append('      </section>')
     cols.append('  </div>')
     html = template.split(start)[0] + start + "\n" + "\n".join(cols) + "\n  " + end + template.split(end)[1]
@@ -798,12 +873,14 @@ def render(items, now):
     html = re.sub(r'<div class="edition">.*?</div>',
                   f'<div class="edition"><h2>Last 24 Hours</h2><time datetime="{iso(now)}">{local_time.strftime("%b %d, %I:%M %p").replace(" 0", " ")} CT</time></div>',
                   html, count=1, flags=re.S)
+    share_count = sum(a["url"] in by_url for a in items)
     if (html.count('<section class="column"') != 3 or html.count('class="read-more"') != len(items)
-            or 'class="share-link"' in html or 'href="mailto:' in html):
+            or html.count('class="share-link"') != share_count or html.count('href="mailto:?') != share_count):
         raise ValueError("Newspaper output verification failed")
     if SITE.exists(): shutil.rmtree(SITE)
     SITE.mkdir()
     (SITE / "index.html").write_text(html)
+    render_redirects(archive)
     # The browser checks this small publication marker, not an RSS feed.
     save_json(SITE / "edition.json", {"edition": iso(now)})
     for path in ("assets", "CNAME", "favicon.ico", "favicon.png", "apple-touch-icon.png", "commentary"):
@@ -813,6 +890,8 @@ def render(items, now):
     required = ("index.html", "edition.json", "CNAME", "favicon.ico", "favicon.png", "apple-touch-icon.png", "assets/brain-in-a-jar.webp", "assets/auto-refresh.js")
     if not all((SITE / p).is_file() for p in required):
         raise ValueError("Required branding asset missing; refusing incomplete deployment")
+    # Persist before the Pages deployment; a failed deploy must never lose a code.
+    save_json(registry_path, archive)
 
 def outputs(publish, reason):
     output = os.environ.get("GITHUB_OUTPUT")
