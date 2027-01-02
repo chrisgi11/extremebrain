@@ -1,6 +1,48 @@
 {
   "items": [
     {
+      "category": "Technology & Industry",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "3de57bf53e0866c913ce",
+      "published_at": "2027-01-02T03:00:00Z",
+      "publisher_url": "https://www.entrepreneur.com/",
+      "source": "entrepreneur.com",
+      "sources": [
+        "entrepreneur.com"
+      ],
+      "title": "Your One-Person Business Might Not Need More Leads in 2027. Here’s the ChatGPT Growth Audit I’d Run to Find Out.",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTVplUXdXMUM2WWJSVWFJUWtHcHFUNFVyVGVGeXc1cm9IV1E4WEw2NTZ3MWR3b3JGTVdSNWdxMEZ2aW1nRkZ4dVJ3V0tTalZUemMtM3Ixd0NGS2w1cHZjMTVKUnIxN1Ytekthc2NmTWFzS3RTMTBtQk95YTVrdTA5VE41VFZ5bTJqeTFsSDBIMjhRa0RxU1NROGVSblZjczJYcTA4b05wRVpqMTd3TS1TeVRyQnN6MEk"
+    },
+    {
+      "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "California Gov.-elect Xavier Becerra is preparing to take office next week, with voters and state lawmakers waiting to hear more about his…",
+      "id": "0d726f787c1d287bb5cc",
+      "published_at": "2027-01-02T02:45:34Z",
+      "publisher_url": "https://www.cbsnews.com/",
+      "source": "cbsnews.com",
+      "sources": [
+        "cbsnews.com"
+      ],
+      "title": "Gov.-elect Becerra faces pressure to prioritize AI safety as he prepares to take office",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS2wxV0ZWRjRYZU1KS0s3ZWxZeGJSQTBCR3lzbzBTRzA2LTNVd2ktMG9EZ29rQlh6R3liT3BMck41cEg1TW5zUVBwN1hyMWp3bkVNdDFBcmZQTlM3T1NIcDl5MF9sdDN4U0hjdmxnQVV2dTBQczNoQmNqeU5DcDhSeHc4UQ"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "f9913dc40303ad6fa3d8",
+      "published_at": "2027-01-02T02:00:19Z",
+      "publisher_url": "https://www.scmp.com/",
+      "source": "scmp.com",
+      "sources": [
+        "scmp.com"
+      ],
+      "title": "South Korea’s annual exports rise fastest in 53 years amid uneven growth fears",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV1ljaEJueEtNamJIcU5kZEx3UG4yZUFnT3UtMEdTV19TMGpSX0hvWGc1MUFiMHJ4NG52SDdIb3VzTERoVV9PV2J0NlJwSUdhWHdyWFdIWXdHYnVUNnB6RU1rZko2RU5DMGpoYlVsblNxZ2NrWDJlbVpkRy12RDdlOHpQaTZZUXVHQzJnSlZtZlBfVHctemJqZk9ySXlJcHNsVGZyNTZ1aHNQelAzdkQyS3M5MDRwTUhKTVNKdTZzQTBKY3kxYmVWbmk0aDBUTk1nMU1CRjhn0gHWAUFVX3lxTFBuYVFEQUZWRHlqM0RDWnNMNGhfUkZhWVFaM3k5dDBYcXkwVjRRTHRIZzN4TWFhcXN3M0xSaWRhSXFEOWQwUGN1TTVUU1Vrb1BKMnVxRzk3ZUVuRHM0VEVUTTFIbmRoVDUxN01LdFNfUEpyMlNoeEdydG5wcE5tT2FHdGVwYzNodXVISjdKdk9BLW1XQ204TWZFNnNVNWJSZHJJV1BKX1AybHFIVldsb01NTXJPSEMzTVZSUEhkX0tEMDhEWmV5eEU0OUJyNnhRU1V5WlVuWFE"
+    },
+    {
       "category": "AI & Research",
       "enterprise_adoption": false,
       "excerpt": "",
@@ -55,6 +97,20 @@
       ],
       "title": "Viant Links Its Ad Platform to ChatGPT and Claude",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRjFBR1BBN0Q0dkplN3JLZzdNeDBxeDF1R0VoOXZkczc4WmhVYkthdkVsbkpoOHo2dVdhM3VrTC1QMkM3NXY3RndZaGtERlIyeFBMSE40ZmlUeXJpQzV5Y3VqTHJFa3c4LTZseWFybnN2V2NoY1RGNlk1eXQzUkRwXzVXdkU2X2NDZGppZVNSQjVPNWVjLWNJdFpTbDlRZw"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "1e9baeb764b3314bc5be",
+      "published_at": "2027-01-01T23:31:11Z",
+      "publisher_url": "https://www.fox21news.com/",
+      "source": "fox21news.com",
+      "sources": [
+        "fox21news.com"
+      ],
+      "title": "New artificial intelligence laws go into effect",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNkRHLV9zVlNTak5YNDBFN3lBTVVUMC1ySlFVTVhISktyNTJ5R1pYVy0ya1FKSUx0LVNHUlh3R3Z5Q2l6Z1RZZ0ppRHZWN1Z1Z2RqSU1pd3BOMEdzckhvSjJ3WWJHeWRlR08tTlo3UDhWTmVJUjhtN2lQaUs5aDRsQ2xzN3M0UdIBiwFBVV95cUxON3duWFI3WnRKeWNwYkhVX3o0aFlhN0lfcVJUQkpreDUzTGRZWV9UbzA4WEJDY1B2YXZHd1JwSG5RUlE0YUhZeVpLQmd6eE1GUFV5NTQzUk81bmR1cmVNRVlBMlJVRHBkTVhMaEFWZzFZcHRyRzcwR1FjeFF0dEZxQmo0SFZxanVOSVJR"
     },
     {
       "category": "AI & Research",
@@ -2896,80 +2952,10 @@
       ],
       "title": "Best AI for Studying: Claude vs ChatGPT, $0 to $20",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbTJWbjkyUlprTDcxMFFwa0I0c2E2ZDFlR0xWNGMxQ2hBQm54NUVBZm91ZFBkSnktVW1KeUhzVDJNb1JBM1NST2JTaHphTGxHOVhLY1FuZHJKNllmb2ZpdmszS1JOa1ZTTVc0SmktaXRQYWl1SFFXSU9wcE4ya0NfdUFTcTNfY0dtUFBj"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "Perhaps the relationships were genuine but this text is not.",
-      "id": "edfb2b0cc6645169d0be",
-      "published_at": "2027-01-01T03:04:36Z",
-      "publisher_url": "https://reason.com/",
-      "source": "reason.com",
-      "sources": [
-        "reason.com"
-      ],
-      "title": "Tingting Liu's LinkedIn Post is 100% AI",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONDFXcmQ3TjY3N2FCbDBrNHhVQ0QxdnBVMS1jZ1MwNnVIdWFwV1pCX09nMWYwbVo4cnFwOWVjWjlCU0tBX0Q4Z3dLMlFTVnJaQlotWXd0VXdqU2lzMnhsMzJEZ1h0eEFaYWozWUc0VTFhRmlzLUlJTjMtODNXMnNyXw"
-    },
-    {
-      "category": "Technology & Industry",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "efa4393b0c8d608d8d68",
-      "published_at": "2027-01-01T03:04:00Z",
-      "publisher_url": "https://siliconangle.com/",
-      "source": "siliconangle.com",
-      "sources": [
-        "siliconangle.com"
-      ],
-      "title": "The FCC just approved Starcloud’s plan to put 88,000 AI data center satellites into orbit",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQXVkQjE5Nms4bFFXN2xXSnRibDlFU1oxN3RwdURVTjJMODFDQlhzQXBoMFNqQ1BFSHViNE1QM0YxX0luczY0c1hMNENScjZhMFF6TkpFUnhWNHduZzEtUUpnM0FrN2gtSW5jRHNCVWlPTk8yUEczb1R1ZmNPRnZBXzkza19YNG1mejlfcENGYVNvc0tKc1JsRzgyR251eTRGaVJickNOaHhQSllReWZQSWhIN3lzajFuTjBlX2xlUFZ2dw"
-    },
-    {
-      "category": "Technology & Industry",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "9f4c9d8950d8d18cf050",
-      "published_at": "2027-01-01T03:00:00Z",
-      "publisher_url": "https://www.bizjournals.com/",
-      "source": "bizjournals.com",
-      "sources": [
-        "bizjournals.com"
-      ],
-      "title": "Viewpoint: There is no kill switch for AI. Business leaders must rethink cybersecurity",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMmt1N0t6UTE0alBFbUdQeHVoZHFfMFRXS1VITHZScTZQTVR3bnFTR054a0JIMHcyRmlBOTZua1A2dUdpZFJxWW9FZlg1cEdRVHhMWG1ZSjhRVGd4Y1FnWk41dGM0TlJRbmdfWEQtZVk5V2JGbzhMWURxcmw5QkFCX0QxLVQ1eFhEUHN2ZHZoczF5Z1BmazY2cjVhVDY0VXotcXhfV0VMTQ"
-    },
-    {
-      "category": "Technology & Industry",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "371fd3d5f3fe2da73740",
-      "published_at": "2027-01-01T02:04:00Z",
-      "publisher_url": "https://siliconangle.com/",
-      "source": "siliconangle.com",
-      "sources": [
-        "siliconangle.com"
-      ],
-      "title": "The FAA secures the option to buy potential 10% stake in AI startup Air Space Intelligence",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeExvTW55U243QjlvNlhoZ25IclV3RFNKb01SbExtQmpPZDQ5Ri1hN2x1R01XVzAxWEJUWVBJMy1fdGpHWG55VkxmSGpLeHRPTS1LdjJmVVotbUpkc0dZN2dubk5QZW9EWTBsZ3dXMHItS1BZODlqbC0yUm5lZlMtUVZEYVlHRVNpUk5xemNKSmgyUWpIRXh3OEttS25BX2RzUi1HVFd6UEpUc2RfNlVUV0FwR2dDSUR5SUp5SFc1RXJPWk5V"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "a5630b901f896fa2ae22",
-      "published_at": "2027-01-01T01:56:00Z",
-      "publisher_url": "https://siliconangle.com/",
-      "source": "siliconangle.com",
-      "sources": [
-        "siliconangle.com"
-      ],
-      "title": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbUotUlBod3FWSFhteF9uZjFsVXZlN3d4LWdfUWNCU0V2Wl9ucndDcUNWYjg2NnlTM3lXd0dfUG05c3VHMVdheHNfTEhibExHM2t2QThCSUltTXJQVWtWVjV1MDI4ZkhsMWhreFoxYk5DRFFlbDItSlRCVHptdFM3b3NmZE50WWxFdHJXc3lONUNxZk9w"
     }
   ],
   "preview_attempts": {
-    "01c7299dbfc28e558c71": "2027-01-01T22:40:36Z",
+    "01c7299dbfc28e558c71": "2027-01-02T03:21:14Z",
     "034c16658c7c24586b59": "2027-01-01T20:44:54Z",
     "044256816390b462f56e": "2027-01-02T01:45:00Z",
     "04d88e213e602f802106": "2027-01-02T01:45:00Z",
@@ -2982,10 +2968,11 @@
     "111d8d4aacb9e3ec6333": "2027-01-01T07:45:10Z",
     "1190c5dfedcdca9d9f2a": "2027-01-01T11:45:11Z",
     "12f55493cc071db6617e": "2027-01-01T15:45:09Z",
-    "13be4f96534a8b3e342f": "2027-01-01T22:40:36Z",
+    "13be4f96534a8b3e342f": "2027-01-02T03:21:14Z",
     "147f25fda86c6a85df13": "2027-01-01T22:40:36Z",
     "16b5a9698276c6b4b16f": "2027-01-01T13:45:06Z",
-    "1a15d9c914d6fafda59c": "2027-01-01T22:40:36Z",
+    "1a15d9c914d6fafda59c": "2027-01-02T03:21:14Z",
+    "1e9baeb764b3314bc5be": "2027-01-02T03:21:14Z",
     "20c0c909c4152a8b52f2": "2027-01-01T11:45:11Z",
     "20ce95d9e4c8ad1658aa": "2027-01-01T17:40:46Z",
     "20d0815d75c3666342d1": "2027-01-02T01:45:00Z",
@@ -2993,25 +2980,25 @@
     "25e856476974e8b6aa7d": "2027-01-01T13:45:06Z",
     "29816c9e02a6131e9cff": "2027-01-01T11:45:11Z",
     "2a0ce071a6238fa17836": "2027-01-01T13:45:06Z",
-    "2a2937c418d013beaa23": "2027-01-01T22:40:36Z",
-    "2b0f6a3fbc64fa1b0ef6": "2027-01-01T22:40:36Z",
-    "2d15473f31e915e3b38a": "2027-01-01T22:40:36Z",
+    "2a2937c418d013beaa23": "2027-01-02T03:21:14Z",
+    "2b0f6a3fbc64fa1b0ef6": "2027-01-02T03:21:14Z",
+    "2d15473f31e915e3b38a": "2027-01-02T03:21:14Z",
     "2dab3bd906d38b85b62a": "2027-01-01T20:44:54Z",
-    "2e9c3fc752386bdc9dbc": "2027-01-01T22:40:36Z",
+    "2e9c3fc752386bdc9dbc": "2027-01-02T03:21:14Z",
     "2ef92a9fe4204d57cb2e": "2027-01-01T20:44:54Z",
-    "300bd1acb6ab71ad9b1e": "2027-01-01T22:40:36Z",
+    "300bd1acb6ab71ad9b1e": "2027-01-02T03:21:14Z",
     "31f04edcfbddfa2e2c74": "2027-01-01T20:44:54Z",
     "36cf59c04a46589cfcf6": "2026-12-31T16:45:20Z",
     "37050a4d480d4b0dac3f": "2027-01-02T01:45:00Z",
-    "371fd3d5f3fe2da73740": "2027-01-02T01:45:00Z",
     "3720136103554c9cf57f": "2027-01-01T13:45:06Z",
-    "3722a405397ff6e31732": "2027-01-01T22:40:36Z",
-    "384962df17c24e6aa23e": "2027-01-01T22:40:36Z",
+    "3722a405397ff6e31732": "2027-01-02T03:21:14Z",
+    "384962df17c24e6aa23e": "2027-01-02T03:21:14Z",
     "3a9040e18ae8038a76a1": "2027-01-01T09:54:33Z",
     "3bc0bf9ebcbd759325a8": "2027-01-02T01:45:00Z",
+    "3de57bf53e0866c913ce": "2027-01-02T03:21:14Z",
     "400219711fdc31e22638": "2027-01-01T09:54:33Z",
     "4746f5e6f92648e7979a": "2027-01-02T01:45:00Z",
-    "4872132d07cdcc272006": "2027-01-01T22:40:36Z",
+    "4872132d07cdcc272006": "2027-01-02T03:21:14Z",
     "4de75709a036a4cbec2c": "2027-01-01T20:44:54Z",
     "4e40312d142617360e60": "2027-01-01T08:52:50Z",
     "520d10cbffa747ba5c6b": "2027-01-01T16:36:57Z",
@@ -3028,7 +3015,7 @@
     "6d448b60289749e6d7ed": "2027-01-01T11:45:11Z",
     "6e83ffc453042e836706": "2027-01-01T20:44:54Z",
     "6f4655d3ba96e558cfee": "2027-01-01T07:45:10Z",
-    "6fd3b6cd8773fde41f09": "2027-01-01T22:40:36Z",
+    "6fd3b6cd8773fde41f09": "2027-01-02T03:21:14Z",
     "705d89c9df4f50c94652": "2027-01-02T01:45:00Z",
     "742bcbe6cb3e28812fd3": "2027-01-01T16:36:57Z",
     "76608cc982c9d70940ff": "2027-01-01T08:52:50Z",
@@ -3041,27 +3028,25 @@
     "8d306bfeb3070bd4cad9": "2027-01-02T01:45:00Z",
     "8d46d2e88d61eb0f0666": "2027-01-01T11:45:11Z",
     "8e2a110b983b38ff3cf8": "2027-01-01T16:36:57Z",
-    "901d623d25fa1257fc0c": "2027-01-01T22:40:36Z",
+    "901d623d25fa1257fc0c": "2027-01-02T03:21:14Z",
     "9807a5c9e4f025bf010f": "2027-01-01T11:45:11Z",
     "987fc6a65d08c9b0378d": "2027-01-01T08:05:17Z",
     "9b8f26916260574ad58c": "2027-01-02T01:45:00Z",
     "9cbb8973bde8ff3bdf0c": "2027-01-02T01:45:00Z",
     "9d0e1fd246597ef50586": "2027-01-01T09:54:33Z",
-    "9dd371cdbbb1496951f4": "2027-01-01T22:40:36Z",
-    "9f4c9d8950d8d18cf050": "2027-01-02T01:45:00Z",
+    "9dd371cdbbb1496951f4": "2027-01-02T03:21:14Z",
     "9fd3702ae085edbf0452": "2027-01-02T01:45:00Z",
-    "a1fad3d56c8a24d125c3": "2027-01-01T22:40:36Z",
+    "a1fad3d56c8a24d125c3": "2027-01-02T03:21:14Z",
     "a2c39a9d47784c369155": "2027-01-02T01:45:00Z",
-    "a30a673ad911670c68dd": "2027-01-01T22:40:36Z",
+    "a30a673ad911670c68dd": "2027-01-02T03:21:14Z",
     "a3cd2836f030485f25a8": "2027-01-01T20:44:54Z",
     "a546e0973d74d0ab6ab9": "2027-01-01T22:40:36Z",
-    "a5630b901f896fa2ae22": "2027-01-01T07:45:10Z",
     "ab6b481ea2a6a490805b": "2027-01-01T07:45:10Z",
     "af67515fdf12acfe4715": "2027-01-01T11:45:11Z",
-    "b0b1e2a9629d27a86552": "2027-01-01T22:40:36Z",
+    "b0b1e2a9629d27a86552": "2027-01-02T03:21:14Z",
     "b4af76c755826d2f4b58": "2027-01-01T11:45:11Z",
     "b4cbc3b0511d3132fd71": "2027-01-01T22:40:36Z",
-    "b8acdcf785dca8e5bde8": "2027-01-01T22:40:36Z",
+    "b8acdcf785dca8e5bde8": "2027-01-02T03:21:14Z",
     "baea191e57efc91ec9c1": "2027-01-01T13:45:06Z",
     "bd762b929b934535e797": "2027-01-01T20:44:54Z",
     "beaa8911d7a59c65e281": "2027-01-01T11:45:11Z",
@@ -3080,19 +3065,19 @@
     "e59e7c54249692a2d2f6": "2027-01-01T13:45:06Z",
     "e69c3efc1f76d5c68313": "2027-01-01T20:44:54Z",
     "e7fc9974f26ef45be8f9": "2027-01-01T11:45:11Z",
-    "e94bccd92c1b70b77520": "2027-01-01T22:40:36Z",
+    "e94bccd92c1b70b77520": "2027-01-02T03:21:14Z",
     "ec6b6a83b182de312a83": "2027-01-01T11:45:11Z",
     "ef02e1f75d9dea7c699f": "2027-01-01T13:45:06Z",
-    "efa4393b0c8d608d8d68": "2027-01-02T01:45:00Z",
     "f24e6eb5602077d20926": "2027-01-01T11:45:11Z",
-    "f30d2b2ff6c7d3028905": "2027-01-01T22:40:36Z",
+    "f30d2b2ff6c7d3028905": "2027-01-02T03:21:14Z",
     "f385ab10d828b8073312": "2027-01-02T01:45:00Z",
-    "f3f073f5ff4f4bd87219": "2027-01-01T22:40:36Z",
+    "f3f073f5ff4f4bd87219": "2027-01-02T03:21:14Z",
     "f44671dbc0e09e2bf6b4": "2027-01-02T01:45:00Z",
     "f672de9d6d0f81657748": "2027-01-01T22:40:36Z",
     "f83170a0276408a086d3": "2027-01-01T11:45:11Z",
-    "f9b858a41497d9bae535": "2027-01-01T22:40:36Z",
-    "f9dc38daf0b49ffab5d9": "2027-01-01T22:40:36Z",
-    "fb1412b27749bca50676": "2027-01-01T22:40:36Z"
+    "f9913dc40303ad6fa3d8": "2027-01-02T03:21:14Z",
+    "f9b858a41497d9bae535": "2027-01-02T03:21:14Z",
+    "f9dc38daf0b49ffab5d9": "2027-01-02T03:21:14Z",
+    "fb1412b27749bca50676": "2027-01-02T03:21:14Z"
   }
 }
