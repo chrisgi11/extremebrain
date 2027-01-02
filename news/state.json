@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "Anthropic’s newest models, Claude Sonnet 5.6 and Claude Opus 5.6, arrived in December 2026, and the company pitches Sonnet 5.6 at everyday…",
+      "id": "47621c206342c655321e",
+      "published_at": "2027-01-02T05:21:02Z",
+      "publisher_url": "https://shattered.io/",
+      "source": "shattered.io",
+      "sources": [
+        "shattered.io"
+      ],
+      "title": "Claude vs ChatGPT for Everyday Use: 4 Exits by Jan. 15",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdlpNcVlIa1NSSDh1VzF6dHVhaDdBTGVjOGlTQUlmZEdTaHVMYm9fMUdvc2FBZUtxb2lzM3VuTEZSMUNCX2c0T2czVmk3OHF4MWJpb0ZEV191RUVTQ0thMVA0QVg1MmFWczI5OFpTekExTGtVYzRpdjFGRDJCLTRTN0pnY1B4MTljcFlibmdxaEc"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "37e685f5ef768123aae2",
+      "published_at": "2027-01-02T05:01:01Z",
+      "publisher_url": "https://www.cnbc.com/",
+      "source": "CNBC",
+      "sources": [
+        "CNBC"
+      ],
+      "title": "Domain experts: How industry experience can help you land your dream AI job",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdHBOMVliZkJHWVJYa3BJbmZBNWpQVjBhRXBCOWNqVVdORmh1eXQzdzgzSDZleEdvZ0luQmRybzk0LVV3bWFiYUJtN0VqRm1feGZTdWVLdGFraGVEdk4xYkxtY2NqYWpIMjU2ckF0TV9pNHhacVJMcENoQWJLdkxyTzJwTlZrQdIBiwFBVV95cUxPcFMzVVZGWGphWVEydmVGWVlSekVZLW5kaDhSTXRvZTM3TzFvRnlvYV9Sajc5RFUwUnhkR21oTV9TMHc4QVYzRFFyVXI3QzdKVHZxTE1pOVhvOW9WWEllaU8yd19Ob244T2NOSmdtN1FJb0RwZk15TkNYLXdBV3dxbUowZlVfdm0zUnhR"
+    },
+    {
+      "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "As of Jan. 1, 2027, all realtors must include labels when a photo or video of a property has been digitally enhanced…",
+      "id": "a5857f8619db1e9bf58b",
+      "published_at": "2027-01-02T04:25:44Z",
+      "publisher_url": "https://www.wisn.com/",
+      "source": "wisn.com",
+      "sources": [
+        "wisn.com"
+      ],
+      "title": "New Wisconsin state law addresses use of AI in real estate listings",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbkNNaU9iMUxwQ1BTcDduaUxtWGVpT3lEWmFibmFZVGphTFA0ZmkydW4wRjBNRURURkVNcEVURnJTVkRRNlJfSlVNWkNNeGVOam8zV19pS3ZOUW9vYnR2Q3czS2VOYWZ1VlV4cm1zSzFxQ2hfUEZuS2V5RklmSFA3ZDRnQUs0azVTR3QxS3JYbHVTU25kRHdzNkRobkxVNlN1YXRvYzVjcTQ"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "a235a1982c7713126688",
+      "published_at": "2027-01-02T04:00:00Z",
+      "publisher_url": "https://www.chronicleonline.com/",
+      "source": "chronicleonline.com",
+      "sources": [
+        "chronicleonline.com"
+      ],
+      "title": "Residents ask AI about local controversies. Whose facts do they get?",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNExwS3JaS1ltRFhwd2RlempLM2RWVWdOZWRNeFdUc0lDalVQbG1sUWhkR3lOUTF6WTY2VUw3cl9fejJUVU1WYjJ2YVJGMEl4cXhSQ3Z4S2RGOVloWmRlV25MdW94c2RmVi1ac3ktVGJIWmwySjlxaTJxN2RsRlZFUG5xNS1ZSlZ5UHdzRXlfMU1jbkpQSVlQd1BoTk8xLTRfMGFURlRYOTNZQk05bDlJWlk4QVA0QUh4bVI1TW40Xy1fcnAzVGhVeEN4Z0Q4SWVUUEM3dC03aUkyVW92WXlDR1VnOWxNU3N3SmE2VG42Sm4tb3E4WndGdXV0VQ"
+    },
+    {
       "category": "Security & Policy",
       "enterprise_adoption": false,
       "excerpt": "",
@@ -29,6 +85,20 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTVplUXdXMUM2WWJSVWFJUWtHcHFUNFVyVGVGeXc1cm9IV1E4WEw2NTZ3MWR3b3JGTVdSNWdxMEZ2aW1nRkZ4dVJ3V0tTalZUemMtM3Ixd0NGS2w1cHZjMTVKUnIxN1Ytekthc2NmTWFzS3RTMTBtQk95YTVrdTA5VE41VFZ5bTJqeTFsSDBIMjhRa0RxU1NROGVSblZjczJYcTA4b05wRVpqMTd3TS1TeVRyQnN6MEk"
     },
     {
+      "category": "Technology & Industry",
+      "enterprise_adoption": false,
+      "excerpt": "Yesterday, the FCC approved its second-ever orbital data center for NVIDIA-backed Starcloud’s 88,000-satellite constellation. This follows the FCC’s approval of SpaceX’s one-million-satellite…",
+      "id": "24d72bcff52f8d2bca78",
+      "published_at": "2027-01-02T02:53:00Z",
+      "publisher_url": "https://spaceexplored.com/",
+      "source": "spaceexplored.com",
+      "sources": [
+        "spaceexplored.com"
+      ],
+      "title": "The FCC has approved two AI data center constellations, more are coming",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWDNwUl8wQ2dYbUc3RlN6T0tsQ2FUVHNwMW1qV3owUFFBbFdtdFNwYkQ2M2h6b292YmtxUTE1czd0YnczbXJIMGxRV05rNzNPcU8xNnVhSTgzbFdLa29ib0p6VUlUQTZpVGN1WUM4UExpVlZHVGNlb2VGT1NPd2pfa0laaFNfUDN0c0hkdVpXdXJ1VzNFbFRsWUVtQzlyUXFmVVhiNEpJU0tXN0tJ"
+    },
+    {
       "category": "Security & Policy",
       "enterprise_adoption": false,
       "excerpt": "California Gov.-elect Xavier Becerra is preparing to take office next week, with voters and state lawmakers waiting to hear more about his…",
@@ -55,6 +125,20 @@
       ],
       "title": "What to expect with AI policy in the Becerra era",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd2d0VWR0bTNqaFo2U215dnZ6U3FCbkp4dDJFQUFiZGRZWUFqRmpnQ2p5MzM4M1hJdElCd3MzOWNxR21sekZkRXVtZHNBUFFuaEJHUEI5MWt2SVZEcTZXdVhDdVFvQl9raExreDVVeTBLYnpmUXd4SnZUUjdmbm9RNzVOUDhBS1dKRUNYOWY2cE0zTHo3"
+    },
+    {
+      "category": "Technology & Industry",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "986cf3f88a226692bf01",
+      "published_at": "2027-01-02T02:30:00Z",
+      "publisher_url": "https://finance.yahoo.com/",
+      "source": "finance.yahoo.com",
+      "sources": [
+        "finance.yahoo.com"
+      ],
+      "title": "SpaceX Is ‘All In’ on Orbital AI Data Centers, but Former Executive Questions Elon Musk’s Vision: ‘It’s Hard to Make Them Cost-Competitive’",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZmRJSHBSV0Y2Zl9jczU0N08yeDJLeWRnaTFtZWNXWjYxWnpTX1JUcFBBZ3hqRnp3dmlQUEtoUVpMbFNxRHZDX21oLWFzQjhTSk9qNFdIM2dIU0lsVUpTNEIwMFoxeTNJQ0hNWWowOWdjanY4VGR3Yl95LXd3NEtRZldQb24yM0J6aXJ0UllLYkw2TVlDVU1pVGx3"
     },
     {
       "category": "AI & Research",
@@ -783,6 +867,20 @@
       ],
       "title": "Top Democrat Jeffries Calls for AI Development Pause, Report Says",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWnpEbUdkXzdFTFhuYUN6TER6Y3BZaDhLN3NQWkZGRXVPeUVsWE1IQXdWZS1Hcmg2VV9QVmpTV2tDWHhCNnVYOWpmZTJPZWJneGprSnF0bHdyTmkxcFFMcnRKQVZhZ2FlRGpfNGtRSjlmYzEyTG5BWjM1V2I2YmhzaEY2QmhSOE9NZGZLZXJnQmZDWlRBSDA0aEVwTDg4NGI1YzdzaldoT0FVeEdFMVFOcg"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "3a9040e18ae8038a76a1",
+      "published_at": "2027-01-01T17:35:00Z",
+      "publisher_url": "https://www.theguardian.com/",
+      "source": "The Guardian",
+      "sources": [
+        "The Guardian"
+      ],
+      "title": "Man-made viruses, weight-loss jabs and AI diagnostics – my health predictions for 2027 | Devi Sridhar",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVC14WV9keWJGam02bjk0bWZiZGxvTDJXNndxaGRUTF85cnNuazEzWjZrLW9UZXlGNFQxRkptQzFLbjZHZFVRYVB5a3lHWktGSGRqQ0xMdTJIQ0tIM3hmMzFETkVyVmMwSG5QQkY1dERCZmhnZmpUVW9FODN4eER6UVJmRk9QbXVlQmIyQzQ1ZVZaSkFUbWN4UEVDbkQ0REhXVE91OFA4ZHZMT0F4dzJYT0FKekx1LUVRQmlyRjdKbmNlRm8"
     },
     {
       "category": "Technology & Industry",
@@ -2742,258 +2840,19 @@
       ],
       "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTUxvNlpjR3Joc0RiQmFEUkZ3UmtTZzFVd1ZDMThPN0NXTVZKNmxINFFfMkJuQ2pjb2hiUDFtWHM0RkppbE45ZGVoVWJpZWFLaUlHclhEWXhxREIxUzZBYUJvRVlXZy1qQ3d6d0piTkNRWXJWdWotcHBNemMxMjlJWHdlZk1TQTJRbWdhTDA5NXFRUlRmWXBweDl0VV9xQTM2RHdZNWs5S1B5ejJVX0VhbzRvWjA3Qkl6VU9VcGNCcnZYSTU4TmRtZzAzcWVwNmlZYTJacFlYdGF0bmQ0YjVGU29xdmJZTG0ycHhUNnIwYlRBbnFBTlliVQ"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "67aefcdc72f0d4418fce",
-      "published_at": "2027-01-01T05:35:45Z",
-      "publisher_url": "https://thefulcrum.us/",
-      "source": "thefulcrum.us",
-      "sources": [
-        "thefulcrum.us"
-      ],
-      "title": "What should democracy look like in the age of AI? Austin Sarat on keeping self-government in human hands.",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVGRHZUdyd1RscWE0MThCOUcxbWNybVQxYXZ2RXhacTF1TE5MN1VYRlJIM2dPcE51QU01eUVWM3c2VGpjQkVTRzZ3VUoySTNQVzN2UFlQek81QXlWYUhZZURkbTlfbDFadGVlRVdIeG94TEYyZTF6ZDRBMG9tQ1oyNGtKaE85U1h2djRwYlVnZHF5akU"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "ab6b481ea2a6a490805b",
-      "published_at": "2027-01-01T05:30:00Z",
-      "publisher_url": "https://www.technology.org/",
-      "source": "technology.org",
-      "sources": [
-        "technology.org"
-      ],
-      "title": "AI Chatbots Abandon Safe Advice Under Pressure",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNXzRUaXpRUzhMR2otQ2pjVk43UG1IcmFXVzBXU2VjVTYwd19mR1JZYWhNOWpEemVMVzhlV3NrMU1femlaY1BjODd2VEhCRVREU1ROSDB5RUtuVm85bG1IdUROVTVvSjlGZmpRa3BVdWdBaEpZd0VJOEMxSWZBVnp4Rmp4Uy0"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "Tesla showcases humanoid robots amid growing fears over AI-related job losses.",
-      "id": "8f26e66bdd56051e91e9",
-      "published_at": "2027-01-01T05:27:19Z",
-      "publisher_url": "https://www.aljazeera.com/",
-      "source": "aljazeera.com",
-      "sources": [
-        "aljazeera.com"
-      ],
-      "title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDVUekNoQllDU0ZtUEtueHVfYmc2QWlNbTdldXVFRTY1SHA0RmdCR0xwLWwxM1FDYnRDOXRmQzR0R1hkYnFyeHFJY0xma291ZVdxSnBIckZCSUJTVDFEOEJDVUR6dlkwQ05MYlNyQ3BXb3ZnbF9OZWVlSkVLZzhjNk9kYXFTdkY3dG80Y05ZdTlOVFpDeUYtRnpPQTlLMkRvY1dQZmVidkJYUzEwTzJac3N3WFdHTGJidDJBMFNLWdIBxAFBVV95cUxONTFsbWVBekRidF9WWkR4WGZXSlE1UWlHZGtLUUFzVjg2OTRBWFMyRlZiRmozTGxNc2VQejVvWHMxY2xnOVZ0aThsek5fWndxVDNvREdNMlBfS3lzOEJwcVhuTzZpWXF6LXRXYmJuS3lHMG4yN3dvREtqdTUtUTRRRll0eHdJcGlNSllJQWNOYk1kaHpkZVdQc3pabmZrdmxKYkxZNE0ycDNqVDVITkFxc2RJWWtWUWM5RXBOOFVhbWRjb0JO"
-    },
-    {
-      "category": "Technology & Industry",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "3bc0bf9ebcbd759325a8",
-      "published_at": "2027-01-01T05:19:00Z",
-      "publisher_url": "https://www.japantimes.co.jp/",
-      "source": "japantimes.co.jp",
-      "sources": [
-        "japantimes.co.jp"
-      ],
-      "title": "AI and chip demand seen continuing to support Japanese economy in 2027",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLWtMeVZpcHVkYXQyd2lId1h4ZnY4dmQycmJYNGdGcm85cnl3SHBwYzF4WDdSUEtSb0VQM3lLQS1nUFk4X1BiYXd4d0ZMRERDZm5JTGd6OWlkQnlyRlNLbXpOU2Jwd00zT3F0TEdpcFFnNDlaZXJLT1p6eG04d1hXNGhzTlJWSWhiNU5DeXNFS0dhQmlt"
-    },
-    {
-      "category": "Technology & Industry",
-      "enterprise_adoption": true,
-      "excerpt": "Smaller marketing agencies are throwing caution to the wind, by using AI agents to scale up their client rosters.",
-      "id": "e9a03485aa9619d0dbf9",
-      "published_at": "2027-01-01T05:05:58Z",
-      "publisher_url": "https://digiday.com/",
-      "source": "digiday.com",
-      "sources": [
-        "digiday.com"
-      ],
-      "title": "Why indie agencies are handing over their operation to AI agents",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUFo1QkpIUU5HSTNicUhZM0RIM0l2Qkg5eDVzS3FmREZMelgxdjZXa2NiZTNWcjRCSzhJQnFlQnk0djZYSktsUG9KeXUxZWlNVnNpMXJ0NmtNT2lqaVRyZFpkb3VMYm1ramRDRXdfMEM3bVd0R3o0UlJpbjl0Mk5pdlIySWpxbzlURVdrZEJVMjlJbjZGVGl1OGtiQkJ0UE0"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "Microsoft made MAI Cyber 2 Flash available on December 31, 2026 to MDASH preview customers in Japan East, France Central and West…",
-      "id": "9741df87d89b439546f5",
-      "published_at": "2027-01-01T05:04:02Z",
-      "publisher_url": "https://www.unite.ai/",
-      "source": "unite.ai",
-      "sources": [
-        "unite.ai"
-      ],
-      "title": "Microsoft Brings MAI Cyber 2 Flash to Three MDASH Regions",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcHR1M21QelB6enJWTDM2Um81c0RIWXZlUW9RSmd3UEFkaklXU0Nia2o4Q3AxaGg1ZnN2WVhaclFrdFZPTzRCRXlSUXAyek1lVWpXMlJBdXk5TlkxZmVHOGZ3VUljSXBPSC05NlZCYUVqYUY5eHFwcjhFM3lsejJmanhmbHF1UQ"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "5c4632834b806d131be2",
-      "published_at": "2027-01-01T05:04:00Z",
-      "publisher_url": "https://deadline.com/",
-      "source": "deadline.com",
-      "sources": [
-        "deadline.com"
-      ],
-      "title": "Andy Cohen Slams AI During CNN’s ‘New Year’s Eve Live’: “That B*tch Is Not Our Friend”",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONm9leFdSUWZWZGtlYXVaQUlNQ2dfazgxVkJZbGhDdXNfZXBqbTg3NzN6dnNTZFhuQlVlRTQyajhhZVNqWnVEOHBqaDFKckJZUUdaVU01bTVUaXVsZldIekZYUndRak1QZU00TDNNMW8yQlA3RE03X0ttdW5XV0EyYmI5VFR1OVlESmk0"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "Inovia Bio's platform aims to shorten drug development times",
-      "id": "cbb651cd7ed6e8793877",
-      "published_at": "2027-01-01T05:01:53Z",
-      "publisher_url": "https://www.thenationalnews.com/",
-      "source": "thenationalnews.com",
-      "sources": [
-        "thenationalnews.com"
-      ],
-      "title": "AI is changing health care: Here's how one company is speeding up discoveries",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTUN4dUNjbmozSVozcHRUWGtfdThkZW0wcVBocG5lYjJpdG53MkV5VjFkQU5SRnU2NTdJZUZQSHpnMHl0REdxY180bEpSMEE2emN5bWZGNUpyMHRlTnAwT1BjTGtGV2d3VlY1Tkg5TWU2SjdVR0t2S2FwSTNqUlcyRGtkYUVveVdsMHU2S0JXdThaSzQ2QkZqNjE0VHVSNm53NnpkZEFLbXpyd01CaS1TVlhHb1RXR1hCdkxxQURNUFNxRVFZcWc"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "50c55cc1546f2092471c",
-      "published_at": "2027-01-01T05:01:04Z",
-      "publisher_url": "https://www.ft.com/",
-      "source": "Financial Times",
-      "sources": [
-        "Financial Times"
-      ],
-      "title": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVjV5U1NMME9NZmZUd0UtLWRLV3JCVHB0WFVhRGtpZWY4THhTSHJVaUd3QWZBMGhZU1NsdGVVZ29kSTczck5KczJWRklMMEdWMmhFdDhQUEV6LUZlNy01TEpZODRrVkg3MGhQY1p4bV9mZXlxVExqbjhGZXlIVEpJMEpYRnY"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "f9dc38daf0b49ffab5d9",
-      "published_at": "2027-01-01T05:00:09Z",
-      "publisher_url": "https://www.ft.com/",
-      "source": "Financial Times",
-      "sources": [
-        "Financial Times"
-      ],
-      "title": "Pay for top cyber security chiefs surges 50% as AI threats mount",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU1dYcS1yT3ZIWW1HT3V2MGI3dU9zMlhKV3UyYjNOZ3JBQlJUcEVVZVJRYjFWSlBNcWRFdkV0OFBDQmF6VFpIUjZkWEFXa255U2ZWWUxpclAycjg1N2REOG0wT3V4QTU5b3ppZl9VUkZ4VXB4M1ltNENtWlB1N1h6RURudkg"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "3a9040e18ae8038a76a1",
-      "published_at": "2027-01-01T05:00:00Z",
-      "publisher_url": "https://www.theguardian.com/",
-      "source": "The Guardian",
-      "sources": [
-        "The Guardian"
-      ],
-      "title": "Man-made viruses, weight-loss jabs and AI diagnostics – my health predictions for 2027 | Devi Sridhar",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVC14WV9keWJGam02bjk0bWZiZGxvTDJXNndxaGRUTF85cnNuazEzWjZrLW9UZXlGNFQxRkptQzFLbjZHZFVRYVB5a3lHWktGSGRqQ0xMdTJIQ0tIM3hmMzFETkVyVmMwSG5QQkY1dERCZmhnZmpUVW9FODN4eER6UVJmRk9QbXVlQmIyQzQ1ZVZaSkFUbWN4UEVDbkQ0REhXVE91OFA4ZHZMT0F4dzJYT0FKekx1LUVRQmlyRjdKbmNlRm8"
-    },
-    {
-      "category": "Technology & Industry",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "20d0815d75c3666342d1",
-      "published_at": "2027-01-01T05:00:00Z",
-      "publisher_url": "https://www.businessinsider.com/",
-      "source": "Business Insider",
-      "sources": [
-        "Business Insider"
-      ],
-      "title": "Want AI to recommend your business? An AEO expert shared 3 tips on how.",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVVJQanZzdjc1cHFMTWJXR1hWWHRhZ2oyaUlYdWJGc25udUlPSV91V3NscTZMUlVlTHhEcnRoNk5OTjlMUFJGM2UzbnJfcHMxa0otekpWSkxfVW5tZndtdTdpQ3hadV9CNDVoaEpLSXh0WDAzWm5mR1BITlU0dExsYlQ5YzNadHRRWmNUMHllOS0xLTk2REpQNWlFZGo"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "111d8d4aacb9e3ec6333",
-      "published_at": "2027-01-01T04:58:00Z",
-      "publisher_url": "https://www.kxly.com/",
-      "source": "kxly.com",
-      "sources": [
-        "kxly.com"
-      ],
-      "title": "AI could weaken internet encryption",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVTlEZHlRd2dsWk16TUZHUUxBdlpfc0xiTU5PS3p1OElJcm93eS1pZVFyMDJsdzJRcXpqWWx4X1ZwSXgwN18xaVItdy1KVFJZbUtROTFESWlWWFdmQTRMNkcyd1NSc2JtQ09seXVGRmRwOTA1aC1VRjVCNFFYbGF1MHFxaVdwaDRSV3FxTTc0QmlkdFRSeUtQTlFycU1VZ3JqbTFRcTN3Q3FBZzNQSUhr"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "c5d0653406199c7ee716",
-      "published_at": "2027-01-01T04:30:04Z",
-      "publisher_url": "https://www.axios.com/",
-      "source": "Axios",
-      "sources": [
-        "Axios"
-      ],
-      "title": "Andrew Garfield compares AI's cancer cure pitch to Elizabeth Holmes",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVUxzc3B5WllLV0tzcVBCVUFqVmQxTFNHRjQ1VDlnTEFWT25USGNGbENibjVobTYySXhtNktfMDZIZ3VTRlM2dUhBQWVNYlJLdDVDTlVXN096RmhxUTJQdUt5dDVDS3J5Z0tjVm5WVjlFZkhybXJtQXlnMkxaU1dBS2hjTkxpLVU"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "987fc6a65d08c9b0378d",
-      "published_at": "2027-01-01T04:22:00Z",
-      "publisher_url": "https://www.investing.com/",
-      "source": "investing.com",
-      "sources": [
-        "investing.com"
-      ],
-      "title": "Anthropic says Claude ‘unintentionally’ sent user data to third party",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOEhKdURQSVQwYzdqSVVtLWFuakp0UmVqRkR1cG0tNkZ3M0R6ejJKaExvbUVsZUE2dWlHS1lkOWU0dkxDMzdKTW1qeUhCQVlNZTVjUTIxVkRPOURQLThQRVFXWjlPdEVKaVExbjBxeWlWOTFZUW9UczJjeDVUaS1SeVhqOWNLY19pNGlnQnJnTkhsemFrV2NWQlZSekVzX0llODVFYkUtcHdCSHpYY3pWdjRSdnlPX1ljSGRnaG1vVHFQUQ"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "The Bravo mainstay had the journalist laughing again on CNN's holiday special, 'New Year’s Eve Live.'",
-      "id": "58da2cea7e2c3ed90c02",
-      "published_at": "2027-01-01T04:06:09Z",
-      "publisher_url": "https://www.hollywoodreporter.com/",
-      "source": "hollywoodreporter.com",
-      "sources": [
-        "hollywoodreporter.com"
-      ],
-      "title": "Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend”",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV0s4Q2Y3dkNyb0dSTjJBTVdlYWc4bTA5cEctNmprT0xIa1Y0T2dEVEdPQVJfa3dod09lR0Vpa1kyWDBZOUJuNE9jcXFVZ21rNmFyeDJmaFdQQTF0MW9ROXgwQkhyQ0xZQ1E4eDB5UW5LRkhkYTVCNHZmRy1zZUhxTnh2R29MM3lZZU1PYTItUTctRE5IZ3AxZ3NkOWxNZzI3U0szMzd6ZDlkbTJmQVJKNVVqZWtwUQ"
-    },
-    {
-      "category": "Technology & Industry",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "a2c39a9d47784c369155",
-      "published_at": "2027-01-01T03:58:03Z",
-      "publisher_url": "https://app.dealroom.co/",
-      "source": "app.dealroom.co",
-      "sources": [
-        "app.dealroom.co"
-      ],
-      "title": "BrainCrew raises $1.88M Series A for enterprise AI agent platform",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTG9LOW90UDJpU1U1dXRieHNiazFtTUdTdUpZdG1mb2QwX3NHMVlVTEdsVVlrVDFDYVRwR0ZUQjZwdndfM3B3cXA0RFRqUEZKLXB4bVRKcmVsalhPbUxvd1g4bVlNS0ZUb1VQc3QtRDRnX3lNdTFmZzNObGpUbUFUcGtzZzB1MGJ5Tjl3TUlkamhfVDVqMEZ5SjJaMjg1cVE"
     }
   ],
   "preview_attempts": {
     "01c7299dbfc28e558c71": "2027-01-02T03:21:14Z",
     "034c16658c7c24586b59": "2027-01-01T20:44:54Z",
-    "044256816390b462f56e": "2027-01-02T01:45:00Z",
-    "04d88e213e602f802106": "2027-01-02T01:45:00Z",
+    "044256816390b462f56e": "2027-01-02T05:45:03Z",
+    "04d88e213e602f802106": "2027-01-02T05:45:03Z",
     "06712cbd3efab625de25": "2027-01-01T11:45:11Z",
     "06a5cef98722ce36f163": "2027-01-01T15:45:09Z",
-    "092fb5d3d88448fd2804": "2027-01-02T01:45:00Z",
+    "092fb5d3d88448fd2804": "2027-01-02T05:45:03Z",
     "09917cf8166696b34c71": "2027-01-01T13:45:06Z",
     "09ece3bdd662a167ba02": "2027-01-01T11:45:11Z",
     "0e37f83b7e377902f56e": "2027-01-01T02:13:59Z",
-    "111d8d4aacb9e3ec6333": "2027-01-01T07:45:10Z",
     "1190c5dfedcdca9d9f2a": "2027-01-01T11:45:11Z",
     "12f55493cc071db6617e": "2027-01-01T15:45:09Z",
     "13be4f96534a8b3e342f": "2027-01-02T03:21:14Z",
@@ -3004,8 +2863,7 @@
     "1e9baeb764b3314bc5be": "2027-01-02T03:21:14Z",
     "20c0c909c4152a8b52f2": "2027-01-01T11:45:11Z",
     "20ce95d9e4c8ad1658aa": "2027-01-01T17:40:46Z",
-    "20d0815d75c3666342d1": "2027-01-02T01:45:00Z",
-    "23c09ec16f0ef2330d24": "2027-01-01T23:50:54Z",
+    "23c09ec16f0ef2330d24": "2027-01-02T05:45:03Z",
     "25e856476974e8b6aa7d": "2027-01-01T13:45:06Z",
     "29816c9e02a6131e9cff": "2027-01-01T11:45:11Z",
     "2a0ce071a6238fa17836": "2027-01-01T13:45:06Z",
@@ -3018,60 +2876,57 @@
     "300bd1acb6ab71ad9b1e": "2027-01-02T03:21:14Z",
     "31f04edcfbddfa2e2c74": "2027-01-01T20:44:54Z",
     "36cf59c04a46589cfcf6": "2026-12-31T16:45:20Z",
-    "37050a4d480d4b0dac3f": "2027-01-02T01:45:00Z",
+    "37050a4d480d4b0dac3f": "2027-01-02T05:45:03Z",
     "3720136103554c9cf57f": "2027-01-01T13:45:06Z",
     "3722a405397ff6e31732": "2027-01-02T03:21:14Z",
+    "37e685f5ef768123aae2": "2027-01-02T05:45:03Z",
     "384962df17c24e6aa23e": "2027-01-02T03:21:14Z",
     "3a9040e18ae8038a76a1": "2027-01-01T09:54:33Z",
-    "3bc0bf9ebcbd759325a8": "2027-01-02T01:45:00Z",
     "3de57bf53e0866c913ce": "2027-01-02T03:21:14Z",
     "400219711fdc31e22638": "2027-01-01T09:54:33Z",
-    "4746f5e6f92648e7979a": "2027-01-02T01:45:00Z",
+    "4746f5e6f92648e7979a": "2027-01-02T05:45:03Z",
     "4872132d07cdcc272006": "2027-01-02T03:21:14Z",
     "4de75709a036a4cbec2c": "2027-01-01T20:44:54Z",
     "4e40312d142617360e60": "2027-01-01T08:52:50Z",
     "520d10cbffa747ba5c6b": "2027-01-01T16:36:57Z",
-    "55e25646784bb1f4c6e6": "2027-01-02T01:45:00Z",
-    "55f682f2cbbff9582d9e": "2027-01-02T01:45:00Z",
+    "55e25646784bb1f4c6e6": "2027-01-02T05:45:03Z",
+    "55f682f2cbbff9582d9e": "2027-01-02T05:45:03Z",
     "5aebded6f0c030dc6adc": "2027-01-01T20:44:54Z",
-    "5c4632834b806d131be2": "2027-01-01T09:54:33Z",
     "5dd26b72384e1022c7be": "2027-01-01T20:44:54Z",
-    "5f2063cd8fc99fb18568": "2027-01-01T23:50:54Z",
+    "5f2063cd8fc99fb18568": "2027-01-02T05:45:03Z",
     "603d0bea3354e453e1b5": "2027-01-01T15:45:09Z",
     "629ba57d635706994bbe": "2027-01-01T07:45:10Z",
     "679d638d0604e119d767": "2027-01-01T15:45:09Z",
-    "67aefcdc72f0d4418fce": "2027-01-01T09:54:33Z",
     "6d448b60289749e6d7ed": "2027-01-01T11:45:11Z",
     "6e83ffc453042e836706": "2027-01-01T20:44:54Z",
     "6f4655d3ba96e558cfee": "2027-01-01T07:45:10Z",
     "6fd3b6cd8773fde41f09": "2027-01-02T03:21:14Z",
-    "705d89c9df4f50c94652": "2027-01-02T01:45:00Z",
+    "705d89c9df4f50c94652": "2027-01-02T05:45:03Z",
     "742bcbe6cb3e28812fd3": "2027-01-01T16:36:57Z",
     "76608cc982c9d70940ff": "2027-01-01T08:52:50Z",
     "7bfd5dc78131a64e6460": "2027-01-01T08:52:50Z",
-    "7da186de10ae9fe86480": "2027-01-02T01:45:00Z",
-    "7dbc5dafe4987a7d6a90": "2027-01-02T01:45:00Z",
+    "7da186de10ae9fe86480": "2027-01-02T05:45:03Z",
+    "7dbc5dafe4987a7d6a90": "2027-01-02T05:45:03Z",
     "80275b9a021e01e99aa5": "2027-01-01T09:54:33Z",
     "8182ec10b2ed94eede19": "2027-01-01T17:40:46Z",
-    "88cae1ad9ff35cfa208f": "2027-01-02T01:45:00Z",
-    "8d306bfeb3070bd4cad9": "2027-01-02T01:45:00Z",
+    "88cae1ad9ff35cfa208f": "2027-01-02T05:45:03Z",
+    "8d306bfeb3070bd4cad9": "2027-01-02T05:45:03Z",
     "8d46d2e88d61eb0f0666": "2027-01-01T11:45:11Z",
     "8e2a110b983b38ff3cf8": "2027-01-01T16:36:57Z",
     "901d623d25fa1257fc0c": "2027-01-02T03:21:14Z",
     "9807a5c9e4f025bf010f": "2027-01-01T11:45:11Z",
-    "987fc6a65d08c9b0378d": "2027-01-01T08:05:17Z",
-    "9b8f26916260574ad58c": "2027-01-02T01:45:00Z",
-    "9cbb8973bde8ff3bdf0c": "2027-01-02T01:45:00Z",
+    "986cf3f88a226692bf01": "2027-01-02T05:45:03Z",
+    "9b8f26916260574ad58c": "2027-01-02T05:45:03Z",
+    "9cbb8973bde8ff3bdf0c": "2027-01-02T05:45:03Z",
     "9d0e1fd246597ef50586": "2027-01-01T09:54:33Z",
     "9dd371cdbbb1496951f4": "2027-01-02T03:21:14Z",
-    "9fd3702ae085edbf0452": "2027-01-02T01:45:00Z",
+    "9fd3702ae085edbf0452": "2027-01-02T05:45:03Z",
     "a1fad3d56c8a24d125c3": "2027-01-02T03:21:14Z",
-    "a2c39a9d47784c369155": "2027-01-02T01:45:00Z",
+    "a235a1982c7713126688": "2027-01-02T05:45:03Z",
     "a2f14e3473ae9ccb2df5": "2027-01-02T03:44:58Z",
     "a30a673ad911670c68dd": "2027-01-02T03:21:14Z",
     "a3cd2836f030485f25a8": "2027-01-01T20:44:54Z",
     "a546e0973d74d0ab6ab9": "2027-01-01T22:40:36Z",
-    "ab6b481ea2a6a490805b": "2027-01-01T07:45:10Z",
     "af67515fdf12acfe4715": "2027-01-01T11:45:11Z",
     "b0b1e2a9629d27a86552": "2027-01-02T03:21:14Z",
     "b4af76c755826d2f4b58": "2027-01-01T11:45:11Z",
@@ -3080,19 +2935,19 @@
     "baea191e57efc91ec9c1": "2027-01-01T13:45:06Z",
     "bd762b929b934535e797": "2027-01-01T20:44:54Z",
     "beaa8911d7a59c65e281": "2027-01-01T11:45:11Z",
-    "bf7d42976e7ab30d9150": "2027-01-02T01:45:00Z",
+    "bf7d42976e7ab30d9150": "2027-01-02T05:45:03Z",
     "c0432eb1b5302ffc5695": "2027-01-01T11:45:11Z",
     "c106614433516983028f": "2027-01-01T13:45:06Z",
     "c30053a4be6068983c4a": "2027-01-01T11:45:11Z",
     "c7cdbedf0a783311a372": "2027-01-01T13:45:06Z",
-    "c9444a14b6a9d8b17bfa": "2027-01-02T01:45:00Z",
+    "c9444a14b6a9d8b17bfa": "2027-01-02T05:45:03Z",
     "cdf538cac0ee7a8f9af8": "2027-01-02T01:45:00Z",
     "d512e665878d0aa138d9": "2027-01-01T13:45:06Z",
     "d64ec712262e2ca6ba0f": "2027-01-02T03:44:58Z",
     "d6f2c23223b86427c077": "2027-01-01T11:45:11Z",
-    "db8c502b4cee2fd5ab6b": "2027-01-02T01:45:00Z",
-    "e29c42fa4e75ebcc304d": "2027-01-02T01:45:00Z",
-    "e2e77bae59b12f715d88": "2027-01-02T01:45:00Z",
+    "db8c502b4cee2fd5ab6b": "2027-01-02T05:45:03Z",
+    "e29c42fa4e75ebcc304d": "2027-01-02T05:45:03Z",
+    "e2e77bae59b12f715d88": "2027-01-02T05:45:03Z",
     "e59e7c54249692a2d2f6": "2027-01-01T13:45:06Z",
     "e69c3efc1f76d5c68313": "2027-01-01T20:44:54Z",
     "e7fc9974f26ef45be8f9": "2027-01-01T11:45:11Z",
@@ -3101,14 +2956,13 @@
     "ef02e1f75d9dea7c699f": "2027-01-01T13:45:06Z",
     "f24e6eb5602077d20926": "2027-01-01T11:45:11Z",
     "f30d2b2ff6c7d3028905": "2027-01-02T03:21:14Z",
-    "f385ab10d828b8073312": "2027-01-02T01:45:00Z",
+    "f385ab10d828b8073312": "2027-01-02T05:45:03Z",
     "f3f073f5ff4f4bd87219": "2027-01-02T03:21:14Z",
-    "f44671dbc0e09e2bf6b4": "2027-01-02T01:45:00Z",
+    "f44671dbc0e09e2bf6b4": "2027-01-02T05:45:03Z",
     "f672de9d6d0f81657748": "2027-01-01T22:40:36Z",
     "f83170a0276408a086d3": "2027-01-01T11:45:11Z",
     "f9913dc40303ad6fa3d8": "2027-01-02T03:21:14Z",
     "f9b858a41497d9bae535": "2027-01-02T03:21:14Z",
-    "f9dc38daf0b49ffab5d9": "2027-01-02T03:21:14Z",
     "fb1412b27749bca50676": "2027-01-02T03:21:14Z"
   }
 }
