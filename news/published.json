@@ -18,6 +18,20 @@
     {
       "category": "AI & Research",
       "enterprise_adoption": false,
+      "excerpt": "TIM is expanding corporate digital services beyond its core mobile business, with B2B revenue up 19.3% over the last 12 months.",
+      "id": "d6fff824d4275461480c",
+      "published_at": "2027-01-02T02:04:00Z",
+      "publisher_url": "https://www.fool.com/",
+      "source": "fool.com",
+      "sources": [
+        "fool.com"
+      ],
+      "title": "TIM's Billing AI Cuts Call Handling Time by 86%",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWkJVUEJvUWxSRUtHZE5ad3F0eS1rTVl3ZXA0ZkRGeUJiMjR0UUVnN3lfT2Q5X1ZSZjNCYUVIcjFNcG4tS2FqTENyM2JuWmdHVnRPSkNTaE4zbHV6blZhdGVjdDQ0SEYzeDJiZnBhX3JHby1RTGptOXFDbXhTeEMzS0FjLVJDOEQ1Wlk4ZW50VXdIcWh6NFA1YlpoUQ"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
       "excerpt": "Five Democratic governors are calling for stronger guardrails on AI, arguing states must step up if Washington doesn’t. Govs. Mikie Sherrill (N.J.),…",
       "id": "6e5a4963228296fc564b",
       "published_at": "2027-01-01T23:28:00Z",
@@ -548,20 +562,6 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPallOX3I5VU8xRWlPTmlhSEdqWHZTcmw5VGN6RmtfS3MzajdEQVZSUTg3bGZ3Y3NWcUpqQlJvd3ZrUXJkQTZXdHN0dl8xNk1lNDFOSVpSdmU2bFJxMHU3SHRyQ3pSREVtcHZnT19aejVPYWhveFhRSE0xaFhNQXpYTjlLZ3pGd3hxNUFUbEt0UFplclFCeU13dHJ4YmdPcUFuU3h0U1l1dm52UG1IQmhzdg"
     },
     {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "f30d2b2ff6c7d3028905",
-      "published_at": "2027-01-01T17:38:20Z",
-      "publisher_url": "https://www.bloomberg.com/",
-      "source": "Bloomberg",
-      "sources": [
-        "Bloomberg"
-      ],
-      "title": "Top Democrat Jeffries Calls for AI Development Pause, Report Says",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWnpEbUdkXzdFTFhuYUN6TER6Y3BZaDhLN3NQWkZGRXVPeUVsWE1IQXdWZS1Hcmg2VV9QVmpTV2tDWHhCNnVYOWpmZTJPZWJneGprSnF0bHdyTmkxcFFMcnRKQVZhZ2FlRGpfNGtRSjlmYzEyTG5BWjM1V2I2YmhzaEY2QmhSOE9NZGZLZXJnQmZDWlRBSDA0aEVwTDg4NGI1YzdzaldoT0FVeEdFMVFOcg"
-    },
-    {
       "category": "Security & Policy",
       "enterprise_adoption": false,
       "excerpt": "California Gov.-elect Xavier Becerra is preparing to take office next week, with voters and state lawmakers waiting to hear more about his…",
@@ -574,6 +574,34 @@
       ],
       "title": "Gov.-elect Becerra faces pressure to prioritize AI safety as he prepares to take office",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS2wxV0ZWRjRYZU1KS0s3ZWxZeGJSQTBCR3lzbzBTRzA2LTNVd2ktMG9EZ29rQlh6R3liT3BMck41cEg1TW5zUVBwN1hyMWp3bkVNdDFBcmZQTlM3T1NIcDl5MF9sdDN4U0hjdmxnQVV2dTBQczNoQmNqeU5DcDhSeHc4UQ"
+    },
+    {
+      "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "d64ec712262e2ca6ba0f",
+      "published_at": "2027-01-02T03:24:25Z",
+      "publisher_url": "https://www.latintimes.com/",
+      "source": "latintimes.com",
+      "sources": [
+        "latintimes.com"
+      ],
+      "title": "New York's new AI safety law is now in force, with fines of up to $3 million for repeat violations",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GbGpJZ29YbW1DTUxCY2FYanN5Y19zamUtUHdWU1B5X1BhRHl6SFRHSjM1STBMcHBYSnBFR18zbXpOaXZqamJDSHp6eTJVUGkzS1pKUVFzdmM4THdNNnZ6d1dZTlVld1lYQ0ZndFB3eE56b3N4YTM4SmRlaVNWNnM"
+    },
+    {
+      "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "a2f14e3473ae9ccb2df5",
+      "published_at": "2027-01-02T02:39:00Z",
+      "publisher_url": "https://www.cbsnews.com/",
+      "source": "cbsnews.com",
+      "sources": [
+        "cbsnews.com"
+      ],
+      "title": "What to expect with AI policy in the Becerra era",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd2d0VWR0bTNqaFo2U215dnZ6U3FCbkp4dDJFQUFiZGRZWUFqRmpnQ2p5MzM4M1hJdElCd3MzOWNxR21sekZkRXVtZHNBUFFuaEJHUEI5MWt2SVZEcTZXdVhDdVFvQl9raExreDVVeTBLYnpmUXd4SnZUUjdmbm9RNzVOUDhBS1dKRUNYOWY2cE0zTHo3"
     },
     {
       "category": "Security & Policy",
@@ -602,6 +630,20 @@
       ],
       "title": "Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdXZ0Q2hRanAwOEVUY0ZPTFVMUUNDbUZtVTlYcXMxVUpjTVhxT2hxM21WSmdWbkR5SUxHVTB2RmV2aTQtV2g1cW8zM2FHY0NFVmlOUTlIVHlGUXRXc2Yxb0k2YnZnVS1ua3YzTGFBdnA1MTFjY3hhd29PVUtMTGdLVFhQTG1XamNrR1VycG90SGdCaGNicG9tWmJGUkhVRGpQeXk1U1RjMUlmOTNHOEE"
+    },
+    {
+      "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "171abd460038ab008719",
+      "published_at": "2027-01-02T00:30:00Z",
+      "publisher_url": "https://www.yahoo.com/",
+      "source": "yahoo.com",
+      "sources": [
+        "yahoo.com"
+      ],
+      "title": "Uber Co-Founder Travis Kalanick Takes Aim at Anthropic, Warns AI Safety Rules Could Create ‘AI Overlord Class’",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeVduSlBDSksyRW4wZGJlaGtVVDNiMV9OeU4wWWxnWUxJdW1DODFyakZsUi1KU0kwV005SjN2TmFzYTd0dzhpYmc3ell3djRPeTV3RXhPYnhYWl9Nem1GeFV2NjVQclJsTkZ1ZU5FYUphaU55bXUtTmUwUGd0QjlUTlZwbzhHTm1WMXB6R1FqazYzaThiMFE"
     },
     {
       "category": "Security & Policy",
@@ -1058,20 +1100,6 @@
       ],
       "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "Anthropic is auditing all of its vendor relationships and its own data collection after two Claude privacy incidents, with Chief Technology Officer…",
-      "id": "1f7ec59df29ebe3d648f",
-      "published_at": "2027-01-01T03:39:07Z",
-      "publisher_url": "https://www.unite.ai/",
-      "source": "unite.ai",
-      "sources": [
-        "unite.ai"
-      ],
-      "title": "Anthropic CTO Apologizes for Claude Privacy Lapses and Launches Audits",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZEFqbmZlUHZXUG9pdTJoREJqWGY0WDJEdTgzRWMtQkZBWmE1bG9KNWV5VzBVWVQ1cnc0N1EySm5xdXZya19LZTV3SlRrWWQ5bEY0TUhReVhSTmJCZTROWFlpU1ZuVWgyT1FNUVBlaHZMdGU0Z29qVGVaRHVCR3FyQThPd0I1NDZGdW5BZkJUM2d0RUJtSWVB"
     },
     {
       "category": "Security & Policy",
