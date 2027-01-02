@@ -3,6 +3,76 @@
     {
       "category": "AI & Research",
       "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "f44671dbc0e09e2bf6b4",
+      "published_at": "2027-01-02T01:28:55Z",
+      "publisher_url": "https://finance.yahoo.com/",
+      "source": "finance.yahoo.com",
+      "sources": [
+        "finance.yahoo.com"
+      ],
+      "title": "Will AI Server Demand Change Dell Stock Narrative",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbzJwa3JXSE1wNXdCbTBKNXZKby1JdUF5WWpEcWNfWVhHNGE2R1YzVEFFTVRxYmQ0S3hYYWlwcTJpY0JldVk3NDd5UXp3cjdJTmpKRVRKdDJLLXJOV1l1RDVTS19ZTFRrN0I5XzdiLUxtN2o1NUVnWkdJem5qTnowR2txU0t3dmVINjQ1MTRFMHlhLUR6SVdr"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "f385ab10d828b8073312",
+      "published_at": "2027-01-02T01:19:16Z",
+      "publisher_url": "https://www.nytimes.com/",
+      "source": "The New York Times",
+      "sources": [
+        "The New York Times"
+      ],
+      "title": "Roxane Gay’s Literary Magazine Removed Works Flagged as Using A.I., Critics Say",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMjRBak1DWEc0UVVKdkFzSXVNdlZpM3VTSWdEZHF3ZFN3TWxOdWhYZjVpeEVZaFdUbHA4V0xsd3hSMDdRUXV1Yld1NlV4dEt0Rno4Q2pLcndyODUxb1NOaEpiV3ZKQm1HaTZ1LWFBdzVVRU14MXlNRXhTZVZ3MHREOWY2MHV0Tzl4bmc"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "4746f5e6f92648e7979a",
+      "published_at": "2027-01-02T00:10:32Z",
+      "publisher_url": "https://cepr.org/",
+      "source": "cepr.org",
+      "sources": [
+        "cepr.org"
+      ],
+      "title": "AI at work: Perceived productivity gains and expectations in the euro area",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQakdQRi1jMVhjMk1zTFNUWGdIck93bzk1LWkzcUdfeERTVkJ5cEVzc05rdEdjUGYyY0FYVTZ0Y2pqRWF3M1d4TUwweGxfRGJSY3RkcFBVcGtlY09wZTBybVVUQzF2RjJaUnVOQndNbEUwOEpueEJoNFFaNVdsOXY1emFYUW9ESmN2THM1YVRuNzdSaHZjaUhEdjd3"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "Viant's headless AI integration lets advertisers run campaigns through ChatGPT or Claude prompts, a shift that could loosen incumbents' grip on the…",
+      "id": "781c2164e68632bfbc79",
+      "published_at": "2027-01-01T23:41:34Z",
+      "publisher_url": "https://www.fool.com/",
+      "source": "fool.com",
+      "sources": [
+        "fool.com"
+      ],
+      "title": "Viant Links Its Ad Platform to ChatGPT and Claude",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRjFBR1BBN0Q0dkplN3JLZzdNeDBxeDF1R0VoOXZkczc4WmhVYkthdkVsbkpoOHo2dVdhM3VrTC1QMkM3NXY3RndZaGtERlIyeFBMSE40ZmlUeXJpQzV5Y3VqTHJFa3c4LTZseWFybnN2V2NoY1RGNlk1eXQzUkRwXzVXdkU2X2NDZGppZVNSQjVPNWVjLWNJdFpTbDlRZw"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "e29c42fa4e75ebcc304d",
+      "published_at": "2027-01-01T23:30:42Z",
+      "publisher_url": "https://tech.yahoo.com/",
+      "source": "tech.yahoo.com",
+      "sources": [
+        "tech.yahoo.com"
+      ],
+      "title": "Anthropic Hides Device Scanner In Claude Desktop",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcnNZUktjX2ZzazNQMF8tUnZ2R2dNZ2lTN1pja3pScS1FODBsVllVcHRwMEVxQmRKc1dVei0wRTJCeWNpVkVkYXVjcDhZeVE0VmdkVHAyYkg1MDNQdEhyYlpCaDlLemhDYlZFbGZKcV94aHdMaEhGMzAtWHhXSUtIRExmNjZYSEFmdHhHelFOcTVqT09ZMDEyekV3"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
       "excerpt": "Five Democratic governors are calling for stronger guardrails on AI, arguing states must step up if Washington doesn’t. Govs. Mikie Sherrill (N.J.),…",
       "id": "6e5a4963228296fc564b",
       "published_at": "2027-01-01T23:28:00Z",
@@ -27,6 +97,34 @@
       ],
       "title": "TTEC Uses AI to Support Agents, Not Replace Them",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHhlZnJNWEpkemU3bFBfZ3d1M3oteGtUc1AwamVEQmM2Q2h4emtMVEo5aDBxRmdKZ1hXNDU5YkFuOVZXdGgzek9EUlZUOXJ0Rk9PZE53b05KLXk4ZjQzRTA0UUxwQzJvbmlsYjhibjUwWDNpOXFDelVLYUFEdFJyZTUteGl2WkV1bEVoUVpaWm9kQUpuQ3ZyNmxyaFhUMlZuWDBIYWplR0k"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "092fb5d3d88448fd2804",
+      "published_at": "2027-01-01T23:15:00Z",
+      "publisher_url": "https://www.forbes.com/",
+      "source": "forbes.com",
+      "sources": [
+        "forbes.com"
+      ],
+      "title": "Android Circuit: Galaxy S27 Ultra Leaks, Firefox Browser’s Success, Google Removes Gemini AI Features",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON09Dai1NTFhwLXpCX0FDVTAtMm9lRVhlSF9jSEY5TkxDNzExSGhtMzhVU3licnpwSE1BQnQ1U0oxZzd2SFhqX2VYcDQ4YjVpX0NXc3hpZjdOc0JHY2w4TWM2SEgwWTFWVDY0NzNBU09UZ0tHT1g3b1k2Y1RxYmFsZW0xYVI0bVVQeU5zaC1ZUXJESEFGOE1oTkJWYnp4SU9yY1NGd2ZJYjRQU3BCNVlEYVR0ZWZxaV9waTZRaklHZVVaa1VxbUhNYlg0VU85VnVQcEZRZGV6ODJRQQ"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "Following the previous one on Christmas Eve, Google Antigravity is rolling out another Gemini quota reset to celebrate 2027. more…",
+      "id": "93805f493ac281716210",
+      "published_at": "2027-01-01T23:13:00Z",
+      "publisher_url": "https://9to5google.com/",
+      "source": "9to5google.com",
+      "sources": [
+        "9to5google.com"
+      ],
+      "title": "Google Antigravity kicks off 2027 with Gemini quota reset",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zN1c2V3p6LUMtWmRLZ21zekc4NGlqRFhsMlVLQXYwcFNqOGpnR0lYbXZpSGJ1TGVhZlk4amt6Sk1leWREVE9ucFc4LVN1b0Q0bmR2NURoU2pDeU5UZS1XWGxhbno5cWE1Z2x4Yl9Xd2ViX1hyMjlYYi13"
     },
     {
       "category": "Security & Policy",
@@ -57,6 +155,20 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CTXdfOUgyMEQ4Z20xRGJmNVFtYWtmRWVfUWFfS1V0TUI3V2YxREtRckZlS1FycTBHZUN5WjUxR0tZU3NvdElXdlFyOGJaY3NNczcwV0k5ZEx0ckwxc0Q3Vmp5bDJyQmQwSWxLVg"
     },
     {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "7da186de10ae9fe86480",
+      "published_at": "2027-01-01T22:41:25Z",
+      "publisher_url": "https://www.yahoo.com/",
+      "source": "yahoo.com",
+      "sources": [
+        "yahoo.com"
+      ],
+      "title": "DDg Says ChatGPT Can Replace Lawyers, Says College Will Be ‘Irrelevant’",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeXZfRmRTU0tsLU5aUnROR0dkaDBKUVk4WUwtOXNJOTBaNGdueWFxMnZ0V3lDRUZpRkM3Vm5KbG1SUWNLNzRMbGNKUGt2cElnamNIN1ZtaEdkNjUtb1kwbHRrQUlDQWhHN0treG9rcU9LZDVrck5KY2lLTTdvRDlZVHk0bDJEekoteW51ZmM4RXRMYURTbTlVMkg2ZzRqWGVKTndPUw"
+    },
+    {
       "category": "Security & Policy",
       "enterprise_adoption": false,
       "excerpt": "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX are on New York’s new AI registry. Their individual incident reports won’t be made public.",
@@ -69,6 +181,34 @@
       ],
       "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONnpTZXl0cjdEUEhBajlLSXJ5SWxSS1NCQ0FmWEZzQU0yZUpabld1QjFsckdMM2hzWkFIS0p0cjFMUmJzNXlDMm9yRlNtMTU4WEF0aUxNWUdCbzRnRU9xYkNhdHI4N3ozSElxekJSc19KZV9RN0lLTWdVQ2t3MzJSVWx0Ui1tSExQZUpJZ1Rn"
+    },
+    {
+      "category": "Security & Policy",
+      "enterprise_adoption": false,
+      "excerpt": "Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps.",
+      "id": "1a4c26061690a499da92",
+      "published_at": "2027-01-01T22:36:00Z",
+      "publisher_url": "https://www.engadget.com/",
+      "source": "engadget.com",
+      "sources": [
+        "engadget.com"
+      ],
+      "title": "Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdXZ0Q2hRanAwOEVUY0ZPTFVMUUNDbUZtVTlYcXMxVUpjTVhxT2hxM21WSmdWbkR5SUxHVTB2RmV2aTQtV2g1cW8zM2FHY0NFVmlOUTlIVHlGUXRXc2Yxb0k2YnZnVS1ua3YzTGFBdnA1MTFjY3hhd29PVUtMTGdLVFhQTG1XamNrR1VycG90SGdCaGNicG9tWmJGUkhVRGpQeXk1U1RjMUlmOTNHOEE"
+    },
+    {
+      "category": "Technology & Industry",
+      "enterprise_adoption": false,
+      "excerpt": "Almost everything we do online lives or gets processed in a data center. Webpages, emails, videos, and even the Zoom webinar where…",
+      "id": "ca7e45b9be030d09a442",
+      "published_at": "2027-01-01T21:55:29Z",
+      "publisher_url": "https://newpol.org/",
+      "source": "newpol.org",
+      "sources": [
+        "newpol.org"
+      ],
+      "title": "AI Data Centers & the Environment",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OWGxDS3RwWkhINDFoRGdsQUpyNnhSRWlkMVJYY3FFS09mWFdDMWQtOG16anJpSnJXY1Jta2xJZ292LXdUZS1NUGNoWDZTMlk3aTlEaFVGOWp2SjE0Zm54Zg"
     },
     {
       "category": "Security & Policy",
@@ -181,6 +321,20 @@
       ],
       "title": "Crypto Hacks Hit $9 Billion As AI Makes Small Projects Prey",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYU12VU9abEo4RDJiY0FVRi1taXAzU0xUQU9DakY3WHNWNFVsb21JTlhPYVg0YXVXS2lkSWwxNnpFQTFEMzBlcnVydG0tRTJUaDVzTUtlWnNSMm5xU1pMdF8tX0hUVG5iMWgyeThYbS12V05kTVZ0ZTVnVnpmeE1WYUw0b2NxYklRcXJtOTBLSGlTdnNGc3U3emhlUFZtWlUtQXpmbDR3STJwbmtpMnp0b3R5SkU2cEk"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "As demand for artificial intelligence drives unprecedented growth in the semiconductor industry, new research suggests Apple could become the world's first $6…",
+      "id": "f7ebce7d5f32b60878ae",
+      "published_at": "2027-01-01T20:48:33Z",
+      "publisher_url": "https://www.digitaljournal.com/",
+      "source": "digitaljournal.com",
+      "sources": [
+        "digitaljournal.com"
+      ],
+      "title": "The $6 trillion race: How artificial intelligence is reshaping the world's most valuable companies",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbGpPNVZRWEFMcENnXzlOYkRlU21KendtWUtxUU56QTJ4OVZ0SnFrUDkyNHVEVUZPTFhOb2ltSVFYemtkS0lLaEgtTmdqQlNzd2ZZLXBUdTZqOE1vQjc1XzNYQkxoenlmUEpOaFJrTTJLOHFzNzZpb2NPMFUtREdtMm9mWVNUSUR1T3I4cnlBMGt4R3VQeGhGa3VhNFZLSm1uTTBsVlZlSFJOWm1penNNTG9faGpzN1lGdHN0YlJ0YVI0eHdwRl9tWk5VSjBPVWZk"
     },
     {
       "category": "AI & Research",
@@ -906,6 +1060,20 @@
       "category": "AI & Research",
       "enterprise_adoption": false,
       "excerpt": "",
+      "id": "0e37f83b7e377902f56e",
+      "published_at": "2027-01-01T15:16:00Z",
+      "publisher_url": "https://www.nytimes.com/",
+      "source": "The New York Times",
+      "sources": [
+        "The New York Times"
+      ],
+      "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kVklUZ212UmpWMDBONjdjTXRtb2FVdlZhS0FqRkhtQVo2MXl5TUtOVFItbWxZbFpkZUJHRVVFSDRQaHljekczc29Ia0t1ZzlaZE5EMU5BelgwRGlHUTFzNk5GV0tEY2l3dVkwM2VDaVhXNnlmU2lLUGJCM08"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
       "id": "31f04edcfbddfa2e2c74",
       "published_at": "2027-01-01T15:13:03Z",
       "publisher_url": "https://www.inc.com/",
@@ -1183,6 +1351,20 @@
       ],
       "title": "Could AI crack encryption that protects your money?",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5neDlhdWpTSDVCcmxZY3pFODJzQ18taXBnZjFkYXdGVDA0Vk93UHVFVDN4NFJ0SjdiakNHYUdLUGtmLWkxTXpxNmV2MHFBVXNlejBTMEMwN2dpVWFlMEMwMzNqNUZleXo2eFJKc2dRQUphd0F4NG42MGZvelh0Y2vSAYQBQVVfeXFMTy1HYXdobjFkWTgzZGpwTGh0eEhndElHVl9yeGFHZVJ3VDB0eW4wSTYzLURDUW01ZHhQMENGWDRYaWV1dElXd3ZDQ0VkQ0Rkdmt1V0ltaHVaUENpYmtKaEREQ251eE5hdktiY1cyXzJpN2l0aWloR2dOZzRJQmFnZ3E1b0lz"
+    },
+    {
+      "category": "AI & Research",
+      "enterprise_adoption": false,
+      "excerpt": "",
+      "id": "2123aabb2b2b00f5ae15",
+      "published_at": "2027-01-01T13:36:00Z",
+      "publisher_url": "https://spectrumlocalnews.com/",
+      "source": "spectrumlocalnews.com",
+      "sources": [
+        "spectrumlocalnews.com"
+      ],
+      "title": "New year brings higher minimum wages, AI and social media rules in states across the U.S.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa2ZndnNWbExyM21qV3ZxQmZOX1pFSXgyVmNONTFDTERWX19fT1FXa0hUM0ZzYmkzQzZ5TElNcGFHaXRlbGpQQ2dOeDk1bkFWU0hBX0Z2T056bW9OX0hTc2dTZklBeV9renBMc084aTgzcEpiMXFSaDZYMHZZZlB4VFpCRkxqWjJZSXRpTTQydTNvWXVKRjJfY2pJQ1NINGNfTkIyaEVaYmszR2dQ"
     },
     {
       "category": "AI & Research",
@@ -2784,215 +2966,18 @@
       ],
       "title": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbUotUlBod3FWSFhteF9uZjFsVXZlN3d4LWdfUWNCU0V2Wl9ucndDcUNWYjg2NnlTM3lXd0dfUG05c3VHMVdheHNfTEhibExHM2t2QThCSUltTXJQVWtWVjV1MDI4ZkhsMWhreFoxYk5DRFFlbDItSlRCVHptdFM3b3NmZE50WWxFdHJXc3lONUNxZk9w"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "47a20aa2ea113f0e7d8e",
-      "published_at": "2027-01-01T01:33:18Z",
-      "publisher_url": "https://www.gpsworld.com/",
-      "source": "gpsworld.com",
-      "sources": [
-        "gpsworld.com"
-      ],
-      "title": "Esri Brings Location Intelligence to AI Agents",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LWVRvcGxjQTB3YTNPeEtKdUhzMFVPUkwwdWtabWpjcUhBRUZnMTc3bXFrSi1PbGJhZ1l6azRONzRXZzM1MmNRNFZZZEJHWG0ySWNsRlExbkd4TkxZV3JwOEo4cWxZUnBYb3A5aEtjSS16LXBDbDdXY0JNQ28"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "Imagine serving a table of customers, only to realize they've left without paying.",
-      "id": "6b73323c55724d3c7735",
-      "published_at": "2027-01-01T01:31:10Z",
-      "publisher_url": "https://www.cbsnews.com/",
-      "source": "cbsnews.com",
-      "sources": [
-        "cbsnews.com"
-      ],
-      "title": "Denver restaurant owner says AI images suspected in dine-and-dash",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaUhMY0NWNUVhdmlkM21udmQwVFFpOFdfcnM0aHJod3dXWEJDQ0JOSTdudFVJNTB4U19KcnBBd1pLSXpBMVlUbC01MlFBc1RlVzllMTFvWk5rRm01dFRPRV8tbE9XMmxrU2luUkZPeTN6UWl5cFlJVXRmZzhacDZndkhB"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "0e37f83b7e377902f56e",
-      "published_at": "2027-01-01T01:24:16Z",
-      "publisher_url": "https://www.nytimes.com/",
-      "source": "The New York Times",
-      "sources": [
-        "The New York Times"
-      ],
-      "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kVklUZ212UmpWMDBONjdjTXRtb2FVdlZhS0FqRkhtQVo2MXl5TUtOVFItbWxZbFpkZUJHRVVFSDRQaHljekczc29Ia0t1ZzlaZE5EMU5BelgwRGlHUTFzNk5GV0tEY2l3dVkwM2VDaVhXNnlmU2lLUGJCM08"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "27b51edb77b3b6b0732f",
-      "published_at": "2027-01-01T01:15:21Z",
-      "publisher_url": "https://www.forbes.com/",
-      "source": "forbes.com",
-      "sources": [
-        "forbes.com"
-      ],
-      "title": "Will Hollywood Finally Surrender, More Widely Adopt AI Tools in 2027?",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNejFna05EWDBZLVBzLXltaEtVM20tak1NOFFDZzJMeEQzOTBCYksxdERlUmdZY2htRkdTY0NJXzE0eDNYM3VpN1FYdFdxdXAwcm9SOHlEYzZTWnFhdnlqVzBvQ0gtdmp6Zm9MX2lsWFNwZDU3ZkFLRVQ1dnVMYmxQdGE4eGtfVXZjclpfVTVoMTF3NjhaR25oY3JxTzBwUzlDcUhyQ2R3YndLQTlnX0JOOHRwdUVqQQ"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "6d0f9fefdadba751469f",
-      "published_at": "2027-01-01T01:15:00Z",
-      "publisher_url": "https://www.13abc.com/",
-      "source": "13abc.com",
-      "sources": [
-        "13abc.com"
-      ],
-      "title": "Sashem Brey: Watching Your Wallet - Using AI to help with finances",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYUtLeG5TekJNLWJOcnVJWkYtUGRBTHpZSk1QT1h4SDVaM2RXOWlsODh6UXZyc0JhTXRIYnhiNGZwQW1OQXRVYlBpVTlibXR0cEpiZHFJYS02bFJvb0pYSHYxbzdCWVh3OVh5ZUQ3M0FKR2lMaG1jbkt5VU1wUHNRV09nWmNNOFZ3VWZCdjMxaHhIQ1NObWlDZWFpZlgyZktDbkE"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "f4a95c46e0b9598ff196",
-      "published_at": "2027-01-01T01:04:29Z",
-      "publisher_url": "https://www.ft.com/",
-      "source": "Financial Times",
-      "sources": [
-        "Financial Times"
-      ],
-      "title": "Why China is worried about AI’s encryption threat",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcU5QRHJoUnZ2N3RZeGxTSHlTcTZHZnFDZjYyVDJndU9fR2FObk04NDJGN1R4cm11R0RrTENIODVIMjY4RWpWZExZcjJJVldPZXlTZE5tWjFUVFZfWkxLTHpFUl8tZlAtbHlHOXdUQUFoVGJvUHdueUVqWFZhZTZ2ZnlqSnA"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "a12ba8846cfbe2852565",
-      "published_at": "2027-01-01T00:42:07Z",
-      "publisher_url": "https://www.washingtonpost.com/",
-      "source": "washingtonpost.com",
-      "sources": [
-        "washingtonpost.com"
-      ],
-      "title": "‘Oh well — back to watching AI work’",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWtoMXlrZjd4RHQ5cWVzeHR3VzVGQ2VCT2pvQnNPZ1FSQUd3dWQzWEpKLV81S3A3ekVsWnFoa3JIWExVNVpiWVRNdVVRaFZUM1RDVWNUMjdHbWhUM2hQQ2p4eXBIWXVWSExEZDhZMktkVVRrallwR1BFamhnNFFFN2xuX3p4bm5zVlF0cTB1cEtrd1Q0RC1kUTV3ZFM"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "SpaceX engineers spent more than a year finding workarounds to use Anthropic’s AI to train Grok’s chatbot, despite terms of service prohibiting…",
-      "id": "42987cc5024c2b86580a",
-      "published_at": "2027-01-01T00:38:25Z",
-      "publisher_url": "https://sfist.com/",
-      "source": "sfist.com",
-      "sources": [
-        "sfist.com"
-      ],
-      "title": "Anthropic Cuts Off SpaceX After Engineers Caught Using Its AI to Train Grok",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaG9qSldnVTZhejFFcmh3V3B0dGpZbzRLdWdjOWRkM2NzbWdjUzVCTXY0THdjNl9GRlZlNkFlZi13eV9BRGdmWS1kYkRVblVnVVRvby05RzNpeEFYME0xaTdEd1pKYzYySWxPYm1aNjBodThIZlNydFhWdUVSdElqaUJsTDJ1a3NZYUFsVHFad1RVd0RDbDA5bmxKZ3MwaDRCOWNWbVltMXU"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "0c202fbdd545284468d7",
-      "published_at": "2027-01-01T00:25:00Z",
-      "publisher_url": "https://siliconangle.com/",
-      "source": "siliconangle.com",
-      "sources": [
-        "siliconangle.com"
-      ],
-      "title": "River AI releases cutting-edge River-1-Base model developed in 60 days",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT3ZLdHBISzRBNlBfcHlPZVREdmZkTnFwSW9rVEI0NzFWdS16UkY3Si1yNHpNSVZWeWlZVlhZaGQxWGJVTFU0MU1oclBkOV9QZ0x2RUp3VDY4b3ZwSWdYTDVsR1E0bnhiMlRCOEZhczVCTXVUQUlnbTdtN2RIVWpxYkp0akJ4VEJPMXdjajFTMDZQWVRFb2xKcXNVSFM5WUtXbXVXUWFzNVl2UTA"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "b584a141f3fc450f0a9c",
-      "published_at": "2027-01-01T00:24:46Z",
-      "publisher_url": "https://www.forbes.com/",
-      "source": "forbes.com",
-      "sources": [
-        "forbes.com"
-      ],
-      "title": "AI Labs Now Decide What Their Customers Are Allowed To Build",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSGNYbHdZQ3BXYmFuTmJCWk84dlUzdkFKblVHQmFlb2VXNGxmMEhGYVBiN2gwcmIxYXJldkZYbTBvdmlsaTV5M192WFNQVlZPLVM2N3hOOWtIYTdEWGNyc3hhVVVVbDFaWDIzVnd2TGtLamlsQW5pWVFUNWZYczFoZThZdGxVcFpoc1hRYjY2TTV1VURSbHBNMnF2ckc3Ykt5bW9HSUJuaVpqa0hsc1VEblBtSzY"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "4117fd0ea147508409fd",
-      "published_at": "2027-01-01T00:20:01Z",
-      "publisher_url": "https://shattered.io/",
-      "source": "shattered.io",
-      "sources": [
-        "shattered.io"
-      ],
-      "title": "IOI Opens MELD, PatientGen: 2 Healthcare AI Tools",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRk9XVEozTlRSWVE4Mmd1TzhuZFZiY3U2cTZfZE9LS2VEcmw2dzNZSlZ3Z3BJN0RPUHFTWEU0cS1ab3FMMmlGT0JQaGFLN2QwYi1peU85ZWpMOFpaYXRaMEh1TkxKYzNHWU96UVdyU1Y5MTg3dVBacmlQT1V6N0pLUjZUR3FrMXdSdklqeDZkYXpzQ0EtRktnZUJR"
-    },
-    {
-      "category": "Technology & Industry",
-      "enterprise_adoption": false,
-      "excerpt": "The Federal Aviation Administration (FAA) has signed a deal with Air Space Intelligence (ASI), the startup behind the agency’s AI-powered air traffic…",
-      "id": "a89a1fc926c006d369e3",
-      "published_at": "2027-01-01T00:20:00Z",
-      "publisher_url": "https://thehill.com/",
-      "source": "thehill.com",
-      "sources": [
-        "thehill.com"
-      ],
-      "title": "FAA says it landed ownership stake with AI startup Air Space Intelligence",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlI4TGpTcXYxdzc1UjhHaTFBX3p5MHVlSl9waDdOZWN4c3kzWkdwZkl0QTRNZ3ZWY2E1LWJzcGpmR1BzczFFd0lLeWZ0OUdab2JPa2pjLU44XzRmX0ExSEI4aUJoT2Q2SzNKOHFLOWtoWXhyTkphckVaeFFkNlV0V2dB0gGHAUFVX3lxTE15eF8tTUFKTmRZdVowOUh0a3EwRU1Dc2RhaENhQlZNVVBvZExBNDFrQi1PRmxSbVgzbHFoTl96RFVtVUNCVTJtd1prNTVkMFRMdlg5UlZham5aYWZBMkFiXzNlckpMSmNHTncxdmRTNFBIdTlpZmE2NXEzemtfdTAwaXcteGxVRQ"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "Union leaders for state workers announced a tentative three-year agreement Thursday with the state that they say promises promises “significant” wage increases,…",
-      "id": "5b993e8b709296a28d46",
-      "published_at": "2027-01-01T00:06:11Z",
-      "publisher_url": "https://marylandmatters.org/",
-      "source": "marylandmatters.org",
-      "sources": [
-        "marylandmatters.org",
-        "wtop.com"
-      ],
-      "title": "State, union reach multiyear deal to increase wages, protect workers from AI",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbGJPN01Vdm9lUFYyNzFFMHZtWjZNN2kyaDJwUExmc1ZXQ0lTQU1BQTVxQ3JFVGp5M3dkWGtkZ08xR0JEVzlKWnZwTEd1MldXcWgyaEYxV2I2SVdzTUxNT2dGZkhoTG9jZXFpRXlfVEI5REVJSllxUUMwNzVZdXZjSDI0dkRxd1lWSU4zaEhWc1EwczN1M2dpMi1TMkxnRGxObXdQRnUwTENpNU5YZ0VvNUdhM1c"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "bcac3873bf7fe80ced95",
-      "published_at": "2027-01-01T00:05:03Z",
-      "publisher_url": "https://www.reuters.com/",
-      "source": "Reuters",
-      "sources": [
-        "Reuters"
-      ],
-      "title": "Sovereign funds cut US investments as Asia and AI attract more capital",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnRtOUMwSzJHNVBoLUU0ZVVzdUt6c0psNmpGVGNBTjdJbDRqajNWWlVrc2NJMTFYT3VxTTBCSndFT1NXZkU4a0ZhbDNySjVfcTlNRWZvNm5nOTFsV004M3N3MzlzNnFiVUpScXU2VG9YN3oyX29JTDdKdGh5TU1abzZ1ZXVYd1BkTUlwV3Y2Z1BJTzlacGVwalFBVnNDVE81bEsxdzExeGlGcXZSMmpFeQ"
     }
   ],
   "preview_attempts": {
     "01c7299dbfc28e558c71": "2027-01-01T22:40:36Z",
     "034c16658c7c24586b59": "2027-01-01T20:44:54Z",
-    "044256816390b462f56e": "2027-01-01T20:44:54Z",
-    "04d88e213e602f802106": "2027-01-01T20:44:54Z",
+    "044256816390b462f56e": "2027-01-02T01:45:00Z",
+    "04d88e213e602f802106": "2027-01-02T01:45:00Z",
     "06712cbd3efab625de25": "2027-01-01T11:45:11Z",
     "06a5cef98722ce36f163": "2027-01-01T15:45:09Z",
+    "092fb5d3d88448fd2804": "2027-01-02T01:45:00Z",
     "09917cf8166696b34c71": "2027-01-01T13:45:06Z",
     "09ece3bdd662a167ba02": "2027-01-01T11:45:11Z",
-    "0c202fbdd545284468d7": "2027-01-01T07:45:10Z",
     "0e37f83b7e377902f56e": "2027-01-01T02:13:59Z",
     "111d8d4aacb9e3ec6333": "2027-01-01T07:45:10Z",
     "1190c5dfedcdca9d9f2a": "2027-01-01T11:45:11Z",
@@ -3003,10 +2988,9 @@
     "1a15d9c914d6fafda59c": "2027-01-01T22:40:36Z",
     "20c0c909c4152a8b52f2": "2027-01-01T11:45:11Z",
     "20ce95d9e4c8ad1658aa": "2027-01-01T17:40:46Z",
-    "20d0815d75c3666342d1": "2027-01-01T20:44:54Z",
+    "20d0815d75c3666342d1": "2027-01-02T01:45:00Z",
     "23c09ec16f0ef2330d24": "2027-01-01T23:50:54Z",
     "25e856476974e8b6aa7d": "2027-01-01T13:45:06Z",
-    "27b51edb77b3b6b0732f": "2027-01-01T07:45:10Z",
     "29816c9e02a6131e9cff": "2027-01-01T11:45:11Z",
     "2a0ce071a6238fa17836": "2027-01-01T13:45:06Z",
     "2a2937c418d013beaa23": "2027-01-01T22:40:36Z",
@@ -3018,22 +3002,21 @@
     "300bd1acb6ab71ad9b1e": "2027-01-01T22:40:36Z",
     "31f04edcfbddfa2e2c74": "2027-01-01T20:44:54Z",
     "36cf59c04a46589cfcf6": "2026-12-31T16:45:20Z",
-    "37050a4d480d4b0dac3f": "2027-01-01T20:44:54Z",
-    "371fd3d5f3fe2da73740": "2027-01-01T20:44:54Z",
+    "37050a4d480d4b0dac3f": "2027-01-02T01:45:00Z",
+    "371fd3d5f3fe2da73740": "2027-01-02T01:45:00Z",
     "3720136103554c9cf57f": "2027-01-01T13:45:06Z",
     "3722a405397ff6e31732": "2027-01-01T22:40:36Z",
     "384962df17c24e6aa23e": "2027-01-01T22:40:36Z",
     "3a9040e18ae8038a76a1": "2027-01-01T09:54:33Z",
-    "3bc0bf9ebcbd759325a8": "2027-01-01T20:44:54Z",
+    "3bc0bf9ebcbd759325a8": "2027-01-02T01:45:00Z",
     "400219711fdc31e22638": "2027-01-01T09:54:33Z",
-    "4117fd0ea147508409fd": "2027-01-01T07:45:10Z",
-    "47a20aa2ea113f0e7d8e": "2027-01-01T07:45:10Z",
+    "4746f5e6f92648e7979a": "2027-01-02T01:45:00Z",
     "4872132d07cdcc272006": "2027-01-01T22:40:36Z",
     "4de75709a036a4cbec2c": "2027-01-01T20:44:54Z",
     "4e40312d142617360e60": "2027-01-01T08:52:50Z",
     "520d10cbffa747ba5c6b": "2027-01-01T16:36:57Z",
-    "55e25646784bb1f4c6e6": "2027-01-01T20:44:54Z",
-    "55f682f2cbbff9582d9e": "2027-01-01T20:44:54Z",
+    "55e25646784bb1f4c6e6": "2027-01-02T01:45:00Z",
+    "55f682f2cbbff9582d9e": "2027-01-02T01:45:00Z",
     "5aebded6f0c030dc6adc": "2027-01-01T20:44:54Z",
     "5c4632834b806d131be2": "2027-01-01T09:54:33Z",
     "5dd26b72384e1022c7be": "2027-01-01T20:44:54Z",
@@ -3042,34 +3025,33 @@
     "629ba57d635706994bbe": "2027-01-01T07:45:10Z",
     "679d638d0604e119d767": "2027-01-01T15:45:09Z",
     "67aefcdc72f0d4418fce": "2027-01-01T09:54:33Z",
-    "6d0f9fefdadba751469f": "2027-01-01T09:54:33Z",
     "6d448b60289749e6d7ed": "2027-01-01T11:45:11Z",
     "6e83ffc453042e836706": "2027-01-01T20:44:54Z",
     "6f4655d3ba96e558cfee": "2027-01-01T07:45:10Z",
     "6fd3b6cd8773fde41f09": "2027-01-01T22:40:36Z",
-    "705d89c9df4f50c94652": "2027-01-01T20:44:54Z",
+    "705d89c9df4f50c94652": "2027-01-02T01:45:00Z",
     "742bcbe6cb3e28812fd3": "2027-01-01T16:36:57Z",
     "76608cc982c9d70940ff": "2027-01-01T08:52:50Z",
     "7bfd5dc78131a64e6460": "2027-01-01T08:52:50Z",
-    "7dbc5dafe4987a7d6a90": "2027-01-01T20:44:54Z",
+    "7da186de10ae9fe86480": "2027-01-02T01:45:00Z",
+    "7dbc5dafe4987a7d6a90": "2027-01-02T01:45:00Z",
     "80275b9a021e01e99aa5": "2027-01-01T09:54:33Z",
     "8182ec10b2ed94eede19": "2027-01-01T17:40:46Z",
-    "88cae1ad9ff35cfa208f": "2027-01-01T20:44:54Z",
-    "8d306bfeb3070bd4cad9": "2027-01-01T20:44:54Z",
+    "88cae1ad9ff35cfa208f": "2027-01-02T01:45:00Z",
+    "8d306bfeb3070bd4cad9": "2027-01-02T01:45:00Z",
     "8d46d2e88d61eb0f0666": "2027-01-01T11:45:11Z",
     "8e2a110b983b38ff3cf8": "2027-01-01T16:36:57Z",
     "901d623d25fa1257fc0c": "2027-01-01T22:40:36Z",
     "9807a5c9e4f025bf010f": "2027-01-01T11:45:11Z",
     "987fc6a65d08c9b0378d": "2027-01-01T08:05:17Z",
-    "9b8f26916260574ad58c": "2027-01-01T20:44:54Z",
-    "9cbb8973bde8ff3bdf0c": "2027-01-01T20:44:54Z",
+    "9b8f26916260574ad58c": "2027-01-02T01:45:00Z",
+    "9cbb8973bde8ff3bdf0c": "2027-01-02T01:45:00Z",
     "9d0e1fd246597ef50586": "2027-01-01T09:54:33Z",
     "9dd371cdbbb1496951f4": "2027-01-01T22:40:36Z",
-    "9f4c9d8950d8d18cf050": "2027-01-01T20:44:54Z",
-    "9fd3702ae085edbf0452": "2027-01-01T20:44:54Z",
-    "a12ba8846cfbe2852565": "2027-01-01T09:54:33Z",
+    "9f4c9d8950d8d18cf050": "2027-01-02T01:45:00Z",
+    "9fd3702ae085edbf0452": "2027-01-02T01:45:00Z",
     "a1fad3d56c8a24d125c3": "2027-01-01T22:40:36Z",
-    "a2c39a9d47784c369155": "2027-01-01T20:44:54Z",
+    "a2c39a9d47784c369155": "2027-01-02T01:45:00Z",
     "a30a673ad911670c68dd": "2027-01-01T22:40:36Z",
     "a3cd2836f030485f25a8": "2027-01-01T20:44:54Z",
     "a546e0973d74d0ab6ab9": "2027-01-01T22:40:36Z",
@@ -3079,34 +3061,34 @@
     "b0b1e2a9629d27a86552": "2027-01-01T22:40:36Z",
     "b4af76c755826d2f4b58": "2027-01-01T11:45:11Z",
     "b4cbc3b0511d3132fd71": "2027-01-01T22:40:36Z",
-    "b584a141f3fc450f0a9c": "2027-01-01T09:54:33Z",
     "b8acdcf785dca8e5bde8": "2027-01-01T22:40:36Z",
     "baea191e57efc91ec9c1": "2027-01-01T13:45:06Z",
-    "bcac3873bf7fe80ced95": "2027-01-01T05:44:55Z",
     "bd762b929b934535e797": "2027-01-01T20:44:54Z",
     "beaa8911d7a59c65e281": "2027-01-01T11:45:11Z",
-    "bf7d42976e7ab30d9150": "2027-01-01T20:44:54Z",
+    "bf7d42976e7ab30d9150": "2027-01-02T01:45:00Z",
     "c0432eb1b5302ffc5695": "2027-01-01T11:45:11Z",
     "c106614433516983028f": "2027-01-01T13:45:06Z",
     "c30053a4be6068983c4a": "2027-01-01T11:45:11Z",
     "c7cdbedf0a783311a372": "2027-01-01T13:45:06Z",
-    "c9444a14b6a9d8b17bfa": "2027-01-01T20:44:54Z",
-    "cdf538cac0ee7a8f9af8": "2027-01-01T20:44:54Z",
+    "c9444a14b6a9d8b17bfa": "2027-01-02T01:45:00Z",
+    "cdf538cac0ee7a8f9af8": "2027-01-02T01:45:00Z",
     "d512e665878d0aa138d9": "2027-01-01T13:45:06Z",
     "d6f2c23223b86427c077": "2027-01-01T11:45:11Z",
-    "db8c502b4cee2fd5ab6b": "2027-01-01T20:44:54Z",
-    "e2e77bae59b12f715d88": "2027-01-01T20:44:54Z",
+    "db8c502b4cee2fd5ab6b": "2027-01-02T01:45:00Z",
+    "e29c42fa4e75ebcc304d": "2027-01-02T01:45:00Z",
+    "e2e77bae59b12f715d88": "2027-01-02T01:45:00Z",
     "e59e7c54249692a2d2f6": "2027-01-01T13:45:06Z",
     "e69c3efc1f76d5c68313": "2027-01-01T20:44:54Z",
     "e7fc9974f26ef45be8f9": "2027-01-01T11:45:11Z",
     "e94bccd92c1b70b77520": "2027-01-01T22:40:36Z",
     "ec6b6a83b182de312a83": "2027-01-01T11:45:11Z",
     "ef02e1f75d9dea7c699f": "2027-01-01T13:45:06Z",
-    "efa4393b0c8d608d8d68": "2027-01-01T20:44:54Z",
+    "efa4393b0c8d608d8d68": "2027-01-02T01:45:00Z",
     "f24e6eb5602077d20926": "2027-01-01T11:45:11Z",
     "f30d2b2ff6c7d3028905": "2027-01-01T22:40:36Z",
+    "f385ab10d828b8073312": "2027-01-02T01:45:00Z",
     "f3f073f5ff4f4bd87219": "2027-01-01T22:40:36Z",
-    "f4a95c46e0b9598ff196": "2027-01-01T07:45:10Z",
+    "f44671dbc0e09e2bf6b4": "2027-01-02T01:45:00Z",
     "f672de9d6d0f81657748": "2027-01-01T22:40:36Z",
     "f83170a0276408a086d3": "2027-01-01T11:45:11Z",
     "f9b858a41497d9bae535": "2027-01-01T22:40:36Z",
