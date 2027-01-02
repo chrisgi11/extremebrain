@@ -570,7 +570,8 @@
       "source": "wbur.org",
       "sources": [
         "tpr.org",
-        "wbur.org"
+        "wbur.org",
+        "wglt.org"
       ],
       "title": "The popularity and problems of AI support agents",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41ODVBVnF5MWpXc01uQnUtRTltSDRodjJ6NzRCYnZuQjBiNnpPMmpjckJvQmgwSTJDZkJLd0N2YUk1Qk9sUjBFZDlJR1V1MEpMNkVXMFVJRkxnRVh4LTB3UFRQTWhlU1gwNTRVaw"
@@ -2980,48 +2981,6 @@
       ],
       "title": "Sovereign funds cut US investments as Asia and AI attract more capital",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnRtOUMwSzJHNVBoLUU0ZVVzdUt6c0psNmpGVGNBTjdJbDRqajNWWlVrc2NJMTFYT3VxTTBCSndFT1NXZkU4a0ZhbDNySjVfcTlNRWZvNm5nOTFsV004M3N3MzlzNnFiVUpScXU2VG9YN3oyX29JTDdKdGh5TU1abzZ1ZXVYd1BkTUlwV3Y2Z1BJTzlacGVwalFBVnNDVE81bEsxdzExeGlGcXZSMmpFeQ"
-    },
-    {
-      "category": "Security & Policy",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "96b5f94c6290366bf41f",
-      "published_at": "2026-12-31T23:55:39Z",
-      "publisher_url": "https://www.pbs.org/",
-      "source": "pbs.org",
-      "sources": [
-        "pbs.org"
-      ],
-      "title": "NSA issues rare public warning on AI's threat to digital security",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmdNSTRmNG9VU1YyN0I3dUVZTUV6VHBYdlpLTzFDMVp2YnR2V1JDMWMwaURlTl9aOTlMaFV6X2k4QU83ZEt5LXd6ZHdaTnd5VEZSQUhXR01pbjdYbGJRZEhnY0pKSTk3bG1kcWVSaTVNc0FsdVRFQ3dOSmV3VG44cXdrSk9oZm1OVjRoblR1M2xPZUhKMWFIVjdOMkdfLWFsT1ZBQkNQNnY2eWFvVVE"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "",
-      "id": "61723e06ca01884ca288",
-      "published_at": "2026-12-31T23:54:04Z",
-      "publisher_url": "https://www.upi.com/",
-      "source": "upi.com",
-      "sources": [
-        "upi.com"
-      ],
-      "title": "Japan's power shortages pose challenge to SK's AI expansion",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdy1KYkJlQmNLc29FWGV6VDhPUXhPZ250d1dlTndtNEd1VjE2N3Z3dXJkaFpHZnluSmUtbGw4eGkzYVpuZGU0Tm9YRXU3dEpySjRDRzMwTms0NFAxNkFrTTJ5VlNvTnV0MFV6RDdMTmlPTEdNVjZqTlRORS1qcklvMWlYZEhZSWV5R3ZDMjdnRi1LZ2hpdG95eVVRYUpaQVdad0JKatIBqgFBVV95cUxQOFlYS05rcDhPbTdMRldhaHRUZXBBX1NuUHlHM29nNW83TkhCWG5yWjh6Zmg1RjJaTFRmSHVoUldLSkhyLUlabkxYZmE4aFl5eGVMa0FmdHdwWW55UlA5MjZQdzVJZHhPZ3ZEYWdVdjUxSmd6dXN6VklBMzEzVHNiSVMzdEdaY2NoOXZvemZDTS05WFl4dnkzUDJEOEpkOWJ5ZE9ydTdaWGlDZw"
-    },
-    {
-      "category": "AI & Research",
-      "enterprise_adoption": false,
-      "excerpt": "This piece is part of Yellow Scene Magazine’s Opinion section. The views expressed here are those of the author, and do not…",
-      "id": "777bc5dbc4cc4315ab6d",
-      "published_at": "2026-12-31T23:52:05Z",
-      "publisher_url": "https://yellowscene.com/",
-      "source": "yellowscene.com",
-      "sources": [
-        "yellowscene.com"
-      ],
-      "title": "The Real Problem Isn’t AI Itself: Another Staffer Responds to YS Christmas Video",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR2FqMm5qcjJFdnhRcTdoYlpMUE1ReU1aTFpDbmlYcDE2M0Fjdkd5dTlqczdNR0tITUdwQmZBdmZMaTdyaG9MZmZUU2lVVGYyZUN6a3Y3TDVITmZFZms5WU01YU1XZ2xlUGd6d2VkLWdpYjNqeWk0dng4Q0xaTmVxbG9rNEpQeHlZWEpTSHR6WHZFX2JWaURZNEYwWEF5MEJpZjd5LXY5eVFqTXdlUDJYelRJVHM"
     }
   ],
   "preview_attempts": {
@@ -3080,7 +3039,6 @@
     "5dd26b72384e1022c7be": "2027-01-01T20:44:54Z",
     "5f2063cd8fc99fb18568": "2027-01-01T23:50:54Z",
     "603d0bea3354e453e1b5": "2027-01-01T15:45:09Z",
-    "61723e06ca01884ca288": "2027-01-01T05:44:55Z",
     "629ba57d635706994bbe": "2027-01-01T07:45:10Z",
     "679d638d0604e119d767": "2027-01-01T15:45:09Z",
     "67aefcdc72f0d4418fce": "2027-01-01T09:54:33Z",
@@ -3101,7 +3059,6 @@
     "8d46d2e88d61eb0f0666": "2027-01-01T11:45:11Z",
     "8e2a110b983b38ff3cf8": "2027-01-01T16:36:57Z",
     "901d623d25fa1257fc0c": "2027-01-01T22:40:36Z",
-    "96b5f94c6290366bf41f": "2027-01-01T23:50:54Z",
     "9807a5c9e4f025bf010f": "2027-01-01T11:45:11Z",
     "987fc6a65d08c9b0378d": "2027-01-01T08:05:17Z",
     "9b8f26916260574ad58c": "2027-01-01T20:44:54Z",
